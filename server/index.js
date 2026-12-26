@@ -109,9 +109,11 @@ function inferCityAndRegion(neighborhood) {
 
 function computeCostTier(isFree, monthlyEstimate) {
   if (isFree) return 'free';
-  if (monthlyEstimate !== null && monthlyEstimate < 150) return 'low';
-  if (monthlyEstimate !== null && monthlyEstimate < 350) return 'moderate';
-  return 'premium';
+  if (monthlyEstimate === null || monthlyEstimate === undefined) return '$$';
+  if (monthlyEstimate < 125) return '$';
+  if (monthlyEstimate < 300) return '$$';
+  if (monthlyEstimate < 650) return '$$$';
+  return '$$$$';
 }
 
 function parseMonthlyEstimate(isFree, costDisplay) {

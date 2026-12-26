@@ -9,7 +9,7 @@ import { CompareModal } from './components/CompareModal';
 import { FilterBar } from './components/FilterBar';
 import { Header } from './components/Header';
 import { SuggestActivityModal } from './components/SuggestActivityModal';
-import { ALL_GRADES, CATEGORY_SUBCATEGORIES, getActivityCategories, getActivitySubcategories } from './constants';
+import { ALL_GRADES, CATEGORY_SUBCATEGORIES, getActivityCategories, getActivitySubcategories, getCostTierRank } from './constants';
 import { haversineMiles } from './geocode';
 import type { Activity, FilterState, MapBoundsBox, PrimaryCategory, ProgramType } from './types';
 
@@ -301,8 +301,8 @@ export default function App() {
         return a.name.localeCompare(b.name);
       }
       if (filters.sort === 'lowest_cost') {
-        const ac = a.cost.isFree ? 0 : (a.cost.monthlyEstimate ?? 99999);
-        const bc = b.cost.isFree ? 0 : (b.cost.monthlyEstimate ?? 99999);
+        const ac = getCostTierRank(a.cost);
+        const bc = getCostTierRank(b.cost);
         if (ac !== bc) return ac - bc;
         return a.name.localeCompare(b.name);
       }

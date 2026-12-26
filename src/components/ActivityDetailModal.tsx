@@ -9,7 +9,7 @@ import {
   ShieldCheck,
   X,
 } from 'lucide-react';
-import { BREAK_TYPE_LABELS, formatGradeSpan, getActivityCategories, getCategoryColor } from '../constants';
+import { BREAK_TYPE_LABELS, formatCostTier, formatGradeSpan, getActivityCategories, getCategoryColor, getCostTierLabel } from '../constants';
 import type { Activity } from '../types';
 
 interface ActivityDetailModalProps {
@@ -323,14 +323,21 @@ export function ActivityDetailModal({
           {/* Cost */}
           <div className="fact-box">
             <div className="fact-label">Cost</div>
-            <div className="fact-value" style={{ color: activity.cost.isFree ? 'var(--accent-emerald)' : undefined }}>
-              {activity.cost.isFree ? 'FREE' : activity.cost.display}
+            <div
+              className="fact-value"
+              style={{ color: activity.cost.isFree ? 'var(--accent-emerald)' : undefined }}
+              title={getCostTierLabel(activity.cost)}
+            >
+              {formatCostTier(activity.cost)}
             </div>
-            {activity.cost.aidNotes ? (
-              <div className="fact-sub">{activity.cost.aidNotes}</div>
-            ) : activity.cost.financialAid && !activity.cost.isFree ? (
+            {activity.cost.financialAid && !activity.cost.isFree && (
               <div className="fact-sub">Financial aid / scholarships available</div>
-            ) : null}
+            )}
+            <div className="fact-sub">
+              {activity.cost.isFree
+                ? 'Free program — confirm eligibility on the official website.'
+                : 'Estimated price tier — confirm current rates on the official website.'}
+            </div>
           </div>
         </div>
       </div>

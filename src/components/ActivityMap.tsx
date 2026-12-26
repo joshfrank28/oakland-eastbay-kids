@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import { RotateCcw } from 'lucide-react';
-import { ALL_CATEGORIES, getCategoryColor, OAKLAND_CENTER, OAKLAND_ZOOM } from '../constants';
+import { ALL_CATEGORIES, formatCostTier, getCategoryColor, OAKLAND_CENTER, OAKLAND_ZOOM } from '../constants';
 import type { Activity, DistanceOrigin, MapBoundsBox } from '../types';
 
 interface ActivityMapProps {
@@ -181,7 +181,7 @@ export function ActivityMap({
         zIndexOffset: isActive ? 1000 : 0,
       });
 
-      const costText = act.cost.isFree ? 'FREE' : act.cost.display;
+      const costText = formatCostTier(act.cost);
 
       const popupContent = document.createElement('div');
       popupContent.className = 'map-popup';

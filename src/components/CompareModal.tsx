@@ -1,4 +1,5 @@
 import { ExternalLink, X } from 'lucide-react';
+import { formatCostTier } from '../constants';
 import type { Activity } from '../types';
 
 interface CompareModalProps {
@@ -71,7 +72,7 @@ export function CompareModal({ activities, onClose, onRemove }: CompareModalProp
                     {activities.map((a) => (
                       <td key={a.id}>
                         <strong style={{ color: a.cost.isFree ? 'var(--accent-emerald)' : undefined }}>
-                          {a.cost.isFree ? 'FREE' : a.cost.display}
+                          {formatCostTier(a.cost)}
                         </strong>
                         {a.cost.financialAid && !a.cost.isFree && (
                           <div style={{ fontSize: '0.75rem', color: 'var(--accent-teal)' }}>Financial aid available</div>

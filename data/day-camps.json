@@ -23,7 +23,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 500,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Oakland Zoo's year-round seasonal day camp for Grades K–8 across Summer, Spring Break, Fall Break, and Winter Break. Combines guided zoo tours, animal close-ups, and behind-the-scenes zookeeper interactions with conservation games, storytelling, and nature play, including dedicated middle school tracks.",
     "gradeBands": [
@@ -156,7 +156,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 325,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Historic City of Oakland (OPRYD) visual arts center in Temescal offering youth art camps across Winter Break, Spring Break, and Summer. Young artists ages 6–13 (plus K–5 partner camps) explore ceramics, painting, drawing, sculpture, and mixed media in multi-week summer art pods and seasonal break workshops.",
     "gradeBands": [
@@ -292,7 +292,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 475,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Downtown Oakland children's art museum located in City Center steps from 12th St BART, offering Winter Break, Spring Break, and Summer Art Camps. Campers (incoming K–5/6, plus 6th–8th grade CITs and select teen workshops) create 3D sculptures, paintings, comics, and mixed-media projects around weekly themes.",
     "gradeBands": [
@@ -386,7 +386,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 470,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "West Oakland circus school offering full-day youth circus camps during summer and school breaks (Winter/Spring), featuring aerial arts (rope, tissue, trapeze, aerial hoop), acrobatics/tumbling, juggling, physical theatre, and dance in age-grouped cohorts.",
     "gradeBands": [
@@ -513,7 +513,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 445,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Performing arts studio in the Laurel/Dimond corridor running Summer Camps (Little Theater ages 4-8, Youth Musical Theater/Aerial grades 1-8, Improv ages 11+) and School's Out Fun Day Camps on OUSD holidays (grades K-5). Includes staged end-of-week productions with costumes and lighting, aerial silks/hammocks, crafts, and afternoon field trips on select holiday days.",
     "gradeBands": [
@@ -613,7 +613,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 420,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Neighborhood dance studio in Glenview offering school-break and seasonal day camps (single-day or full-week) covering ballet, tap, jazz, hip-hop, tumbling/acro, and Bollywood, paired with drama, arts and crafts, and themed group games.",
     "gradeBands": [
@@ -739,7 +739,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 625,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Home of Ginga Mundo Oakland Capoeira School led by Mestre Chipa in Fruitvale. Offers school-holiday, break (Winter/Spring/Fall), and summer day camps blending Brazilian capoeira movement, Afro-diasporic music and rhythm, language learning, mindfulness, arts and crafts, and outdoor play.",
     "gradeBands": [
@@ -856,7 +856,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Hands-on STEM makerspace located at ArtHaus Studios in Jingletown/Fruitvale (verified address 2744 E 11th St, not Uptown/Downtown). Camps cover 3D printing, laser cutting, LEGO robotics, woodworking, and digital design, with kids taking home custom-built projects.",
     "gradeBands": [
@@ -990,7 +990,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 495,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Outdoor wilderness and ancestral-skills camp set in Joaquin Miller Park in the Oakland Hills. Runs Summer, Spring Break, and Thanksgiving camps where kids practice fire-making, shelter building, archery, atlatl, animal tracking, wild plant foraging, storytelling, and nature crafts.",
     "gradeBands": [
@@ -1114,7 +1114,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 645,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Year-round outdoor and wilderness skills day camps in the East Bay with hubs in El Cerrito (Camp Herms) and North Oakland. Programs cover archery, wilderness survival, tracking, stealth games, fishing, kayaking, and crafts grouped by grade (Rovers K–1, Adventure 2–5, Leadership 6–12).",
     "gradeBands": [
@@ -1255,7 +1255,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 718,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Unplugged, community-oriented outdoor and play-based camp running summer sessions in Berkeley's Tilden Park and school-break camps in Berkeley. Activities include nature exploration, park walks, art, storytelling, music, and group games for ages 5–10, plus a Youth Leadership (CIT/JC) program for ages 11–17.",
     "gradeBands": [
@@ -1391,7 +1391,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 595,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Active gymnastics, tumbling, and athletic arts camps hosted in Head Over Heels' 20,000+ sq. ft. Emeryville facility equipped with foam pits, trampolines, bars, and spring floors, paired with arts, crafts, and games for both summer and school-break weeks.",
     "gradeBands": [
@@ -1524,7 +1524,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 600,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "West Berkeley pottery and fine arts studio offering weekly summer camps and flexible daily/weekly school-break camps. Young artists create pottery painting, wet clay hand-building (pinching, coiling, slabs), drawing, fiber arts, and mixed-media projects with outdoor garden breaks.",
     "gradeBands": [
@@ -1645,7 +1645,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Municipal recreation department camps open to residents and non-residents, including traditional summer camps (Funtopia K–2, Camp Everything 2–6, NextGen CIT 7–10, adaptive Sidekicks), sports/arts specialty camps, and school-break camps (Thanksgiving, Winter, February, Spring, and Splash camps).",
     "gradeBands": [
@@ -1764,7 +1764,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 650,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Play- and project-based Alameda camps across two Lincoln Ave spaces (\"The Village\" for TK–3rd and \"The Library\" for 2nd–5th) featuring science, art, and community play during school holidays, breaks, and summer, with built-in flexible 8:30 AM–5:30 PM drop-off and pick-up at no extra charge.",
     "gradeBands": [
@@ -1854,7 +1854,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 495,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Multicultural language immersion summer and school-break camps in Alameda (Spanish, French, Mandarin, and more) combining language learning with cooking, gardening, art workshops, and cultural games for Pre-K–5th and intensive tracks for grades 6–12.",
     "gradeBands": [
@@ -1982,7 +1982,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Hands-on seasonal school-break camps blending arts, technology, and science along the shores of Lake Merritt, featuring digital illustration (Procreate), printmaking, sculpture, maker-space tinkering, and local ecology studies.",
     "gradeBands": [
@@ -2100,7 +2100,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "City of Oakland municipal school-break Town Camps hosted across local recreation centers (including Mosswood, Bushrod, Lincoln Square, and Carmen Flores), offering structured games, sports, arts & crafts, and STEAM activities.",
     "gradeBands": [
@@ -2237,7 +2237,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Active, playful movement day camps and single-day no-school workshops on the Emeryville/Oakland border featuring parkour, acrobatics, tumbling, aerial silks, low-flying trapeze, and circus arts games.",
     "gradeBands": [
@@ -2367,7 +2367,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Downtown Oakland indoor ice skating and hockey facility operated by Sharks Ice, offering seasonal Half Day Camps tailored around school breaks alongside learn-to-skate and youth hockey clinics.",
     "gradeBands": [
@@ -2498,7 +2498,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Multi-sport holiday, single-day, and school-break camps specifically aligned with OUSD, Berkeley Unified, and Piedmont school calendars, featuring basketball, soccer, and baseball.",
     "gradeBands": [
@@ -2592,7 +2592,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Process-based art camps in North Oakland built around OUSD single-day school holidays, teacher workdays, Thanksgiving, and Winter Break, focusing on mixed-media, painting, sculpture, and recycled/sustainable materials.",
     "gradeBands": [
@@ -2684,7 +2684,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "high"
+      "tier": "$$"
     },
     "description": "Montclair Village fine art studio hosting Thanksgiving and Winter Break camps split into Junior (ages 5–7) and Senior (ages 8–11) groups, combining drawing, painting, sculpture, printmaking, and collage with recess at Montclair Park.",
     "gradeBands": [
@@ -2776,7 +2776,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "High-energy All-Sports day camps in Berkeley offering flexible single-day drop-ins for OUSD no-school holidays plus Thanksgiving, Winter, and Spring breaks, rotating campers through 9 daily sports and games alongside afternoon LEGO/slime breaks.",
     "gradeBands": [
@@ -2905,7 +2905,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "high"
+      "tier": "$$"
     },
     "description": "Action-packed bouldering and outdoor adventure school-break camps in El Cerrito covering bouldering fundamentals, slacklining, rope ladders, obstacle courses, day hikes, outdoor games, and arts & crafts.",
     "gradeBands": [
@@ -3035,7 +3035,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "high"
+      "tier": "$$$"
     },
     "description": "Project-based tech and coding camps during Winter and Spring breaks in North Berkeley, featuring tracks such as Game Dev and Roblox Remix for ages 7+ with optional extended care until 6:00 PM.",
     "gradeBands": [
@@ -3167,7 +3167,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Dedicated school-break chess camps running during Fall/Thanksgiving, Winter, and Spring breaks at the Berkeley Chess Center, blending structured chess strategy instruction and tournaments with outdoor playground activities.",
     "gradeBands": [
@@ -3298,7 +3298,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Humane education and animal-care day camps at the East Bay SPCA Oakland campus during Fall, Winter, and Spring breaks, featuring supervised animal interactions, games, and crafts for grades 1–5 (plus teen CIT tracks).",
     "gradeBands": [
@@ -3385,7 +3385,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "paid"
+      "tier": "$$"
     },
     "description": "School-year holiday and break musical theatre day camps at Berkeley Playhouse (Julia Morgan Theater) running during Thanksgiving Week and Winter Break for grades K–6.",
     "gradeBands": [
@@ -3474,7 +3474,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "premium"
+      "tier": "$$"
     },
     "description": "Hands-on Winter Break science camps at UC Berkeley's Lawrence Hall of Science (such as Dino Detectives and Astronaut Academy) for grades 1–2 and 3–5 during late December and early January school breaks.",
     "gradeBands": [
@@ -3562,7 +3562,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "School-year break art camps following the BUSD calendar (Thanksgiving/Fall break, Winter Recess, and Spring Recess) for youth ages 6–11 and teens ages 11–17 at Kala's Community Classrooms.",
     "gradeBands": [
@@ -3664,7 +3664,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 300,
-      "tier": "moderate"
+      "tier": "$"
     },
     "description": "City of Alameda Recreation and Park Department school-year break and no-school-day camps—including Winter Wonderland Camp, Spring Vacation Camp, Thanksgiving mini-camps, and in-service day camps—covering multi-activity recreation, visual arts, LEGO/STEAM, and sports across Lincoln Park, Longfellow Park, and Alameda Point Gym.",
     "gradeBands": [
@@ -3767,7 +3767,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "School-break indoor soccer and multi-sport day camps hosted at the Bladium / Sofive Alameda facility in partnership with US Sports Camps / Nike Sports Camps during Thanksgiving, Winter, and Spring school breaks, featuring technical soccer drills, tournaments, and multi-sport games.",
     "gradeBands": [
@@ -3870,7 +3870,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Spring Break youth arts and performance camps hosted at Rhythmix Cultural Works on Blanding Avenue, blending multicultural music, visual arts, movement, and performance in a creative community arts space.",
     "gradeBands": [
@@ -4062,7 +4062,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Self-directed school-year break day camp hosted at the East Bay German International School campus in Emeryville during Winter Break and Spring Break. Campers choose daily from stop-motion animation, coding and media labs, sewing, maker tinker labs, baking, arts and crafts, and active outdoor games, with lunch, snacks, and full-day hours included.",
     "gradeBands": [
@@ -4159,7 +4159,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "City of Emeryville Community Services seasonal school-break day camps hosted out of the Emeryville Center of Community Life (ECCL) during Winter and Spring breaks. Offers structured recreational games, arts and crafts, sports, and community activities open to both Emeryville residents and non-residents.",
     "gradeBands": [
@@ -4257,7 +4257,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$"
     },
     "description": "Seasonal school-break youth day camps offered during Thanksgiving, Winter/Presidents' Week, and Spring Break, including Kid's Club, STEM tinkering, and sports camps.",
     "gradeBands": [
@@ -4442,7 +4442,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "School-break Kids Day Camps featuring martial arts training, active games, and structured group activities during Presidents' Week and Spring Break.",
     "gradeBands": [

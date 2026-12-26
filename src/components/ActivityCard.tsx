@@ -1,5 +1,5 @@
 import { MapPin, ShieldCheck, Users } from 'lucide-react';
-import { BREAK_TYPE_LABELS, formatGradeSpan, getActivityCategories, getCategoryColor } from '../constants';
+import { BREAK_TYPE_LABELS, formatCostTier, formatGradeSpan, getActivityCategories, getCategoryColor, getCostTierLabel } from '../constants';
 import type { Activity } from '../types';
 
 interface ActivityCardProps {
@@ -102,8 +102,8 @@ export function ActivityCard({
       </div>
 
       <div className="cost-row">
-        <span className={`cost-pill ${activity.cost.isFree ? 'free' : ''}`}>
-          {activity.cost.isFree ? 'FREE' : activity.cost.display}
+        <span className={`cost-pill ${activity.cost.isFree ? 'free' : ''}`} title={getCostTierLabel(activity.cost)}>
+          {formatCostTier(activity.cost)}
         </span>
         {activity.programType === 'day_camp' &&
           (activity.breakTypes && activity.breakTypes.length > 0 ? (

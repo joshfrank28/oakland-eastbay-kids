@@ -19,7 +19,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 500,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "OPRYD's After School Arts Academy at Studio One Art Center provides TK–5th grade students with school pick-up from nearby schools (including Emerson Elementary), daily snacks, homework assistance, outdoor recreation, and rotating classes taught by master artists in ceramics, painting, drawing, textiles, dance, drama, and music.",
     "id": "opryd-studio-one-art-center",
@@ -164,7 +164,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 540,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Hosted at Bushrod Recreation Center in North Oakland, OPRYD's Town Afterschool Program (TAP) serves elementary youth (K–5) from school dismissal until 6:00 PM (with adjusted Wednesday early-release hours), featuring homework assistance, STEAM projects, sports in the renovated gymnasium, arts and crafts, and healthy snacks.",
     "id": "opryd-bushrod-rec-center",
@@ -293,7 +293,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 540,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Located inside Dimond Park, Dimond Recreation Center operates OPRYD's Town Afterschool Program (TAP) following the OUSD school calendar, providing homework help, STEAM activities, theme-based games, arts and crafts, sports, and outdoor park recreation until 6:00 PM.",
     "id": "opryd-dimond-rec-center",
@@ -421,7 +421,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 540,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Montclair Recreation Center runs OPRYD's Town Afterschool Program for Kindergarten through 5th grade students alongside seasonal Town Camps, offering structured homework support, STEAM projects, sports, arts and crafts, and outdoor play adjacent to Montclair Park.",
     "id": "opryd-montclair-rec-center",
@@ -544,7 +544,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 540,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Operating out of the newly rebuilt facility in Mosswood Park, Mosswood Recreation Center offers OPRYD's Town Afterschool Program with student pickups from select neighboring elementary schools, homework support, computer access, arts and crafts, dance studio activities, and outdoor court play.",
     "id": "opryd-mosswood-rec-center",
@@ -678,7 +678,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 540,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Located in historic DeFremery Park in West Oakland, DeFremery Recreation Center runs OPRYD's Town Afterschool Program Monday through Friday until 6:00 PM with homework help, games, physical and cultural enrichment activities, and snacks, alongside access to courts, fields, and seasonal community programming.",
     "id": "opryd-defremery-rec-center",
@@ -804,7 +804,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 540,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Adjacent to the East Oakland Sports Center in Brookfield Village, Ira Jinkins Recreation Center hosts OPRYD's Town Afterschool Program from school dismissal until 6:00 PM, offering homework assistance, enrichment games, sports, and healthy snacks for East Oakland elementary youth.",
     "id": "opryd-ira-jinkins-rec-center",
@@ -929,7 +929,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 80,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "City-sponsored cultural arts center in Downtown Oakland housing resident youth programs through the Malonga Arts Collective, including Dimensions Dance Theater's Rites of Passage after-school program (ages 8–18: West African, Haitian, Cuban, Brazilian, Modern/Jazz, Hip Hop, Tap, Ballet, percussion), Omulu Capoeira (ages 7+), and African Queens Dance Company.",
     "id": "opryd-malonga-casquelourd-arts",
@@ -1324,7 +1324,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "YMCA of the East Bay operates youth development and Y-Kids after-school care programs anchored by its main Oakland YMCA branch on Broadway (and M. Robinson Baker child care center on Market St), offering indoor group swim lessons, youth basketball clinics and seasonal winter leagues, homework support, recreation, and early-dismissal coverage until 6:00 PM.",
     "id": "ymca-east-bay-oakland",
@@ -1447,7 +1447,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Girls Inc. of Alameda County delivers research-based after-school enrichment, STEM education, literacy support, and leadership programming for girls in grades TK–12 at its Simpson Center in Downtown Oakland, Concordia Park, and 9 OUSD school sites.",
     "id": "girls-inc-alameda-county",
@@ -1677,7 +1677,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Located beside Lake Merritt, Junior Center of Art and Science (operating as East Bay Creative Lab) runs hands-on STEAM and studio art after-school classes including carpentry, comics and zines, printmaking, stop-motion animation, and studio art for kids and teens.",
     "id": "junior-center-of-art-and-science",
@@ -1921,7 +1921,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Creative Growth Art Center's Saturday Youth Program provides a year-round studio arts environment for teens and young adults ages 15–22 with developmental disabilities to work across painting, drawing, ceramics, and textile mediums.",
     "id": "creative-growth-saturday-youth-program",
@@ -2036,7 +2036,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Neighborhood ceramics studio on Piedmont Ave offering youth pottery classes, seasonal youth camps (ages 6–16), family workshops, and 6-week wheel-throwing and handbuilding courses (ages 15–17 may join general classes with a parent/guardian).",
     "id": "kollektiv-clay-studio",
@@ -2152,7 +2152,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 115,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Dedicated children's visual arts studio on Shattuck Ave running structured After School Art Club semesters grouped by age (Wanderers age 4, Discoverers ages 5–8, Creators ages 9–12) plus single-day school-holiday art camps.",
     "id": "small-steps-art-studio",
@@ -2247,7 +2247,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Montclair neighborhood visual arts studio offering weekly 12-week semester classes across age tiers (Art Explorers ages 4.5–7, Art Foundations ages 8–11, and Independent Studio for teens up to 17), plus Saturday afternoon drop-ins and break camps.",
     "id": "corner-house-studio-montclair",
@@ -2376,7 +2376,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 130,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Specialized Rockridge-area studio led by Dana offering hands-on weekly after-school ceramics sessions where school-aged children conceptualize, hand-build, and glaze functional ceramic pieces.",
     "id": "ceramics-after-school-danas-studio",
@@ -2460,7 +2460,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 100,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "North Oakland youth arts center offering after-school and weekend classes in hip-hop, contemporary, modern, and African-based dance, martial arts, and movement-based theater, plus auditioned Junior and Teen Performance Companies.",
     "id": "destiny-arts-center-oakland",
@@ -2587,7 +2587,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 45,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "After-school choral music education and performance program (part of the Oakland Interfaith Gospel Choir family) with tiered ensembles from Miracles Elementary Chorus to auditioned Concert Chorus and Chamber Singers.",
     "id": "oakland-youth-chorus-oigc",
@@ -2823,7 +2823,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 198,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Classical ballet academy on Piedmont Avenue offering progressive training from Pre-Ballet and Primary (ages 3.5–8) through Youth Program Levels 1–6 (ages 7+), culminating in seasonal performances.",
     "id": "oakland-ballet-school",
@@ -2952,7 +2952,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 80,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Culturally sustaining Downtown Oakland music conservatory offering after-school instrumental lessons, jazz bands, and targeted ensembles such as Afterschool Jazz for Girls, with instruments often provided as needed.",
     "id": "oakland-public-conservatory-of-music",
@@ -3175,7 +3175,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 75,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Laurel District performing arts center offering non-competitive dance (ballet, tap, hip-hop, contemporary), musical theater, tumbling, circus, and aerial silks, plus an after-school program with pickup from nearby schools.",
     "id": "kids-n-dance-n-theater-arts-oakland",
@@ -3308,7 +3308,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 235,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Jack London rock band workshop matching youth musicians ages 8–17 by age and instrument for weekly 2-hour rehearsals with professional musicians, culminating in a live concert at an East Bay music venue.",
     "id": "bandworks-oakland",
@@ -3435,7 +3435,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Rites of Passage (ROP) youth dance program at Malonga Casquelourd Center teaching Guinea West African, Haitian, jazz, ballet, hip-hop, and tap after school and on Saturdays.",
     "id": "dimensions-dance-theater-rites-of-passage",
@@ -3550,7 +3550,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 125,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Multi-year workforce and STEM leadership program for high school students at Chabot Space & Science Center. Galaxy Explorers lead live science demonstrations, assist with planetarium shows, and collaborate in inquiry teams focused on engineering, climate tech, or digital media.",
     "id": "chabot-galaxy-explorers",
@@ -3773,7 +3773,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Oakland-headquartered organization offering youth workshops, code clubs, and seasonal multi-day camps focused on computer science, game design, AI, and web development for ages 7–18 across Bay Area partner sites and virtual platforms.",
     "id": "black-girls-code-oakland",
@@ -3900,7 +3900,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "After-school and weekend math learning center at Broadway & 51st serving Rockridge, Piedmont Ave, Montclair, and Grand Lake families. Uses individualized learning plans built from an initial diagnostic assessment for catch-up, grade-level support, and advanced math enrichment.",
     "id": "mathnasium-rockridge",
@@ -4026,7 +4026,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 190,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Structured after-school math and reading enrichment center in Rockridge on College Avenue. Students attend in-person or virtual sessions twice weekly and complete daily individualized practice packets spanning counting through calculus and college-prep reading.",
     "id": "kumon-oakland-rockridge",
@@ -4166,7 +4166,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Local Oakland coding and robotics studio near Montclair offering weekly after-school classes, 8-week courses, and drop-in workshops in Scratch, digital art/animation, game development, and \"The Robot Lab\" using LEGO Education Computer Science & AI robotics kits.",
     "id": "oakland-coders-club",
@@ -4289,7 +4289,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Hands-on maker and engineering lab hosted at Artthaus Studio in Oakland offering after-school programs and school-break camps focused on 3D printing, laser cutting, robotics, and maker design.",
     "id": "3dmakercamp-oakland",
@@ -4411,7 +4411,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Community-first 501(c)(3) youth soccer club active since 1974 serving boys and girls ages 6–18 across recreational and NorCal competitive travel teams with USSF-licensed coaching.",
     "id": "oakland-soccer-club",
@@ -4531,7 +4531,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 220,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Major East Bay youth soccer club formed by Bay Oaks and Rockridge Soccer, offering EBU Juniors (U5–U8), EBU Rec (U10–U19), and Bay Oaks Competitive travel pathways (U8–U19).",
     "id": "east-bay-united-bay-oaks",
@@ -4662,7 +4662,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 50,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Montclair Soccer Club (operating under DBA Clippers FC) runs recreational soccer for U4–U19 and competitive Clippers FC travel teams with professional academy coaching.",
     "id": "montclair-soccer-club-clippers-fc",
@@ -4780,7 +4780,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 75,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Large community baseball and softball league serving over 1,200 youth from Tee Ball and Farm up through Majors, Juniors, Seniors, and Challenger divisions across North and South Oakland.",
     "id": "north-oakland-little-league",
@@ -4897,7 +4897,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Oakland Metropolitan Babe Ruth League transitions Oakland youth players onto full 90-foot baseball diamonds for ages 13–18 alongside younger Cal Ripken divisions and summer tournament play.",
     "id": "oakland-babe-ruth",
@@ -4995,7 +4995,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Operated by Sharks Ice in Uptown Oakland with both NHL-sized and Olympic-sized rinks, offering Learn to Skate (ages 3+), Hockey 101, Oakland Bears youth hockey leagues, and figure skating freestyle sessions.",
     "id": "oakland-ice-center-sharks-ice",
@@ -5141,7 +5141,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 250,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Nationally recognized 501(c)(3) youth rowing club founded in 1974 on the Oakland Estuary, offering middle school rowing, competitive high school racing teams, and summer Learn-to-Row camps.",
     "id": "oakland-strokes",
@@ -5268,7 +5268,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 620,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Volunteer-run 501(c)(3) rowing club on Lake Merritt offering a Youth Competitive Program and introductory teen rowing opportunities in a scenic urban lake setting.",
     "id": "lake-merritt-rowing-club-youth",
@@ -5386,7 +5386,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 135,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Scenic five-court lighted public tennis stadium built into a tree-lined canyon, hosting City of Oakland youth beginner lessons, after-school clinics, and seasonal junior camps.",
     "id": "davie-tennis-stadium-youth",
@@ -5498,7 +5498,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 120,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Community-focused nonprofit USA Swimming club practicing out of DeFremery Pool in West Oakland, offering Development 1 & 2 bridge groups as well as Junior and Senior competitive squads.",
     "id": "oakland-undercurrent-swim-team",
@@ -5590,7 +5590,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 80,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Touchstone Climbing's West Oakland flagship gym offering 4- and 8-week After-School Climbing Camps (ages 7–12) as well as Kids Club, Youth Club, and Development/Training Teams (ages 7–18) focused on top-rope belaying, bouldering, gym safety, and movement.",
     "id": "touchstone-pacific-pipe",
@@ -5712,7 +5712,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Historic Uptown Oakland climbing gym offering a progressive youth pathway: 8-week After-School Camps (ages 7–12), Kids Club (ages 7–11, Mon 4–6 PM), Youth Club (ages 12+, Tue/Thu 4–6 PM), and Development, Training, and Competition Teams.",
     "id": "touchstone-great-western-power-co",
@@ -5802,7 +5802,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Premier downtown Oakland fencing club near 12th Street BART offering Beginning and Intermediate Youth classes in both Epee and Foil, bundling footwork, bladework, conditioning, and open bouting.",
     "id": "east-bay-fencers-gym",
@@ -5926,7 +5926,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "West Oakland circus arts and physical training studio offering year-round youth classes and troupes in tumbling, acrobatics, trapeze, rope, and aerial silks for toddlers through teens.",
     "id": "kinetic-arts-center",
@@ -6269,7 +6269,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 80,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Afro-Brazilian Capoeira program at the Malonga Casquelourd Center for the Arts combining martial arts, acrobatics, rhythm, music, and cultural movement for youth and teens ages 7 and up.",
     "id": "omulu-capoeira-oakland",
@@ -6392,7 +6392,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Grand Lake martial arts studio running the age-specific SKILLZ curriculum (Basic ages 4–6, Core ages 7–9, Extreme ages 10–15) focused on coordination, discipline, emotional control, and physical fitness.",
     "id": "bay-area-martial-arts-oakland",
@@ -6482,7 +6482,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 175,
-      "tier": "premium"
+      "tier": "$$"
     },
     "description": "Oakland No-Gi Brazilian Jiu-Jitsu academy offering a Littles Program (ages 4–7) centered on body awareness and coordination through games, and a Kids Program (ages 8–13) covering grappling technique and live training.",
     "id": "10th-planet-oakland",
@@ -6591,7 +6591,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 199,
-      "tier": "premium"
+      "tier": "$$"
     },
     "description": "Laurel District martial arts academy under Carlson Gracie lineage offering structured after-school Brazilian Jiu-Jitsu classes divided by age and experience, including Toddler BJJ (ages 3–6) and Kids BJJ groups (ages 8+ and 10+).",
     "id": "supreme-mma-oakland",
@@ -6705,7 +6705,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 4,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Oakland Zoo's Teen Wild Guides (TWG) is a structured teen volunteer and conservation leadership program where youth ages 13+ train as animal interpreters in the Valley Children's Zoo, monitor the goat and sheep barn, and educate visitors about wildlife conservation.",
     "id": "oakland-zoo-teen-wild-guides",
@@ -6811,7 +6811,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Acta Non Verba: Youth Urban Farm Project engages East and West Oakland youth in sustainable agriculture, organic gardening, healthy cooking, nutrition, homework support, arts, and financial literacy at Tassafaronga Farm and West Oakland Farm Park (2847 Peralta St).",
     "id": "acta-non-verba-youth-urban-farm",
@@ -7055,7 +7055,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Operating out of Joaquin Miller Park in the Oakland Hills, Wild Earth Kids immerses youth ages 6–12 in ancestral survival skills, archery, fire-making, wildlife tracking, and redwood forest exploration during school breaks and summer weeks.",
     "id": "wild-earth-kids-joaquin-miller",
@@ -7403,7 +7403,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 165,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Founded in 1953 (historically the Oakland Chinese Community Center), SFCCC is Oakland Chinatown's oldest Chinese cultural institution offering weekday after-school and Saturday morning Mandarin and Cantonese classes, character writing, calligraphy, cultural arts, and AP Chinese exam prep.",
     "id": "shoong-family-chinese-cultural-center",
@@ -7530,7 +7530,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Iconic West Oakland non-profit industrial arts educational facility (56,000 sq ft) historically serving youth ages 8–18 in welding, blacksmithing, glassblowing, ceramics, woodworking, bike mechanics, and the Fuego Youth Leadership Program. Currently closed indefinitely with all classes and youth programs suspended due to severe financial hardships.",
     "gradeBands": [
@@ -7908,7 +7908,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Non-profit community dance studio in Glenview just off Park Blvd offering a TK–5 Afterschool Program (August–May) with insured van pickup from local schools, healthy snack, homework/activity time, and 1–2 daily dance classes (ballet, tap, jazz, hip-hop, African dance, tumbling/drama), plus recreational and performance-track youth and teen classes.",
     "gradeBands": [
@@ -8018,7 +8018,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "City of Oakland (OPRYD) Town After School Program at Redwood Heights Recreation Center offering structured games, physical activities, homework assistance, and enrichment/STEAM activities for K–5 students.",
     "gradeBands": [
@@ -8124,7 +8124,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 168,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Youth gymnastics studio right on Park Blvd in Glenview offering kinder and grade-school classes focused on coordination, tumbling, balance, strength, and gym safety in a positive, non-competitive setting, plus seasonal camps.",
     "gradeBands": [
@@ -8248,7 +8248,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Traditional non-competitive Okinawan Karatedo dojo on Park Blvd below Glenview, focusing on health, fundamental karate technique, character development, and practical self-defense without tournament sparring for ages 4 and up.",
     "gradeBands": [
@@ -8345,7 +8345,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 95,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Long-running Temescal board game shop partnering with Bay Area Role Playing Games (Bay Area RPG) to host small-table youth Dungeons & Dragons clubs (capped around 7 or fewer players per table) led by professional Dungeon Masters, alongside weekday youth chess, MTG sorting, and Pokemon drop-ins.",
     "gradeBands": [
@@ -8450,7 +8450,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 160,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Community-oriented movement and circus arts gym right on the Emeryville/North Oakland border offering kids and teen parkour, ninja-style obstacle training, tumbling, acrobatics, juggling, aerial silks, and trapeze classes plus school-break camps.",
     "gradeBands": [
@@ -8560,7 +8560,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "501(c)(3) STEAM nonprofit serving Oakland and Piedmont K–12 students with FIRST LEGO League Explore (K–3), FIRST LEGO League Challenge (4–8), FIRST Tech Challenge (7–12), FIRST Robotics Competition teams, Maker Invention Studio, Tinker Toy Lab, and the community-accessible 10th Street FRC Practice Field in Oakland.",
     "gradeBands": [
@@ -8691,7 +8691,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Downtown/Chinatown cultural hub hosting independent community-led youth and intergenerational programs including GER Youth Center Mongolian language and youth sessions on Saturdays, Chinese folk dance, and seasonal cultural arts and calligraphy workshops.",
     "gradeBands": [
@@ -8781,7 +8781,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 90,
-      "tier": "moderate"
+      "tier": "$"
     },
     "description": "University-backed East Bay math enrichment circle serving Grades 1–12 through BMC Elementary (Levels I–III), BMC Upper (Grades 5–12), and Math Taught the Right Way (Grades 6–12) with in-person UC Berkeley campus and online/hybrid options.",
     "gradeBands": [
@@ -8871,7 +8871,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Flagship Oakland Symphony regional youth orchestra and training string ensemble led by conductor Omid Zoufonoun for qualified instrumentalists (strings ages 10+, full orchestra ages 11–22), performing concerts in Oakland with Sunday rehearsals in Pleasanton.",
     "gradeBands": [
@@ -8957,7 +8957,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 158,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Play-based Spanish immersion after-school program on Piedmont Avenue in Oakland serving TK–5th graders of all language levels through music, movement, storytelling, games, and art. Follows the OUSD school-year calendar with flexible 1–5 day/week enrollment, Saturday morning classes, and extended care covering OUSD minimum days.",
     "gradeBands": [
@@ -9043,7 +9043,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Private piano and voice instruction studio in Oakland near the Grand Lake Theater serving children, teens, and adults. Weekly 30-minute piano lessons (Faber Piano Adventures plus student-chosen music) and 60-minute voice lessons (including audition prep for Oakland School for the Arts and Woodminster Musicals) take place in a supportive, low-pressure home studio with relaxed twice-yearly recitals.",
     "gradeBands": [
@@ -9130,7 +9130,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "premium"
+      "tier": "$$$"
     },
     "description": "Youth and teen vertical dance classes at BANDALOOP Studios' 8,000-square-foot rigged headquarters in West Oakland. Through semester programs like Up the Walls (beginning and intermediate youth) and Teen Off the Walls, students learn wall-running, trampoline-wall techniques, and aerial choreography using harnesses and ropes under BANDALOOP's Culture of Safety.",
     "gradeBands": [
@@ -9238,7 +9238,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 151,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Long-standing martial arts school near the Oakland/Berkeley/Emeryville border teaching the Indonesian-American art Poekoelan Tjimindie Tulen. Offers Jungle Gym (ages 4–6), Kids Class (ages 6+), Kids Fighting Class (2nd & 4th Mondays), and teen/mixed-level classes emphasizing leadership, community, and non-fear-based self-defense.",
     "gradeBands": [
@@ -9356,7 +9356,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Fruitvale cultural center and home of Ginga Mundo Oakland Capoeira School led by Mestre Chipa (Lucivaldo de Oliveira). Youth classes (Ages 3–6 and Ages 7+) combine capoeira movement, acrobatics, Afro-Brazilian instruments, Portuguese songs, and monthly community kids rodas.",
     "gradeBands": [
@@ -9483,7 +9483,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Inclusive, non-profit martial arts and fitness gym in Downtown Oakland offering the Tuff Squad youth self-defense and martial arts program for ages 7–15 (all genders). Combines Brazilian Jiu-Jitsu, kickboxing, de-escalation, warm-ups, partner drills, and games.",
     "gradeBands": [
@@ -9591,7 +9591,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Soccer Shots Central East Bay offers non-competitive introductory soccer skills and character-building classes across East Bay parks and partner sites. The Premier program serves elementary students ages 5–8 with individual footwork, fitness, and team concepts in 30–40 minute weekly sessions.",
     "gradeBands": [
@@ -9712,7 +9712,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Mandarin Chinese after-school enrichment program offering both Heritage Language and Chinese as a Second Language (CSL) tracks for K–5 students. Families can choose 3-day (MWF) or 5-day (Mon–Fri) schedules, or Tue/Thu upper-elementary CSL sessions, combining structured Mandarin instruction with cultural activities and playtime.",
     "gradeBands": [
@@ -9816,7 +9816,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "East Bay Mandarin School (formerly associated with East Bay Chinese School) partners with Piedmont Language School and the Piedmont Recreation Department to offer after-school Mandarin classes for TK–5th grade students at Piedmont Middle School and Beach Elementary, covering Early Mandarin immersion through leveled reading and character-writing classes.",
     "gradeBands": [
@@ -9896,7 +9896,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 175,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Afrocentric Mandarin Chinese learning center on MacArthur Blvd offering Saturday School for Grades K–5 as well as individual and small-group tutoring. Curriculum blends Mandarin immersion with thematic cultural learning such as geography and cooking in the African Diaspora.",
     "gradeBands": [
@@ -9975,7 +9975,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Established Japanese language school operating out of Sycamore Congregational Church in El Cerrito. Offers graded Saturday in-person classes (plus a Friday online track) using official Japanese government-approved Kokugo textbooks to teach Japanese literacy, conversation, and cultural traditions for K–12 youth.",
     "gradeBands": [
@@ -10066,7 +10066,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 75,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Long-standing community Korean language and culture school serving East Bay families. Saturday morning children's classes group students by age and Korean proficiency, with optional afternoon enrichment add-ons including Taekwondo and K-Pop Dance.",
     "gradeBands": [
@@ -10196,7 +10196,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 290,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Alameda after-school language academy offering K–12 immersion and small-group classes in Spanish, French, Mandarin, Japanese, Korean, Italian, and Arabic. Aligned with the Alameda Unified School District (AUSD) calendar, the elementary after-school program combines daily language immersion with homework help, art, music, STEM, and early-dismissal coverage, plus dedicated year-round tween and teen classes. Offers youth after-school and weekend immersion classes in Spanish, French, Mandarin, Japanese, and Korean.",
     "gradeBands": [
@@ -10739,7 +10739,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "$$"
+      "tier": "$$$"
     },
     "description": "Open-enrollment Hebrew language and Jewish cultural after-school program operated by JCC East Bay in North Berkeley. Designed for TK through 5th grade students, families can choose full-time or part-time Edah Hebrew/Jewish learning pathways or combine them with Traditional Berkeley Afterschool (BAS), running from school dismissal through 6:00 PM.",
     "gradeBands": [
@@ -10822,7 +10822,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "$$$"
+      "tier": "$$"
     },
     "description": "Long-standing West Berkeley language school offering private and sibling/small-pod Spanish lessons for children and teens taught by native-speaking instructors. Lessons use age-appropriate, interactive activities tailored to each student's pace to build listening, speaking, reading, and writing skills with flexible weekday afternoon or Saturday scheduling.",
     "gradeBands": [
@@ -10953,7 +10953,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "paid"
+      "tier": "$$"
     },
     "description": "In-person seasonal theatre classes and workshops for grades 1–12 during Fall, Winter, and Spring terms, covering acting, improv, play creation, filmmaking, musical theatre dance, and specialized teen programs.",
     "gradeBands": [
@@ -11046,7 +11046,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 260,
-      "tier": "premium"
+      "tier": "$$"
     },
     "description": "Community music education and after-school classes in Berkeley offering beginner group classes (violin, viola, cello, piano, ukulele), private lessons, Youth Chamber Music ensembles (ages 10–18), and the John Adams Young Composers Program.",
     "gradeBands": [
@@ -11140,7 +11140,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Youth Arts and Teen Studio after-school art classes and studio workshops held at Kala Art Institute's Gallery & Community Classrooms on San Pablo Avenue.",
     "gradeBands": [
@@ -11232,7 +11232,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Semester-based Youth and Teen Dance Program in modern, ballet, jazz, hip-hop, and creative movement from early childhood through high school, operating in Elmwood and Downtown Berkeley studios.",
     "gradeBands": [
@@ -11326,7 +11326,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "paid"
+      "tier": "$$"
     },
     "description": "Youth musical theatre training and production programs (KidStage and TeenStage) at the historic Julia Morgan Theater on College Avenue, covering singing, acting, and stage performance.",
     "gradeBands": [
@@ -11419,7 +11419,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "budget"
+      "tier": "$"
     },
     "description": "Nonprofit design and construction school in West Berkeley offering after-school builder clubs and weekend workshops in woodworking, welding, architecture, and hands-on fabrication for girls and gender-expansive youth ages 9–18.",
     "gradeBands": [
@@ -11508,7 +11508,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 175,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Youth climbing clubs and competitive/developmental teams at Touchstone's Berkeley Ironworks, including Kids Club (ages 7–11), Youth Club (ages 12+), and Team Touchstone squads.",
     "gradeBands": [
@@ -11601,7 +11601,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "YMCA of the East Bay hub in Downtown Berkeley offering indoor group swim lessons, youth basketball clinics and seasonal leagues, school-age before/after-school care (Y-Kids and Y Scholars for TK–8), teen leadership (Youth & Government), and community youth development programs.",
     "gradeBands": [
@@ -11698,7 +11698,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "budget"
+      "tier": "$"
     },
     "description": "City of Berkeley non-competitive after-school swim program for youth ages 6–18 focusing on endurance, turns, and stroke refinement (freestyle, backstroke, breaststroke, butterfly) at West Campus Pool and King Pool.",
     "gradeBands": [
@@ -11792,7 +11792,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 120,
-      "tier": "budget"
+      "tier": "$"
     },
     "description": "Municipal recreation programs run by the City of Alameda Recreation and Park Department (ARPD), offering after-school enrichment classes, youth sports, arts, STEAM, and Recreation Afterschool Program (RAP) activities across city parks and community centers.",
     "gradeBands": [
@@ -11896,7 +11896,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 20,
-      "tier": "budget"
+      "tier": "$"
     },
     "description": "Dedicated youth clubhouse offering daily after-school care, homework help, sports, arts, technology labs, and leadership clubs for Alameda youth and teens, with extended early-dismissal Wednesday hours and Teen Nights.",
     "gradeBands": [
@@ -12106,7 +12106,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 110,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Official school of the Alameda Civic Ballet offering structured classical and contemporary ballet training for youth ages 5–18, from Creative Movement and Pre-Ballet through Tween/Teen and Pre-Professional tracks with seasonal performances.",
     "gradeBands": [
@@ -12215,7 +12215,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Community arts center hosting recurring after-school and weekend youth classes—including karate, world dance, music, and visual arts—alongside multicultural youth arts programming in Alameda.",
     "gradeBands": [
@@ -12314,7 +12314,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 225,
-      "tier": "moderate"
+      "tier": "$"
     },
     "description": "Nonprofit community sailing center launching from Encinal Boat Ramp (next to Encinal High School), offering seasonal after-school beginner and intermediate youth sailing classes, Wednesday afternoon sessions, and weekend sailing.",
     "gradeBands": [
@@ -12412,7 +12412,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 95,
-      "tier": "budget"
+      "tier": "$"
     },
     "description": "Volunteer-run nonprofit youth soccer club serving Alameda K–12 players across recreational and competitive divisions, with after-school weekday team practices and weekend matches at city parks including Tillman, Godfrey, and Atlantic Fields.",
     "gradeBands": [
@@ -12506,7 +12506,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Large indoor and outdoor turf sports facility at Alameda Point (operating with Sofive Alameda) offering youth soccer leagues, Lil' Kickers skill classes, multi-sport training, and court sports such as basketball and volleyball.",
     "gradeBands": [
@@ -12606,7 +12606,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$$"
     },
     "description": "Dedicated after-school math learning center providing personalized math instruction, foundational skill building, and homework support for K–12 students using customized learning plans.",
     "gradeBands": [
@@ -12711,7 +12711,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": 475,
-      "tier": "premium"
+      "tier": "$"
     },
     "description": "Youth development organization providing daily AUSD-aligned after-school care and enrichment for elementary and middle-school youth, featuring STEM exploration, arts, leadership development, and homework support.",
     "gradeBands": [
@@ -12799,7 +12799,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "premium"
+      "tier": "$$"
     },
     "description": "Performance-based music school combining weekly private instrument lessons (guitar, bass, drums, vocals, keys) with group band rehearsals and live shows for K–12 students through Rookies, Rock 101, and Performance programs.",
     "gradeBands": [
@@ -12907,7 +12907,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "$$"
+      "tier": "$"
     },
     "description": "Open-enrollment seasonal youth and teen recreation classes offered by the City of Piedmont Recreation Department across creative arts, music and dance, STEM, and youth sports. Non-residents are welcome to enroll once general non-resident registration opens one week after Piedmont residents.",
     "gradeBands": [
@@ -13002,7 +13002,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "$$"
+      "tier": "$"
     },
     "description": "Year-round youth group and private swim lessons hosted at the municipal Piedmont Community Pool. Open to both Piedmont residents and non-resident East Bay families through the city's aquatics registration portal.",
     "gradeBands": [
@@ -13091,7 +13091,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "$$$"
+      "tier": "$$"
     },
     "description": "Year-round USA Swimming sanctioned competitive youth swim team training out of Piedmont Community Pool and regional partner pools. Offers multi-tiered training groups for youth swimmers ages 6–18 across the East Bay.",
     "gradeBands": [
@@ -13277,7 +13277,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "$$$"
+      "tier": "$$"
     },
     "description": "Regional youth choral music program serving Kindergarten through 12th grade across Kinder Choirs, Training Department (Grades 1–7), and Performing Department (Grades 5–12). Headquartered on Grand Avenue on the Piedmont/Oakland border, with rehearsals and recitals held in Piedmont and Oakland facilities.",
     "gradeBands": [
@@ -13368,7 +13368,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 190,
-      "tier": "$$$"
+      "tier": "$$"
     },
     "description": "Brazilian Jiu-Jitsu and self-defense academy affiliated with the Six Blades Jiu-Jitsu Association on Grand Avenue in Piedmont. Offers age-grouped youth classes including Ninja Tods, Little Samurais (ages 8–12), and Youth Ronin for teens.",
     "gradeBands": [
@@ -13546,7 +13546,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 135,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Nonprofit gymnastics, tumbling, and circus arts facility offering year-round monthly after-school and weekend recreational classes for kids and teens, plus competitive USAG team tracks. Students learn floor tumbling, bars, beam, vault, flexibility, and strength in age- and skill-grouped classes.",
     "gradeBands": [
@@ -13657,7 +13657,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 135,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Play-based movement, acrobatics, parkour, aerial arts, and circus studio offering weekly youth classes for school-age kids through teens. Classes build spatial coordination, tumbling, vaulting, and aerial fundamentals using a flexible credit-based membership or class-pack system.",
     "gradeBands": [
@@ -13753,7 +13753,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "Public municipal aquatics programming at the Emeryville Center of Community Life (ECCL) Pool, offering seasonal group swim lessons (Levels 1–4 covering water safety, floating, breath control, and strokes) for youth ages 6–12+, private swim instruction, and youth recreational swim. Open to residents and non-residents.",
     "gradeBands": [
@@ -13847,7 +13847,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 120,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Inclusive martial arts gym at 46th and Adeline offering Kids Brazilian Jiu-Jitsu (Gi) and Youth Martial Arts (MMA) classes. Youth sessions blend technical grappling instruction, coordination warm-ups, self-defense, and game-based learning in a supportive, beginner-friendly setting.",
     "gradeBands": [
@@ -14033,7 +14033,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "In-store private music instruction studio inside Guitar Center Emeryville offering one-on-one lessons for kids, teens, and beginners through advanced players across guitar, bass, piano, drums, ukulele, and vocals. Flexible weekday afternoon and weekend scheduling tailored to each student's pace.",
     "gradeBands": [
@@ -14130,7 +14130,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$"
     },
     "description": "Municipal youth enrichment, music, and recreational sports classes offered seasonally during the school year at Marina Community Center and local San Leandro facilities.",
     "gradeBands": [
@@ -14221,7 +14221,7 @@
       "financialAid": true,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "low"
+      "tier": "$"
     },
     "description": "After-school youth development, homework support, enrichment, and recreation programs operating at participating elementary/middle school sites and the main Clubhouse for teens.",
     "gradeBands": [
@@ -14395,7 +14395,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Community youth soccer league offering developmental and competitive club soccer streams for boys and girls across fall and spring seasons in San Leandro.",
     "gradeBands": [
@@ -14487,7 +14487,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$"
     },
     "description": "Year-round heated municipal pool offering youth swim lessons, water safety instruction, and recreational swim sessions managed by San Leandro Recreation & Parks.",
     "gradeBands": [
@@ -14579,7 +14579,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "high"
+      "tier": "$$$"
     },
     "description": "Year-round after-school and weekend math tutoring center offering customized learning plans for K-12 students based on an initial diagnostic assessment.",
     "gradeBands": [
@@ -14670,7 +14670,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": 180,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "After-school math and reading enrichment center combining twice-weekly in-center instruction with structured daily worksheet practice for K-12 students.",
     "gradeBands": [
@@ -14759,7 +14759,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Long-running San Leandro dojo offering youth martial arts classes (Kajukenbo, Kenpo, Tae Kwon Do, BJJ) and a dedicated after-school program.",
     "gradeBands": [
@@ -14851,7 +14851,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "Youth gymnastics studio offering progressive skill-building classes from early elementary Little Gymnasts through Big Gymnasts levels Monday through Saturday.",
     "gradeBands": [
@@ -14938,7 +14938,7 @@
       "financialAid": false,
       "isFree": false,
       "monthlyEstimate": null,
-      "tier": "moderate"
+      "tier": "$$"
     },
     "description": "San Leandro dance studio offering after-school and weekend youth instruction in ballet, tap, jazz, hip-hop, and tumbling combos.",
     "gradeBands": [
@@ -15067,7 +15067,7 @@
     "cost": {
       "display": "~$150–$210/mo per subject (free assessment)",
       "monthlyEstimate": 180,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15183,7 +15183,7 @@
     "cost": {
       "display": "~$150–$210/mo per subject (free assessment)",
       "monthlyEstimate": 180,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15298,7 +15298,7 @@
     "cost": {
       "display": "~$150–$210/mo per subject (free assessment)",
       "monthlyEstimate": 180,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15413,7 +15413,7 @@
     "cost": {
       "display": "~$150–$210/mo per subject (free assessment)",
       "monthlyEstimate": 180,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15528,7 +15528,7 @@
     "cost": {
       "display": "~$150–$210/mo per subject (free assessment)",
       "monthlyEstimate": 180,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15643,7 +15643,7 @@
     "cost": {
       "display": "Contact center for monthly plan (free assessment)",
       "monthlyEstimate": null,
-      "tier": "premium",
+      "tier": "$$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15757,7 +15757,7 @@
     "cost": {
       "display": "Contact center for monthly plan (free assessment)",
       "monthlyEstimate": null,
-      "tier": "premium",
+      "tier": "$$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15875,7 +15875,7 @@
     "cost": {
       "display": "Contact for 1:1 tutoring rates",
       "monthlyEstimate": null,
-      "tier": "premium",
+      "tier": "$$$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -15969,7 +15969,7 @@
     "cost": {
       "display": "Contact for tutoring rates (ask about sliding scale)",
       "monthlyEstimate": null,
-      "tier": "premium",
+      "tier": "$$$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -16083,7 +16083,7 @@
     "cost": {
       "display": "Contact center for intensive program tuition",
       "monthlyEstimate": null,
-      "tier": "premium",
+      "tier": "$$$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -16193,7 +16193,7 @@
     "cost": {
       "display": "Contact center for monthly tuition",
       "monthlyEstimate": null,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -16287,7 +16287,7 @@
     "cost": {
       "display": "Contact center for personalized plan pricing",
       "monthlyEstimate": null,
-      "tier": "premium",
+      "tier": "$$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -16394,7 +16394,7 @@
     "cost": {
       "display": "Contact for monthly after-school tuition",
       "monthlyEstimate": null,
-      "tier": "moderate",
+      "tier": "$$",
       "isFree": false,
       "financialAid": false,
       "aidNotes": ""
@@ -16486,7 +16486,7 @@
     "cost": {
       "display": "Varies by session (early-bird discounts & financial aid)",
       "monthlyEstimate": null,
-      "tier": "low",
+      "tier": "$",
       "isFree": false,
       "financialAid": true,
       "aidNotes": "Early-bird registration discounts and need-based scholarships available via Berkeley Chess School."
@@ -16603,7 +16603,7 @@
     "cost": {
       "display": "Sliding scale / scholarships available (nonprofit)",
       "monthlyEstimate": null,
-      "tier": "low",
+      "tier": "$",
       "isFree": false,
       "financialAid": true,
       "aidNotes": "501(c)(3) nonprofit offering accessible tuition and scholarships for youth speech and debate."

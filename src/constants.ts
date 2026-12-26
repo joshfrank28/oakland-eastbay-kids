@@ -259,6 +259,33 @@ export function getActivitySubcategories(
   return opts.filter((o) => o.patterns.some((re) => re.test(text))).map((o) => o.key);
 }
 
+export function getCostTierRank(cost: { isFree?: boolean; tier?: string }): number {
+  if (cost.isFree || cost.tier === 'free') return 0;
+  if (cost.tier === '$' || cost.tier === 'low' || cost.tier === 'budget') return 1;
+  if (cost.tier === '$$' || cost.tier === 'moderate' || cost.tier === 'paid') return 2;
+  if (cost.tier === '$$$' || cost.tier === 'high' || cost.tier === 'premium') return 3;
+  if (cost.tier === '$$$$') return 4;
+  return 2;
+}
+
+export function formatCostTier(cost: { isFree?: boolean; tier?: string }): 'FREE' | '$' | '$$' | '$$$' | '$$$$' {
+  const rank = getCostTierRank(cost);
+  if (rank === 0) return 'FREE';
+  if (rank === 1) return '$';
+  if (rank === 2) return '$$';
+  if (rank === 3) return '$$$';
+  return '$$$$';
+}
+
+export function getCostTierLabel(cost: { isFree?: boolean; tier?: string }): string {
+  const rank = getCostTierRank(cost);
+  if (rank === 0) return 'Free';
+  if (rank === 1) return 'Budget-friendly ($)';
+  if (rank === 2) return 'Moderate ($$)';
+  if (rank === 3) return 'Higher-cost ($$$)';
+  return 'Premium / 1:1 ($$$$)';
+}
+
 export function getCategoryColor(cat: string) {
   return (
     CATEGORY_COLORS[cat as PrimaryCategory] || {
