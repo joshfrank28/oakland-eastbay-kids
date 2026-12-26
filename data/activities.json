@@ -7932,8 +7932,8 @@
       "12"
     ],
     "id": "east-bay-dance-center-glenview",
-    "lat": 37.8073,
-    "lng": -122.2222,
+    "lat": 37.8072,
+    "lng": -122.2218,
     "name": "East Bay Dance Center",
     "neighborhood": "Glenview",
     "organization": "East Bay Dance Center",
@@ -8139,8 +8139,8 @@
       "5"
     ],
     "id": "park-gymnastics-glenview",
-    "lat": 37.8073,
-    "lng": -122.2222,
+    "lat": 37.8074,
+    "lng": -122.2217,
     "name": "Park Gymnastics",
     "neighborhood": "Glenview",
     "organization": "Park Gymnastics",
@@ -15018,8 +15018,8 @@
     "programType": "after_school",
     "neighborhood": "Glenview",
     "address": "4226 Park Blvd, Oakland, CA 94602",
-    "lat": 37.8073,
-    "lng": -122.2222,
+    "lat": 37.8074,
+    "lng": -122.2217,
     "primaryCategory": "Academic & Chess",
     "categories": [
       "Academic & Chess"

@@ -162,8 +162,30 @@ export function ActivityMap({
     layer.clearLayers();
     markerMapRef.current.clear();
 
+    // Group co-located programs so multiple pins on the same building don't stack invisibly
+    const coordGroups = new Map<string, Activity[]>();
     activities.forEach((act) => {
       if (typeof act.lat !== 'number' || typeof act.lng !== 'number') return;
+      const key = `${act.lat.toFixed(4)},${act.lng.toFixed(4)}`;
+      const list = coordGroups.get(key);
+      if (list) list.push(act);
+      else coordGroups.set(key, [act]);
+    });
+
+    activities.forEach((act) => {
+      if (typeof act.lat !== 'number' || typeof act.lng !== 'number') return;
+      const key = `${act.lat.toFixed(4)},${act.lng.toFixed(4)}`;
+      const group = coordGroups.get(key) || [act];
+      let plotLat = act.lat;
+      let plotLng = act.lng;
+      if (group.length > 1) {
+        const idx = group.indexOf(act);
+        const angle = (2 * Math.PI * idx) / group.length;
+        const radius = 0.00014; // ~15 meters visual separation
+        plotLat += radius * Math.cos(angle);
+        plotLng += radius * Math.sin(angle);
+      }
+
       const color = getCategoryColor(act.primaryCategory);
       const isActive = act.id === highlightedId;
       const size = isActive ? 22 : 16;
@@ -176,7 +198,7 @@ export function ActivityMap({
         popupAnchor: [0, -10],
       });
 
-      const marker = L.marker([act.lat, act.lng], {
+      const marker = L.marker([plotLat, plotLng], {
         icon,
         zIndexOffset: isActive ? 1000 : 0,
       });

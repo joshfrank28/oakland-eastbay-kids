@@ -21,7 +21,7 @@ export async function fetchActivities(): Promise<{
   }
 
   try {
-    const res = await fetch(`${import.meta.env.BASE_URL}catalog.json`);
+    const res = await fetch(`${import.meta.env.BASE_URL}catalog.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data: Activity[] = await res.json();
     return { activities: data, offline: false, staticMode: true };
