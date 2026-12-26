@@ -1770,6 +1770,27 @@ textarea {
   border-color: var(--ink-primary);
 }
 
+.reviews-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.review-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.review-group + .review-group {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+
 .review-item {
   background: var(--bg-surface);
   border: 1px solid var(--border);

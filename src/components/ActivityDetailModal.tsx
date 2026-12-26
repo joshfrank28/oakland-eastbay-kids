@@ -38,12 +38,40 @@ export function ActivityDetailModal({
 
   const rs = activity.reviewsSummary;
   const scrapedReviews = activity.scrapedReviews || [];
+  const uniqueSources = (() => {
+    const seen = new Set<string>();
+    return (rs.sources || []).filter((src) => {
+      const key = (src.name || '').trim().toLowerCase();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  })();
+  const reviewGroups = (() => {
+    const map = new Map<string, { key: string; author: string; source: string; sourceUrl: string; texts: string[] }>();
+    for (const rev of scrapedReviews) {
+      const key = `${(rev.author || '').trim().toLowerCase()}|${(rev.source || '').trim().toLowerCase()}`;
+      const existing = map.get(key);
+      if (existing) {
+        existing.texts.push(rev.text);
+      } else {
+        map.set(key, {
+          key,
+          author: rev.author,
+          source: rev.source,
+          sourceUrl: rev.sourceUrl,
+          texts: [rev.text],
+        });
+      }
+    }
+    return Array.from(map.values());
+  })();
   const hasExternalReviews =
     Boolean((rs.vibeSummary || '').trim()) ||
     (rs.lovedFor || []).length > 0 ||
     (rs.watchOuts || []).length > 0 ||
-    (rs.sources || []).length > 0 ||
-    scrapedReviews.length > 0;
+    uniqueSources.length > 0 ||
+    reviewGroups.length > 0;
 
   return (
     <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label={activity.name}>
@@ -228,12 +256,12 @@ export function ActivityDetailModal({
                     </div>
                   )}
 
-                  {rs.sources.length > 0 && (
+                  {uniqueSources.length > 0 && (
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, alignItems: 'center' }}>
                       <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ink-muted)' }}>
                         External Sources:
                       </span>
-                      {rs.sources.map((src, i) => (
+                      {uniqueSources.map((src, i) => (
                         <a
                           key={i}
                           href={src.url}
@@ -248,25 +276,29 @@ export function ActivityDetailModal({
                   )}
                 </div>
 
-                {scrapedReviews.length > 0 && (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                    {scrapedReviews.map((rev) => (
-                      <article key={rev.id} className="review-item">
+                {reviewGroups.length > 0 && (
+                  <div className="reviews-card" aria-label="Parent review highlights">
+                    {reviewGroups.map((group) => (
+                      <div key={group.key} className="review-group">
                         <div className="review-item-head">
                           <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-                            <span className="review-author">{rev.author}</span>
+                            <span className="review-author">{group.author}</span>
                             <a
-                              href={rev.sourceUrl}
+                              href={group.sourceUrl}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="review-source-tag"
                             >
-                              {rev.source} ↗
+                              {group.source} ↗
                             </a>
                           </div>
                         </div>
-                        <p className="review-text">&ldquo;{rev.text}&rdquo;</p>
-                      </article>
+                        {group.texts.map((text, idx) => (
+                          <p key={idx} className="review-text">
+                            &ldquo;{text}&rdquo;
+                          </p>
+                        ))}
+                      </div>
                     ))}
                   </div>
                 )}
