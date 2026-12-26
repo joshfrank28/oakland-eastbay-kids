@@ -12016,6 +12016,7 @@
       "min": 5
     },
     "categories": [
+      "Sports & Aquatics",
       "Multi-Activity"
     ],
     "city": "Berkeley",
@@ -12059,7 +12060,7 @@
     "name": "Downtown Berkeley YMCA — Youth & Teen Programs",
     "neighborhood": "Berkeley",
     "organization": "YMCA of the East Bay",
-    "primaryCategory": "Multi-Activity",
+    "primaryCategory": "Sports & Aquatics",
     "programType": "after_school",
     "region": "Inner East Bay",
     "registration": {
@@ -12097,7 +12098,8 @@
       "ymca",
       "after-school-care",
       "teen-leadership",
-      "youth-development"
+      "youth-development",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -14131,6 +14133,7 @@
       "min": 5
     },
     "categories": [
+      "Sports & Aquatics",
       "Multi-Activity"
     ],
     "city": "Emeryville",
@@ -14174,7 +14177,7 @@
     "name": "Athletic Playground — Youth Movement, Parkour & Circus Classes",
     "neighborhood": "Emeryville",
     "organization": "Athletic Playground",
-    "primaryCategory": "Multi-Activity",
+    "primaryCategory": "Sports & Aquatics",
     "programType": "after_school",
     "region": "Inner East Bay",
     "registration": {

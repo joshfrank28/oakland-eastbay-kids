@@ -100,13 +100,12 @@ export const CATEGORY_COLORS: Record<PrimaryCategory, { hex: string; bg: string;
     bg: '#EAF6F1',
     text: '#1D5944',
     border: '#BCE0D2',
-    short: 'Library & Rec',
+    short: 'Library Programs',
   },
 };
 
 export const ALL_CATEGORIES: PrimaryCategory[] = [
   'Multi-Activity',
-  'Free Library & City Rec',
   'Full After-School Care',
   'Arts & Crafts',
   'Music & Performing Arts',
@@ -116,6 +115,7 @@ export const ALL_CATEGORIES: PrimaryCategory[] = [
   'Outdoor & Nature',
   'Language',
   'Academic & Chess',
+  'Free Library & City Rec',
 ];
 
 export const OAKLAND_NEIGHBORHOODS: string[] = [
