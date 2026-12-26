@@ -1,0 +1,4492 @@
+[
+  {
+    "address": "9777 Golf Links Rd, Oakland, CA 94605",
+    "ages": {
+      "label": "Grades K–8",
+      "max": 14,
+      "min": 5
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Outdoor & Nature",
+      "STEM & Coding"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 632-9525 ext. 210",
+      "email": "zoocamp@oaklandzoo.org",
+      "website": "https://www.oaklandzoo.org/zoocamp"
+    },
+    "cost": {
+      "aidNotes": "Oakland Zoo member discounts (~$35–$50 off), 10% sibling discount, and need-based scholarships available on application.",
+      "display": "$450–$550/wk summer & spring; $350–$385 4-day winter break",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 500,
+      "tier": "moderate"
+    },
+    "description": "Oakland Zoo's year-round seasonal day camp for Grades K–8 across Summer, Spring Break, Fall Break, and Winter Break. Combines guided zoo tours, animal close-ups, and behind-the-scenes zookeeper interactions with conservation games, storytelling, and nature play, including dedicated middle school tracks.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-oakland-zoo-zoocamp",
+    "lat": 37.7508,
+    "lng": -122.148,
+    "name": "Oakland Zoo — ZooCamp",
+    "neighborhood": "Oakland Hills",
+    "organization": "Oakland Zoo",
+    "primaryCategory": "Outdoor & Nature",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Seasonal registration typically opens late Sept (Fall), late Oct (Winter), late Jan (Spring), and early March (Summer). High demand; sessions fill quickly.",
+      "status": "seasonal",
+      "url": "https://www.oaklandzoo.org/zoocamp"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "External parents consider ZooCamp a memorable, hands-on animal and science experience for kids, though spots sell out almost immediately when registration opens.",
+      "lovedFor": [
+        "Immersive animal encounters and behind-the-scenes zoo experiences",
+        "Mix of science crafts, stories, puppet play, and outdoor learning in the Oakland hills",
+        "Full-day and extended care options that work well for working parents"
+      ],
+      "watchOuts": [
+        "Extremely high demand—sessions often sell out within hours of registration opening"
+      ],
+      "sources": [
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-zUZJ4rfjqHYEAGga7L8LLBnuzuNyWBop8k8bqFSrjQnQRwIPTvp50ZjG0vsLdpF39C8-F--0a-uLwThYp9-pA7vSEPEoZrf37sBbT26JPzqMNI82XQ6QcDBf1IjBJJ6uZjPncvRsziv76u6PQQ=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWH921ErAtS8JklEqthDIB68F-chKRb01hL9PysPQLkAleNByo5_lYpnaMA-wBb9iQBSGRI1Q7NqUCFSdwT2UNXo-_sllJ-qYjrX3sxkGE340-Z5Sw1L1Bg2mkkZ1RZkKbZPdVAFtmjp6_Hwlp9j87Jng3K9SFfGyLtD2LZBzpJ7S8vQnFz_-FztAWBlyivy1Tkz6j1hYAzx6J"
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9lxVMhIc2GrNa9nFB83rime91xWlGJjq7EJJRyEHGBV33cv1BJyBS-0jNtpy1V4v1XH_zjDLaniGlw5CYwsJzzy4W_3pab2G0nCNOD8abxqI1yZcejAx8YYcD6GQdiymc98enmHAxQJuwmbWZm0mOkb5I55Ov"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM–3:00 PM (extended care available)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Before care 8:00–9:00 AM (~$80–$100/session) and after care 3:30–5:30 PM (~$120–$200/session). Holiday break camps may run 9:00 AM–3:00 PM with half-day Thursdays and no Thursday after care.",
+      "schoolPickup": false,
+      "season": "Fall (Thanksgiving), Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-oakland-zoo-zoocamp-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWH921ErAtS8JklEqthDIB68F-chKRb01hL9PysPQLkAleNByo5_lYpnaMA-wBb9iQBSGRI1Q7NqUCFSdwT2UNXo-_sllJ-qYjrX3sxkGE340-Z5Sw1L1Bg2mkkZ1RZkKbZPdVAFtmjp6_Hwlp9j87Jng3K9SFfGyLtD2LZBzpJ7S8vQnFz_-FztAWBlyivy1Tkz6j1hYAzx6J",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents advise being ready the moment registration opens because ZooCamp is exceptionally popular and fills up within hours."
+      },
+      {
+        "id": "rev-camp-oakland-zoo-zoocamp-2",
+        "author": "510 Families & ActivityHero summaries",
+        "source": "510 Families",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-zUZJ4rfjqHYEAGga7L8LLBnuzuNyWBop8k8bqFSrjQnQRwIPTvp50ZjG0vsLdpF39C8-F--0a-uLwThYp9-pA7vSEPEoZrf37sBbT26JPzqMNI82XQ6QcDBf1IjBJJ6uZjPncvRsziv76u6PQQ==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Animal-loving kids enjoy guided zoo tours, animal encounters, whole-camp songs and games, and science-themed crafts with extended care available."
+      }
+    ],
+    "tags": [
+      "animals",
+      "conservation",
+      "school-breaks",
+      "extended-care",
+      "scholarships"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "365 45th St, Oakland, CA 94609",
+    "ages": {
+      "label": "Ages 6–13 (some K–5 tracks)",
+      "max": 13,
+      "min": 6
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Arts & Crafts",
+      "Free Library & City Rec"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 597-5027",
+      "email": "studioonartcenter@gmail.com",
+      "website": "https://cityofoakland.perfectmind.com"
+    },
+    "cost": {
+      "aidNotes": "City of Oakland subsidy and financial aid applications open in Jan/Feb for summer; Oakland resident fee discounts apply.",
+      "display": "~$195–$235 3-day break camp; ~$265–$370+/wk summer pod equivalent (Resident/Non-Resident)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 325,
+      "tier": "moderate"
+    },
+    "description": "Historic City of Oakland (OPRYD) visual arts center in Temescal offering youth art camps across Winter Break, Spring Break, and Summer. Young artists ages 6–13 (plus K–5 partner camps) explore ceramics, painting, drawing, sculpture, and mixed media in multi-week summer art pods and seasonal break workshops.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-studio-one-art-center",
+    "lat": 37.832721,
+    "lng": -122.25715,
+    "name": "Studio One Art Center — Youth Art Camps",
+    "neighborhood": "Temescal",
+    "organization": "Oakland Parks, Recreation & Youth Development (OPRYD)",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Managed through City of Oakland PerfectMind; summer financial aid and registration typically open in Jan/Feb.",
+      "status": "seasonal",
+      "url": "https://cityofoakland.perfectmind.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "East Bay locals value Studio One as an affordable, community-rooted city art center with real ceramics and painting studios, though instruction quality can vary by teacher.",
+      "lovedFor": [
+        "Much more affordable than private boutique East Bay art camps",
+        "Access to real studio media like ceramics, painting, and sculpture rather than basic crafts",
+        "Long-standing Temescal neighborhood community vibe"
+      ],
+      "watchOuts": [
+        "Depth and structure of instruction can vary depending on the assigned instructor",
+        "City-run registration is competitive and facilities are more utilitarian than private studios"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRz8Mh_RKfX-dkAQcZMrwKQlGpckNpx5FSM3igl2RI_hMgo6nVQ_ydq1QFMHhPsrJJRdI0FNTIcpkwOzdhyoIKsdJDD9y63k2SrU-rUxgX2f-879nqhdyxgH6FDMKWVClETENX0PfvHan_SMxBYn0t8R_pj3XAuLn8lcsE"
+        },
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyXMfifPr3qJL41uftAIYi0lE5RXBqvYgOHUa3Rf6kszK1M3k3ZPmhAMqe6V_Xz_h6lTOnPxecnF4UgsI79YeA3Eh67KX_Z_Xs39vVbIRA_eymR1WQRSrirTyRoLV_PpAaidkxyLfMjXpI7IKnRdLTvQ=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnT3xLuAEUfKcbBudtU29huFytf-xHEWxJEh-nsQlTurUPa3nelsFo8fbyLDtAOEQCoauxzrwgIYtvHS76TQ2DN2MPXlLPm5DbuopeDMnY8kO0EzDIHZW7nKI6MJfL9XhxRaC33S2Sm2zxylr5ZSxlLd6m-6dllHxeMsDHyjoDbFvL0HvZioHp9tWxaB4ug7aHPYuFGnWVdw=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIfkEh-D5aLCqLmibTcNUU2vWY8KVrQ6X0L-46dgPMfGbTNZC9e7yo-zr4KalLPXxAK7UPVALRDJp8zZJjQmiTsv02I0Twz1i3nofEdyhqbeq1RK97obj_J9Awssv98LzbdwKp1Ue1XmmaQOZf2LroHLlqkpFAIVJBwwnMBKaFw4bAh9lKXI-qoqvq-7PXntf_SZ3SdXa1gHw="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM–5:00 PM (after-care until 6:30 PM)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Full-day art pod schedules run 8:30 AM–5:30 PM (or 9:00 AM–5:00 PM for break sessions); half-day specialty partner schedules also offered.",
+      "schoolPickup": false,
+      "season": "Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-studio-one-art-center-1",
+        "author": "Reddit commenter",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnT3xLuAEUfKcbBudtU29huFytf-xHEWxJEh-nsQlTurUPa3nelsFo8fbyLDtAOEQCoauxzrwgIYtvHS76TQ2DN2MPXlLPm5DbuopeDMnY8kO0EzDIHZW7nKI6MJfL9XhxRaC33S2Sm2zxylr5ZSxlLd6m-6dllHxeMsDHyjoDbFvL0HvZioHp9tWxaB4ug7aHPYuFGnWVdw==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Locals praise this historic city-run North Oakland art center for offering budget-friendly youth camps and classes with authentic studio spaces."
+      },
+      {
+        "id": "rev-camp-studio-one-art-center-2",
+        "author": "Reddit commenter",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIfkEh-D5aLCqLmibTcNUU2vWY8KVrQ6X0L-46dgPMfGbTNZC9e7yo-zr4KalLPXxAK7UPVALRDJp8zZJjQmiTsv02I0Twz1i3nofEdyhqbeq1RK97obj_J9Awssv98LzbdwKp1Ue1XmmaQOZf2LroHLlqkpFAIVJBwwnMBKaFw4bAh9lKXI-qoqvq-7PXntf_SZ3SdXa1gHw=",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Some participants note that the depth and structure of instruction can vary depending on the specific teacher, and municipal facilities feel utilitarian."
+      }
+    ],
+    "tags": [
+      "visual-arts",
+      "ceramics",
+      "city-rec",
+      "temescal",
+      "scholarships"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "1221 Broadway, LL-49, Oakland, CA 94612",
+    "ages": {
+      "label": "Incoming K–6th (CIT 6th–8th; select teen workshops 12+)",
+      "max": 14,
+      "min": 5
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 465-8770",
+      "email": "programs@mocha.org",
+      "website": "https://mocha.org/artcamps"
+    },
+    "cost": {
+      "aidNotes": "Limited need-based scholarships available with seasonal deadlines (e.g., Dec 1 for Winter, Feb 1 for Spring).",
+      "display": "$475/wk (+ $10/day pre-care, $25/day after-care); pro-rated for 3-day breaks",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 475,
+      "tier": "moderate"
+    },
+    "description": "Downtown Oakland children's art museum located in City Center steps from 12th St BART, offering Winter Break, Spring Break, and Summer Art Camps. Campers (incoming K–5/6, plus 6th–8th grade CITs and select teen workshops) create 3D sculptures, paintings, comics, and mixed-media projects around weekly themes.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-mocha-oakland",
+    "lat": 37.8034,
+    "lng": -122.2724,
+    "name": "Museum of Children's Art (MOCHA) — Art Camps",
+    "neighborhood": "Uptown / Downtown",
+    "organization": "Museum of Children's Art (MOCHA)",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Active year-round seasonal registration for Winter Break (Dec 2026), Spring Break, and Summer Art Camps.",
+      "status": "open",
+      "url": "https://mocha.org/artcamps"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM–3:30 PM (pre-care 8:00–8:40 AM; after-care 3:30–5:30 PM)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Drop-off 8:40–9:00 AM. Optional Pre-Care 8:00–8:40 AM ($10/day) and After-Care 3:30–5:30 PM ($25/day). Steps from 12th St BART.",
+      "schoolPickup": false,
+      "season": "Winter & Spring Breaks"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "art-museum",
+      "bart-accessible",
+      "school-breaks",
+      "extended-care",
+      "scholarships"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "785 7th St, Oakland, CA 94607",
+    "ages": {
+      "label": "Ages 6-13",
+      "max": 13,
+      "min": 6
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Music & Performing Arts",
+      "Sports & Aquatics"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "510-444-4800",
+      "email": "info@kineticartscenter.com",
+      "website": "https://www.kineticartscenter.com"
+    },
+    "cost": {
+      "aidNotes": "Early-bird registration discounts are occasionally offered; 3-day holiday break camps ~$525.",
+      "display": "$445-$495/wk ($525 3-day holiday)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": 470,
+      "tier": "moderate"
+    },
+    "description": "West Oakland circus school offering full-day youth circus camps during summer and school breaks (Winter/Spring), featuring aerial arts (rope, tissue, trapeze, aerial hoop), acrobatics/tumbling, juggling, physical theatre, and dance in age-grouped cohorts.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-kinetic-arts-center-oakland",
+    "lat": 37.8022,
+    "lng": -122.2816,
+    "name": "Kinetic Arts Center — Youth Circus Camps",
+    "neighborhood": "West Oakland",
+    "organization": "Kinetic Arts Center",
+    "primaryCategory": "Music & Performing Arts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Registration via Mindbody/Eventbrite linked from kineticartscenter.com; groups typically split into ages 6-9 and 10-13.",
+      "status": "open",
+      "url": "https://www.kineticartscenter.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "External parent reviewers praise Kinetic Arts Center's patient coaches, structured circus rotations, and confidence-building mix of aerials and acrobatics.",
+      "lovedFor": [
+        "Diverse circus skills including aerial silks, trapeze, tightwire, juggling, and acrobatics",
+        "Kind, patient coaches who prioritize safety while encouraging healthy risk-taking",
+        "Kids leave exhausted, proud, and noticeably more confident"
+      ],
+      "watchOuts": [
+        "Popular specialty sessions fill up fast early in the year",
+        "Specialty circus camp tuition sits at standard higher Bay Area day-camp rates"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Yk4ai1YNTOPBHn8aqam4QuOWIAtZeQ-pmY3Fjt5c4qzx1d06eaYjmrvrHuObdi6yIa49LwM-n7yVlidruFJeDLHCOKUc8HiZDsAvygS8cCrgo3VxFNyPZwzNNplacLyFdw2kcIMZngt_JA1WADrgUeT1v0gWDw=="
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6cseZBjLXzVMPK5SzKKnXHbAP06xawfala-PP9ZEnJ_XHseld3WCEabwFu_N3UcffmDC8-TSv5nXIenPvQPxnLEYFMUn-EjrgXeCAHtnN0APDUG0xUxpDob102ARGbw=="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM–4:00 PM (drop-off from 8:45 AM)",
+      "latestEndHour": 16,
+      "pickupNotes": "Drop-off begins as early as 8:45 AM.",
+      "schoolPickup": false,
+      "season": "Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-kinetic-arts-center-oakland-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5Yk4ai1YNTOPBHn8aqam4QuOWIAtZeQ-pmY3Fjt5c4qzx1d06eaYjmrvrHuObdi6yIa49LwM-n7yVlidruFJeDLHCOKUc8HiZDsAvygS8cCrgo3VxFNyPZwzNNplacLyFdw2kcIMZngt_JA1WADrgUeT1v0gWDw==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents on Reddit praise the wide mix of aerial arts, juggling, acrobatics, and circus disciplines that keep kids active and excited."
+      },
+      {
+        "id": "rev-camp-kinetic-arts-center-oakland-2",
+        "author": "ActivityHero reviewer",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6cseZBjLXzVMPK5SzKKnXHbAP06xawfala-PP9ZEnJ_XHseld3WCEabwFu_N3UcffmDC8-TSv5nXIenPvQPxnLEYFMUn-EjrgXeCAHtnN0APDUG0xUxpDob102ARGbw==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Reviewers highlight well-structured rotational schedules and supportive coaches who help campers safely push past their comfort zones."
+      }
+    ],
+    "tags": [
+      "circus",
+      "aerial-arts",
+      "acrobatics",
+      "west-oakland"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "3840 MacArthur Blvd, Oakland, CA 94619",
+    "ages": {
+      "label": "Ages 4-16 (CIT 11-16)",
+      "max": 16,
+      "min": 4
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Music & Performing Arts",
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "510-531-4400",
+      "email": "info@kidsndance.com",
+      "website": "https://kidsndance.com"
+    },
+    "cost": {
+      "aidNotes": "Counselor in Training (CIT) track for ages 11-16 (grades 6+) is priced at 50% off regular camp tuition ($222.50/wk). Extended care ~$14/hr by pre-reservation.",
+      "display": "$445/wk ($135/day school-break)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": 445,
+      "tier": "moderate"
+    },
+    "description": "Performing arts studio in the Laurel/Dimond corridor running Summer Camps (Little Theater ages 4-8, Youth Musical Theater/Aerial grades 1-8, Improv ages 11+) and School's Out Fun Day Camps on OUSD holidays (grades K-5). Includes staged end-of-week productions with costumes and lighting, aerial silks/hammocks, crafts, and afternoon field trips on select holiday days.",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "id": "camp-kids-n-dance-theater-oakland",
+    "lat": 37.7913,
+    "lng": -122.1981,
+    "name": "Kids 'N Dance 'N Theater Arts — Day Camps",
+    "neighborhood": "Dimond / Laurel",
+    "organization": "On Stage — Kids 'N Dance 'N Theater Arts",
+    "primaryCategory": "Music & Performing Arts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "4-day summer weeks ~$356; School's Out holiday camps $135/day standard (8:30 AM-3:30 PM) or $165/day extended (8:30 AM-5:30 PM).",
+      "status": "open",
+      "url": "https://kidsndance.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "8:30 AM–3:30 PM (extended care until 5:30/6:00 PM; half-day options for select camps)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Extended day available until 5:30 PM by advance request ($165/day on school-break days or ~$14/hr for summer weeks).",
+      "schoolPickup": false,
+      "season": "Single-Day Holidays, Thanksgiving, Winter & Spring Breaks"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "musical-theater",
+      "dance",
+      "aerial-silks",
+      "laurel-district",
+      "cit-program"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "1318 Glenfield Ave, Oakland, CA 94602",
+    "ages": {
+      "label": "Ages 4-12",
+      "max": 12,
+      "min": 4
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Music & Performing Arts",
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "510-336-3262",
+      "email": "info@eastbaydancecenter.org",
+      "website": "https://eastbaydancecenter.org"
+    },
+    "cost": {
+      "aidNotes": "Single-day or full-week options available; family membership points can sometimes apply toward free camp days. Before Care $15/day and After Care $25/day with advance registration ($20/hr drop-in).",
+      "display": "$80-$88/day (~$400-$440/wk)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": 420,
+      "tier": "moderate"
+    },
+    "description": "Neighborhood dance studio in Glenview offering school-break and seasonal day camps (single-day or full-week) covering ballet, tap, jazz, hip-hop, tumbling/acro, and Bollywood, paired with drama, arts and crafts, and themed group games.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-east-bay-dance-center-glenview",
+    "lat": 37.8072,
+    "lng": -122.2217,
+    "name": "East Bay Dance Center — Glenview Day Camps",
+    "neighborhood": "Glenview",
+    "organization": "East Bay Dance Center",
+    "primaryCategory": "Music & Performing Arts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Register for individual days or full weeks online via eastbaydancecenter.org.",
+      "status": "open",
+      "url": "https://eastbaydancecenter.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "ActivityHero parents consistently praise East Bay Dance Center for nurturing, structured instruction, responsive communication, and a gentle welcome for beginners.",
+      "lovedFor": [
+        "Warm, patient, structured leadership from Miss Bonnie and instructors",
+        "Engaging blend of dance genres, drama, arts and crafts, and themed games matched to young attention spans",
+        "Welcoming atmosphere for nervous beginners alongside proactive, responsive administration"
+      ],
+      "watchOuts": [],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlqqHbOtU9mPxVORUQoRAE75Fku3j1W9wLEOrA4asV1Ug3tdLImy_tDJsRD-dRKxRYa54N0vfmERnQEp1Ezkn_P-Y4LfEI1PCMRsRSpMW1rUeGDmj2KdX59dAwZvhsL7aLI3r6y4QKynmIxCkN7UB0WcMDZUkycAk0jGuxFjHRjugXAl2SRp9vcG8Y4XDS"
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCiiO6g7c-a8uCEC3GBM7QuSq-I8ULVGfzGvumSJRrbGQZrSFm_hwPGZpfDKnMANdRKL4mmCqS45APha-bP3NoelBGug_61_3C5gqQPZuwPqVZSfqs0iLKsZ1fATZUQgvCP2Sk2wtuT-qShBBlIXEo38m-R63FL0RJb4mC3qJugwF6n-mvXGTCF1x4C9Lldb5llyJj_c0Yw=="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:30 AM–3:30 PM (extended care available)",
+      "latestEndHour": 18,
+      "pickupNotes": "Optional Before Care 8:00-9:30 AM ($15/day advance) and After Care 3:30-6:00 PM ($25/day advance).",
+      "schoolPickup": false,
+      "season": "Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-east-bay-dance-center-glenview-1",
+        "author": "ActivityHero parent",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJCiiO6g7c-a8uCEC3GBM7QuSq-I8ULVGfzGvumSJRrbGQZrSFm_hwPGZpfDKnMANdRKL4mmCqS45APha-bP3NoelBGug_61_3C5gqQPZuwPqVZSfqs0iLKsZ1fATZUQgvCP2Sk2wtuT-qShBBlIXEo38m-R63FL0RJb4mC3qJugwF6n-mvXGTCF1x4C9Lldb5llyJj_c0Yw==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents praise Miss Bonnie as kind, gentle, patient, and structured, noting they would highly recommend both the classes and camps because their kids always enjoyed them."
+      },
+      {
+        "id": "rev-camp-east-bay-dance-center-glenview-2",
+        "author": "ActivityHero reviewer",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlqqHbOtU9mPxVORUQoRAE75Fku3j1W9wLEOrA4asV1Ug3tdLImy_tDJsRD-dRKxRYa54N0vfmERnQEp1Ezkn_P-Y4LfEI1PCMRsRSpMW1rUeGDmj2KdX59dAwZvhsL7aLI3r6y4QKynmIxCkN7UB0WcMDZUkycAk0jGuxFjHRjugXAl2SRp9vcG8Y4XDS",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Reviewers highlight how staff help hesitant kids feel comfortable while mixing dance, crafts, and games with responsive administrative communication."
+      }
+    ],
+    "tags": [
+      "dance",
+      "tumbling",
+      "glenview",
+      "single-day-option",
+      "extended-care"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "3700 E 12th St, #1A, Oakland, CA 94601",
+    "ages": {
+      "label": "Ages 3-11 (Junior Counselors 12-17)",
+      "max": 11,
+      "min": 3
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Martial Arts & Climbing",
+      "Music & Performing Arts",
+      "Language"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "510-517-9662",
+      "email": "axeoakland@gmail.com",
+      "website": "https://axeoakland.org"
+    },
+    "cost": {
+      "aidNotes": "Pricing varies by single-day holiday vs. multi-day break/summer package.",
+      "display": "~$125/day",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": 625,
+      "tier": "premium"
+    },
+    "description": "Home of Ginga Mundo Oakland Capoeira School led by Mestre Chipa in Fruitvale. Offers school-holiday, break (Winter/Spring/Fall), and summer day camps blending Brazilian capoeira movement, Afro-diasporic music and rhythm, language learning, mindfulness, arts and crafts, and outdoor play.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-axe-oakland-capoeira",
+    "lat": 37.7741,
+    "lng": -122.2214,
+    "name": "Axé Oakland — Capoeira & Movement Camps",
+    "neighborhood": "Fruitvale",
+    "organization": "Axé Oakland (Ginga Mundo Oakland)",
+    "primaryCategory": "Martial Arts & Climbing",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Bookings managed through MindBody (linked from axeoakland.org) and ActivityHero.",
+      "status": "open",
+      "url": "https://axeoakland.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "External platform feedback highlights Mestre Chipa's vibrant teaching style and a holistic curriculum pairing capoeira acrobatics with music, language, and cultural education.",
+      "lovedFor": [
+        "Energetic, engaging instruction led by Mestre Chipa who connects naturally with kids",
+        "Holistic blend of capoeira movement and acrobatics with music, rhythm, Portuguese, and Afro-Brazilian culture"
+      ],
+      "watchOuts": [
+        "Dedicated long-form parent camp reviews on Yelp or Reddit are sparse"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFFdVb5UpL4Ani0d5FhFTCsu9CiAgglJonnfG42cq107ygUNLky8mZT-BqsGV5TN4qxTDWYoIbaBg1ZHc5SWP2_VWz3w4wO7tqetPorBPSUn8o2H32hPME3lsHvdahw3W7nQ=="
+        },
+        {
+          "name": "ClassPass",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKV5nFf5bdkYdNUiRIC9Zfr-G39GNhZyo1ttnM_N8H5XqMnBNSLWjvUdvN0Q1PW0Bxn_-YUul7rkC6uBQeVFQID2wFMDdtL16VjOV7EVs7dnBrEdZHhdaR4KsZmQcJrQ=="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM–5:00 PM",
+      "latestEndHour": 17,
+      "pickupNotes": "Standard full-day schedule runs until 5:00 PM.",
+      "schoolPickup": false,
+      "season": "School Holidays, Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-axe-oakland-capoeira-1",
+        "author": "ActivityHero listing & parent feedback",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFFdVb5UpL4Ani0d5FhFTCsu9CiAgglJonnfG42cq107ygUNLky8mZT-BqsGV5TN4qxTDWYoIbaBg1ZHc5SWP2_VWz3w4wO7tqetPorBPSUn8o2H32hPME3lsHvdahw3W7nQ==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Feedback highlights Mestre Chipa's high energy and holistic youth curriculum combining martial arts movement, instruments, rhythm, Portuguese basics, and cultural history."
+      }
+    ],
+    "tags": [
+      "capoeira",
+      "fruitvale",
+      "music",
+      "mindfulness",
+      "full-day"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "single_day",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "2744 E 11th St, Oakland, CA 94601",
+    "ages": {
+      "label": "Ages 5-14 (Camp tracks typically 7-14)",
+      "max": 14,
+      "min": 5
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "STEM & Coding",
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "510-384-5075",
+      "email": "",
+      "website": "https://www.3dmakercamp.xyz/"
+    },
+    "cost": {
+      "aidNotes": "Rates vary by camp session length (e.g., 3-day/holiday vs. full-week summer).",
+      "display": "$410+/session (varies by break/summer track)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Hands-on STEM makerspace located at ArtHaus Studios in Jingletown/Fruitvale (verified address 2744 E 11th St, not Uptown/Downtown). Camps cover 3D printing, laser cutting, LEGO robotics, woodworking, and digital design, with kids taking home custom-built projects.",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "id": "camp-3dmakercamp-oakland",
+    "lat": 37.7784,
+    "lng": -122.2334,
+    "name": "3DMAKERCAMP — STEM Makerspace Camps",
+    "neighborhood": "Fruitvale",
+    "organization": "3DMAKERCAMP / 3DMAKERSPACE",
+    "primaryCategory": "STEM & Coding",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Register via 3dmakercamp.xyz or ActivityHero; phone/text inquiries at 510-384-5075.",
+      "status": "open",
+      "url": "https://www.3dmakercamp.xyz/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "ActivityHero parents rave about the patient, neurodivergent-friendly mentorship and real 3D printing and laser-cutting projects, though it remains a newer East Oakland spot on local forums.",
+      "lovedFor": [
+        "Passionate, patient instruction from lead instructor Jeadi with strong support for neurodivergent kids",
+        "Real hands-on STEM projects using 3D printing and laser cutting, including Makerpreneur market weeks",
+        "Kids take home custom 3D-printed creations and enjoy comfortable lounge downtime spaces"
+      ],
+      "watchOuts": [
+        "Still relatively low-profile on Reddit where Oakland parents ask for firsthand community feedback"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFncjq_L3HRcB8AgA0sREFZoqohelm-xP1fe8OLBLCcvoAvRazHuLs5sQW3suV40FE2A8C8ATCQkjfN_pI_jMQksqCFv7LKw1rbQ7cKRtsP64n5OwGX6lHSRgy04Pqr8HniwA=="
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECw7pimViXxTJLXqSUrgIVFi1F2NAVSyRTIFBYnEecKuvWAYqZJZXuNpLY1egLl_gNuKDC8epRwUC4jwCqX_oO5Ine0Lmu4XwHEM6WVd6NpXlxLvJjTStQ2VqOeUVoE14N-bQ8oFao-eMI4CnV8T6-g_MY-0__wXAdGZMAkA0ZXtD52FU="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLkkLhxT5Ibli0FCJGad0M1tSUCA7A83tV0YeSkQ4u9tQAOGQIjxOCky5q7Ms1SCB12OBuXMBHr6KoSwudpR6vV7ZB6k34m-FbUVRksOO4uXPvrXNA8gLELzIjRqZXbC_y30xfOBMTzGNl8NG2Of4lSDMUBRqDTzhZFHa3VPw_ipstZAJyqjXUuIUi8DbndSnoSJ2L"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Daytime hours (varies by session)",
+      "latestEndHour": 15,
+      "pickupNotes": "Standard camp day 9:00 AM-3:00 PM; separate after-school sessions run until 6:00 PM during the school year.",
+      "schoolPickup": false,
+      "season": "Fall, Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-3dmakercamp-oakland-1",
+        "author": "ActivityHero parent",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECw7pimViXxTJLXqSUrgIVFi1F2NAVSyRTIFBYnEecKuvWAYqZJZXuNpLY1egLl_gNuKDC8epRwUC4jwCqX_oO5Ine0Lmu4XwHEM6WVd6NpXlxLvJjTStQ2VqOeUVoE14N-bQ8oFao-eMI4CnV8T6-g_MY-0__wXAdGZMAkA0ZXtD52FU=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "A parent praised Jeadi for keeping kids deeply engaged and genuinely accommodating neurodivergent learners while guiding them through 3D-printed and laser-cut projects."
+      },
+      {
+        "id": "rev-camp-3dmakercamp-oakland-2",
+        "author": "ActivityHero parent",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFncjq_L3HRcB8AgA0sREFZoqohelm-xP1fe8OLBLCcvoAvRazHuLs5sQW3suV40FE2A8C8ATCQkjfN_pI_jMQksqCFv7LKw1rbQ7cKRtsP64n5OwGX6lHSRgy04Pqr8HniwA==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Reviewers note patient instruction, flexible outside food policies, comfortable lounge space, and kids happily bringing home multiple custom 3D-printed items."
+      }
+    ],
+    "tags": [
+      "3d-printing",
+      "laser-cutting",
+      "robotics",
+      "makerspace",
+      "jingletown"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "10013 Skyline Blvd, Oakland, CA 94611 (Joaquin Miller Park)",
+    "ages": {
+      "label": "Ages 6-12",
+      "max": 12,
+      "min": 6
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Outdoor & Nature"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "510-495-1805",
+      "email": "director@wildearthkids.com",
+      "website": "https://wildearthkids.com"
+    },
+    "cost": {
+      "aidNotes": "Early bird, sibling, and multi-camp discounts available; scholarships offered by contacting director@wildearthkids.com. Single-day drop-in ~$99/day when available.",
+      "display": "$495/wk ($99/day drop-in)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 495,
+      "tier": "moderate"
+    },
+    "description": "Outdoor wilderness and ancestral-skills camp set in Joaquin Miller Park in the Oakland Hills. Runs Summer, Spring Break, and Thanksgiving camps where kids practice fire-making, shelter building, archery, atlatl, animal tracking, wild plant foraging, storytelling, and nature crafts.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-wild-earth-kids-oakland-hills",
+    "lat": 37.8112,
+    "lng": -122.1893,
+    "name": "Wild Earth Kids — Oakland Hills Camps",
+    "neighborhood": "Oakland Hills",
+    "organization": "Wild Earth Kids",
+    "primaryCategory": "Outdoor & Nature",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Enrollment via wildearthkids.com and Sawyer (hisawyer.com).",
+      "status": "open",
+      "url": "https://wildearthkids.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Sawyer parents give glowing qualitative praise for Wild Earth Kids' patient mentorship and screen-free outdoor survival adventures in the Oakland hills.",
+      "lovedFor": [
+        "Hands-on wilderness skills like archery, animal tracking, fire-making, and exploring local nature",
+        "Patient, knowledgeable, kind leadership from mentor Michael",
+        "Screen-free outdoor adventures that send kids home brimming with stories"
+      ],
+      "watchOuts": [],
+      "sources": [
+        {
+          "name": "Sawyer",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqoPTO0HV4YeKvQ6CilBbeEnFvjO_mOkpFRujEg1xjrHx8ssbTsKSRVGID8t4lWGW4VYXHLOJFohqiG5_dKRoahxUsOc-MsbiP5VA7V0NPuxyl6vEiCnYkD1ACE78zWcLzxLLiVlinZkIlqcRNiY8aUbsRKT7aXNw-A-JG9XGX"
+        },
+        {
+          "name": "Sawyer",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMgNywnndl9tjmU_bcXh-ClPzS8_Trb3r33YNWch1DkB0YU79g1mndTLGhWbA9_-49YAb6TgzgcG9Pvhi6Ka7E-2YjJgpb6Ua8EObs4SxFIaVDLmU_MqQiBNrBDxgXQHQyV9euZy2HF2htj0LgYsS3FlJkHGaBlMTw7FQck_w="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:30 AM–2:30 PM",
+      "latestEndHour": 14.5,
+      "pickupNotes": "Standard 9:30 AM-2:30 PM forest camp hours; no extended care.",
+      "schoolPickup": false,
+      "season": "Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-wild-earth-kids-oakland-hills-1",
+        "author": "Sawyer parent",
+        "source": "Sawyer",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqoPTO0HV4YeKvQ6CilBbeEnFvjO_mOkpFRujEg1xjrHx8ssbTsKSRVGID8t4lWGW4VYXHLOJFohqiG5_dKRoahxUsOc-MsbiP5VA7V0NPuxyl6vEiCnYkD1ACE78zWcLzxLLiVlinZkIlqcRNiY8aUbsRKT7aXNw-A-JG9XGX",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents highlight mentor Michael as patient, kind, and deeply knowledgeable, keeping kids excited about archery, tracking, and fire-making in the Oakland hills."
+      },
+      {
+        "id": "rev-camp-wild-earth-kids-oakland-hills-2",
+        "author": "Sawyer parent",
+        "source": "Sawyer",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMgNywnndl9tjmU_bcXh-ClPzS8_Trb3r33YNWch1DkB0YU79g1mndTLGhWbA9_-49YAb6TgzgcG9Pvhi6Ka7E-2YjJgpb6Ua8EObs4SxFIaVDLmU_MqQiBNrBDxgXQHQyV9euZy2HF2htj0LgYsS3FlJkHGaBlMTw7FQck_w=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Reviewers note that kids come home brimming with stories after screen-free days learning native flora, fauna, and outdoor survival skills."
+      }
+    ],
+    "tags": [
+      "wilderness-skills",
+      "archery",
+      "joaquin-miller-park",
+      "oakland-hills",
+      "scholarships"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "1100 James Place, El Cerrito, CA 94530 (Camp Herms Basecamp) & 5000 Clarewood Dr, Oakland, CA 94618 (Oakland Drop-off)",
+    "ages": {
+      "label": "Grades K–12 (Ages 5–17)",
+      "max": 17,
+      "min": 5
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Outdoor & Nature",
+      "Multi-Activity"
+    ],
+    "city": "El Cerrito",
+    "contact": {
+      "phone": "(510) 575-9444",
+      "email": "hello@trackersearth.com",
+      "website": "https://trackersbay.com/"
+    },
+    "cost": {
+      "aidNotes": "Need-based scholarships (~10%–25%+) and early-bird discounts ($50–$85 off) available; payment plans via Affirm.",
+      "display": "$645+/wk (Summer) / $70–$100+/day (School Breaks)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 645,
+      "tier": "premium"
+    },
+    "description": "Year-round outdoor and wilderness skills day camps in the East Bay with hubs in El Cerrito (Camp Herms) and North Oakland. Programs cover archery, wilderness survival, tracking, stealth games, fishing, kayaking, and crafts grouped by grade (Rovers K–1, Adventure 2–5, Leadership 6–12).",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "id": "camp-trackers-earth-bay-area",
+    "lat": 37.8362,
+    "lng": -122.2298,
+    "name": "Trackers Earth Bay Area — Youth Camps",
+    "neighborhood": "El Cerrito",
+    "organization": "Trackers Earth Bay Area",
+    "primaryCategory": "Outdoor & Nature",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Online registration for summer and school break sessions; early-bird discounts available before spring deadlines.",
+      "status": "seasonal",
+      "url": "https://trackersbay.com/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Reddit discussions portray Trackers as an exciting, muddy outdoor bushcraft adventure, while cautioning about hectic drop-offs, firm behavioral rules, and a primitive-skills focus.",
+      "lovedFor": [
+        "High-energy outdoor days that send kids home dirty, tired, and full of stories",
+        "Immersive primitive bushcraft, tracking, foraging, and imaginative group themes"
+      ],
+      "watchOuts": [
+        "Drop-off and pick-up logistics can feel hectic during busy windows",
+        "Firm safety and behavioral structures may frustrate kids seeking totally unstructured free play",
+        "Leans toward primitive bushcraft and fantasy themes rather than modern technical backcountry safety"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQcXfqZEi_aT3xuaViT_yiWecTa-3kLVh_45SGzC1OEsskecuw03bQRRgmxEJzk7wS24tZAH0rkkfJFwlo7J-vEL52Z2mUQiMeWG6lwL-7t1VswtEuHVKbjkA6-pt5wnWhDvYkfan19IAf5rGhkUo0pcF-rXgfbHKJvhWPBj705QwDfWTTusEoCO6280cxOf3x_81HRZt3GeOp7tW"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJYo8BkYCLdc1yx5hajAX8I_8JjIr_xkyjDHcuSqrUxsxQPgZJasNmuADydi54JQEQLx2Ai9rMVlUEVaijr2POfsoQ95-g6Xi15nfVarKuf90zRGmtKeC72UJF7URAzGJTaZBKU5tAM9S7GtcqAVBuDqObVma3i4k8cNJNxGZVuRyBGFqVmzyUBfu2ZmeJZIKnbBCTbUbp9rZeDA=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQxtnrBYFVHfestnswvbzhnbrbxZBIaQOg3itc5tBOjbzD6H0u7YDxNjJJpIUEA56A_tgfVCtjk3lF3F9uAus_90pJSkq07TmBze5SRFb3psr6b96UkdtgqDyd2kEylnmUMr8IFImSCZ2u5rsJAG1bvfOuJztEo2qVwIygUipKVkQkjIjrMW4zaN-cEKTE7q4n_bYG-Lc="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM–3:00 PM (extended care 8:00 AM–5:30 PM)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Pre-camp begins at 8:00 AM and after-camp runs until 5:00–5:30 PM for Grades K–5.",
+      "schoolPickup": false,
+      "season": "Single-Day Holidays, Winter, Mid-Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-trackers-earth-bay-area-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQcXfqZEi_aT3xuaViT_yiWecTa-3kLVh_45SGzC1OEsskecuw03bQRRgmxEJzk7wS24tZAH0rkkfJFwlo7J-vEL52Z2mUQiMeWG6lwL-7t1VswtEuHVKbjkA6-pt5wnWhDvYkfan19IAf5rGhkUo0pcF-rXgfbHKJvhWPBj705QwDfWTTusEoCO6280cxOf3x_81HRZt3GeOp7tW",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents report kids love coming home filthy, tired, and full of stories, though large drop-off and pick-up windows can feel hectic."
+      },
+      {
+        "id": "rev-camp-trackers-earth-bay-area-2",
+        "author": "Reddit commenter",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJYo8BkYCLdc1yx5hajAX8I_8JjIr_xkyjDHcuSqrUxsxQPgZJasNmuADydi54JQEQLx2Ai9rMVlUEVaijr2POfsoQ95-g6Xi15nfVarKuf90zRGmtKeC72UJF7URAzGJTaZBKU5tAM9S7GtcqAVBuDqObVma3i4k8cNJNxGZVuRyBGFqVmzyUBfu2ZmeJZIKnbBCTbUbp9rZeDA==",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Commenters note that while camps are outdoorsy, strict safety and behavior rules can clash with kids expecting unstructured free play, and programming favors primitive bushcraft over modern orienteering."
+      }
+    ],
+    "tags": [
+      "wilderness",
+      "archery",
+      "outdoor",
+      "oakland-dropoff",
+      "el-cerrito",
+      "extended-care"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "single_day",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "Tilden Regional Park, Berkeley, CA 94708 (Summer) / Berkwood Hedge School area, Berkeley, CA 94709 (School Breaks)",
+    "ages": {
+      "label": "Ages 5–10 (Campers) / Ages 11–17 (Leadership)",
+      "max": 17,
+      "min": 5
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Multi-Activity",
+      "Outdoor & Nature",
+      "Arts & Crafts"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 540-6025",
+      "email": "office@monkeybusinesscamp.com",
+      "website": "https://monkeybusinesscamp.com/"
+    },
+    "cost": {
+      "aidNotes": "Sliding-scale tuition (Base, Sustaining, Community tiers); 20%–70% financial aid for qualifying households under ~$100,000 and payment plans available.",
+      "display": "$668–$798/wk (Sliding scale)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 718,
+      "tier": "premium"
+    },
+    "description": "Unplugged, community-oriented outdoor and play-based camp running summer sessions in Berkeley's Tilden Park and school-break camps in Berkeley. Activities include nature exploration, park walks, art, storytelling, music, and group games for ages 5–10, plus a Youth Leadership (CIT/JC) program for ages 11–17.",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "id": "camp-monkey-business-berkeley",
+    "lat": 37.89465,
+    "lng": -122.24164,
+    "name": "Monkey Business Camp",
+    "neighborhood": "Berkeley",
+    "organization": "Monkey Business Camp",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Registration opens late fall/winter for summer; early-registration rates available before the 1st of the prior month.",
+      "status": "seasonal",
+      "url": "https://monkeybusinesscamp.com/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "East Bay parents on Reddit and 510 Families frequently recommend Monkey Business Camp for its unplugged, nurturing outdoor community, especially for younger campers.",
+      "lovedFor": [
+        "Screen-free outdoor format in Tilden Park with nature exploration, crafts, and camp songs",
+        "Frequently recommended on Berkeley and Oakland Reddit threads for younger campers around age five",
+        "Structured, counselor-led activities balanced with creative choice and warm community feel"
+      ],
+      "watchOuts": [],
+      "sources": [
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0UuWDeG2Ma2In0ihjJPmuFiY2YUbTlICCNG1zrjK4K5r9g3uhXH2ol4LntxRID09cCeVE9wEdm1Eo9VvxWN9r_fUeF5BtxU1dH4J2687ENb4B2bT33REQQ3z2WjhItcmmjv9uSxQh"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZNbSlo3SkEcERhhf4dhy2oKQ2rZ4LVY9SryukhUVR3jtFHr4XulsiPoKkZdLG2GbRB7JhtVZfBvgmlr6Eqyr8soCc5eC80-75PPfb2Zmk5QfAAn-QF0h2dsX2m2oM-kiDk8Su-R_Q0ryaQukFk9LVQJv7D-Lv8E="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeBtLK5-bEheRcnGpyeDIwypm_2XuwtIAreDWOlDueCM1Th0F7zqJuw43Qj1QcmR3W8O7w8As1LVZzpZia8pEzAIjTWzxlu0KRvfhxzt8L31pm-XQDwCF7FHA2OKjmPnl-vB5qZme9z2v09iiHqslOu_k2WkxCD6xTTSeh7kLQd7urljS_"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "8:30 AM–4:30 PM",
+      "latestEndHour": 16.5,
+      "pickupNotes": "Full 8-hour camp day (8:30 AM – 4:30 PM) included; 3-, 4-, and 5-day options offered during school breaks.",
+      "schoolPickup": false,
+      "season": "Thanksgiving, Winter, February & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-monkey-business-berkeley-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXZNbSlo3SkEcERhhf4dhy2oKQ2rZ4LVY9SryukhUVR3jtFHr4XulsiPoKkZdLG2GbRB7JhtVZfBvgmlr6Eqyr8soCc5eC80-75PPfb2Zmk5QfAAn-QF0h2dsX2m2oM-kiDk8Su-R_Q0ryaQukFk9LVQJv7D-Lv8E=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Berkeley and Oakland parents on Reddit regularly recommend Monkey Business for five-year-olds and kids who love spending full days outdoors."
+      },
+      {
+        "id": "rev-camp-monkey-business-berkeley-2",
+        "author": "510 Families guide",
+        "source": "510 Families",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0UuWDeG2Ma2In0ihjJPmuFiY2YUbTlICCNG1zrjK4K5r9g3uhXH2ol4LntxRID09cCeVE9wEdm1Eo9VvxWN9r_fUeF5BtxU1dH4J2687ENb4B2bT33REQQ3z2WjhItcmmjv9uSxQh",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Highlighted as an unplugged, outdoor-oriented Berkeley favorite blending Tilden Park nature time, arts and crafts, and camp traditions."
+      }
+    ],
+    "tags": [
+      "tilden-park",
+      "unplugged",
+      "sliding-scale",
+      "nature-play",
+      "leadership-cit"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "4701 Doyle Street, Bldg F, Emeryville, CA 94608",
+    "ages": {
+      "label": "Ages 3–4 (Preschool, potty-trained) & Ages 5–12 (School-Age)",
+      "max": 12,
+      "min": 3
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Sports & Aquatics",
+      "Arts & Crafts"
+    ],
+    "city": "Emeryville",
+    "contact": {
+      "phone": "(510) 655-1265",
+      "email": "info@hohathleticarts.com",
+      "website": "https://www.hohathleticarts.com/"
+    },
+    "cost": {
+      "aidNotes": "Scholarship applications available early in the year; school-break camps offer ~$125/day drop-in or ~$550/wk; preschool half-day summer is ~$450/wk.",
+      "display": "$550–$612/wk ($450/wk Preschool Half-Day; ~$125/day Break)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 595,
+      "tier": "moderate"
+    },
+    "description": "Active gymnastics, tumbling, and athletic arts camps hosted in Head Over Heels' 20,000+ sq. ft. Emeryville facility equipped with foam pits, trampolines, bars, and spring floors, paired with arts, crafts, and games for both summer and school-break weeks.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-head-over-heels-emeryville",
+    "lat": 37.83693,
+    "lng": -122.28292,
+    "name": "Head Over Heels Athletic Arts — Gymnastics Camp",
+    "neighborhood": "Emeryville",
+    "organization": "Head Over Heels Athletic Arts",
+    "primaryCategory": "Sports & Aquatics",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Summer runs 11 weekly blocks (June 1 – Aug 21); registration typically opens in early February via ActiveNet portal.",
+      "status": "seasonal",
+      "url": "https://www.hohathleticarts.com/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parents love Head Over Heels for its welcoming, non-cutthroat gymnastics culture and energetic coaches, though spots fill fast and Emeryville parking is tight.",
+      "lovedFor": [
+        "Down-to-earth, positive, and inclusive vibe compared to intense competitive gyms",
+        "Organized, friendly coaches who safely channel high energy and teach solid technique",
+        "Active gymnastics rotations mixed with free play and crafts for ages three and up"
+      ],
+      "watchOuts": [
+        "Popular camp and semester slots book out very quickly",
+        "Parking around the Emeryville facility and Spur Alley is scarce, requiring extra arrival time"
+      ],
+      "sources": [
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFvKinlppsGXhNZSdtY7ID05ByFkl3-0Xixedg45Ft7q1D-ViR-TOqtt_NEFWSqGs40ZGucXqbVnrefNbPppZ3X22qJZkVmL65-3N3m8MO6E-lZVkmHY6HJcPgDdRAXri3Q2j0mzs9spbW6Dn8hKAK9fUaYf7A"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-zE6IQ6BsivlovjBAh7GIq1R7CNKCTJrU4SDhqO8ELLi1M7LKB7TknrzXTiW_IuBDzXa1Wj_3gSif_sKb5SejROa2zDxO8DJun8RiurKC3uW2VCPoQNhfzzLcBeEWHa1p0MXUw0OIo8ndfftkM_612CnTFoiIxpA="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCAdLTB6DNdkMSykipOEFaNt23ArjV5ubAnANeC3kLEglW8qBu-oQTAFEItbbNO4fo5F3D-Bc_JAxiyerJH7oGSSkhfJHG8dloMAA_3Fr4X-hPkfj_k0MwBj_WK4h3uLH7q2SvELGI4p3Hdmqb8kRLo-svbhTT50S1-ys="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "8:30 AM–3:30 PM (preschool half-day until 1:30 PM; aftercare until 5:30 PM)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Complimentary drop-in early care 8:30–9:00 AM; aftercare 3:30–5:30 PM available for full-day campers. Preschool half-day ends at 1:30 PM.",
+      "schoolPickup": false,
+      "season": "No-School Days, Thanksgiving, Winter & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-head-over-heels-emeryville-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCAdLTB6DNdkMSykipOEFaNt23ArjV5ubAnANeC3kLEglW8qBu-oQTAFEItbbNO4fo5F3D-Bc_JAxiyerJH7oGSSkhfJHG8dloMAA_3Fr4X-hPkfj_k0MwBj_WK4h3uLH7q2SvELGI4p3Hdmqb8kRLo-svbhTT50S1-ys=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Oakland Reddit parents praise Head Over Heels for its funky, welcoming, non-cutthroat vibe, though they warn popular camp slots book out quickly."
+      },
+      {
+        "id": "rev-camp-head-over-heels-emeryville-2",
+        "author": "510 Families review",
+        "source": "510 Families",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFvKinlppsGXhNZSdtY7ID05ByFkl3-0Xixedg45Ft7q1D-ViR-TOqtt_NEFWSqGs40ZGucXqbVnrefNbPppZ3X22qJZkVmL65-3N3m8MO6E-lZVkmHY6HJcPgDdRAXri3Q2j0mzs9spbW6Dn8hKAK9fUaYf7A",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Coaches are noted as friendly and great at helping kids get their wiggles out, but Emeryville parking near the gym can be scarce so allow extra drop-off time."
+      }
+    ],
+    "tags": [
+      "gymnastics",
+      "tumbling",
+      "indoor-facility",
+      "preschool-option",
+      "extended-care"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "745 Page Street, Berkeley, CA 94710",
+    "ages": {
+      "label": "Ages 5–6 (Mini Matisse) & Ages 7–14",
+      "max": 14,
+      "min": 5
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 528-1360",
+      "email": "brushstrokesstaff@gmail.com",
+      "website": "https://www.brushstrokestudio.com/"
+    },
+    "cost": {
+      "aidNotes": "Tuition varies by session and medium (e.g., specialized wet clay camps ~$685/wk); single-day options (~$120+/day) offered during school breaks.",
+      "display": "$450–$686/wk (~$120+/day for break drop-ins)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": 600,
+      "tier": "premium"
+    },
+    "description": "West Berkeley pottery and fine arts studio offering weekly summer camps and flexible daily/weekly school-break camps. Young artists create pottery painting, wet clay hand-building (pinching, coiling, slabs), drawing, fiber arts, and mixed-media projects with outdoor garden breaks.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-brushstrokes-studio-berkeley",
+    "lat": 37.8762,
+    "lng": -122.302,
+    "name": "Brushstrokes Studio — Pottery & Craft Camps",
+    "neighborhood": "Berkeley",
+    "organization": "Brushstrokes Studio",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Summer and school-break (winter/spring) camps bookable online; single-day enrollment often available for breaks.",
+      "status": "seasonal",
+      "url": "https://www.brushstrokestudio.com/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "ActivityHero reviewers praise Brushstrokes Studio for patient artist instructors, varied clay and painting projects, and an inviting indoor-outdoor space, while noting higher pricing.",
+      "lovedFor": [
+        "Well-organized camps blending pottery painting, wet clay sculpting, and drawing",
+        "Warm, patient working-artist instructors and a relaxed studio atmosphere",
+        "Inspiring outdoor yard space alongside the studio and proud pottery take-homes"
+      ],
+      "watchOuts": [
+        "Some reviewers note camp tuition leans on the pricey side",
+        "Popular clay-focused and seasonal weeks fill up quickly"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN3y38K1c_gPjKh-Lp6a5-umjblqTGSrkO0V_9S43MutVQ_bQ__ySqBtvrRN49zk-3Mh10yNzuo8gXKsqVXVBufFJRS6IzPnrBnQtv-A3DCGJpZG-M6OFESQQza9J22vC50gXKqutHjxmCYKWoWfEY6Xq78c1jVKaql1DWursi8dPROp_MjdTxSOwA7ZDYYg6K01sg4vt5iNvlcq0S"
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqxmf_AnVLijI1uK2uq7xNEwanFRV_d9KmfGiI15Zrsg1om0thRdutSR5sPDYakiLN-lZrg_hbIp7Ad-34qaVEZCQnWdUZved7Us1duaNUMbw01e1Dhk4imwOELWApnKhS8fvIvUv5afls0GZtgvUCIxL-hzSm_O-CDRU_CE3gWfwAUAYrAw=="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM–3:00 PM (after-care until 6:00 PM)",
+      "latestEndHour": 18,
+      "pickupNotes": "Drop-off from 8:45 AM and pick-up by 3:15 PM; hourly after-care (3:00–6:00 PM, ~$20/hr) available on select sessions.",
+      "schoolPickup": false,
+      "season": "Winter & Spring School Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-brushstrokes-studio-berkeley-1",
+        "author": "ActivityHero parent",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN3y38K1c_gPjKh-Lp6a5-umjblqTGSrkO0V_9S43MutVQ_bQ__ySqBtvrRN49zk-3Mh10yNzuo8gXKsqVXVBufFJRS6IzPnrBnQtv-A3DCGJpZG-M6OFESQQza9J22vC50gXKqutHjxmCYKWoWfEY6Xq78c1jVKaql1DWursi8dPROp_MjdTxSOwA7ZDYYg6K01sg4vt5iNvlcq0S",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents praise the chill, welcoming vibe, patient instructors, outdoor yard time, and tangible pottery projects kids proudly bring home, though some note pricing leans spendy."
+      }
+    ],
+    "tags": [
+      "pottery",
+      "ceramics",
+      "wet-clay",
+      "arts-crafts",
+      "drop-in-break-days"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "120 Vista Avenue, Piedmont, CA 94611",
+    "ages": {
+      "label": "Ages 3–16 (Grades K–10)",
+      "max": 16,
+      "min": 3
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Multi-Activity",
+      "Sports & Aquatics",
+      "Arts & Crafts"
+    ],
+    "city": "Piedmont",
+    "contact": {
+      "phone": "(510) 420-3040",
+      "email": "prd@piedmont.ca.gov",
+      "website": "https://www.piedmont.ca.gov/communitypass"
+    },
+    "cost": {
+      "aidNotes": "Discounted rates for Piedmont residents; non-residents pay a slightly higher non-resident fee.",
+      "display": "Varies by camp & residency (~$90/day res / $104/day non-res for Splash Break Camp)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Municipal recreation department camps open to residents and non-residents, including traditional summer camps (Funtopia K–2, Camp Everything 2–6, NextGen CIT 7–10, adaptive Sidekicks), sports/arts specialty camps, and school-break camps (Thanksgiving, Winter, February, Spring, and Splash camps).",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "id": "camp-piedmont-recreation",
+    "lat": 37.8243,
+    "lng": -122.2327,
+    "name": "City of Piedmont Recreation Camps",
+    "neighborhood": "Piedmont",
+    "organization": "City of Piedmont Recreation Department",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Register online via Community Pass (piedmont.ca.gov/communitypass) or Rec.us/piedmont for aquatics/Splash camps.",
+      "status": "seasonal",
+      "url": "https://www.piedmont.ca.gov/communitypass"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Local parents on Reddit view Piedmont Recreation camps as safe, well-organized municipal options for sports and summer fun, while warning they fill up quickly.",
+      "lovedFor": [
+        "Well-regarded municipal sports offerings like baseball and tennis camps",
+        "Viewed by East Bay parents as a safe, organized neighborhood camp option"
+      ],
+      "watchOuts": [
+        "Municipal registration opens early and popular camp spots fill up very fast"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEZD2-gVI03V-tzk_bVvJowrBNOZVxTYT-KhM96MPMM-KdiKXEjWrrzI7wprYFqpovsNUE4EnBcybaH9EXwAQeapppg2VBmOFv5emdH8qiRxL2zrUGAPqPWXSJTimzPxhUv7KflpHvWOmtZ5AQPfGsgSdoqYTlDy0DXtBrKyG-g4CJdO5_"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "8:30 AM–5:30 PM (Camp Kaleidoscope); 9:00 AM–3:00 PM (general camps)",
+      "latestEndHour": 17,
+      "pickupNotes": "Drop-off/pickup varies by Piedmont school, park, or Piedmont Community Pool site.",
+      "schoolPickup": false,
+      "season": "Thanksgiving, Winter, February & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-piedmont-recreation-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEZD2-gVI03V-tzk_bVvJowrBNOZVxTYT-KhM96MPMM-KdiKXEjWrrzI7wprYFqpovsNUE4EnBcybaH9EXwAQeapppg2VBmOFv5emdH8qiRxL2zrUGAPqPWXSJTimzPxhUv7KflpHvWOmtZ5AQPfGsgSdoqYTlDy0DXtBrKyG-g4CJdO5_",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Local parents recommend Piedmont Recreation sports and summer camps alongside Oakland and Berkeley options, noting municipal spots fill up very quickly when registration opens."
+      }
+    ],
+    "tags": [
+      "city-rec",
+      "school-breaks",
+      "aquatics",
+      "inclusive-sidekicks"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "1102 Lincoln Avenue, Alameda, CA 94501",
+    "ages": {
+      "label": "Ages 4–11 (Grades TK–5)",
+      "max": 11,
+      "min": 4
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Multi-Activity",
+      "Arts & Crafts",
+      "STEM & Coding"
+    ],
+    "city": "Alameda",
+    "contact": {
+      "phone": "(510) 520-4986",
+      "email": "info@thevillagekidsclub.org",
+      "website": "https://www.thevillagekidsclub.org"
+    },
+    "cost": {
+      "aidNotes": "Offers flexible/tiered community pricing options on select programs to improve accessibility.",
+      "display": "~$160/day; $435–$575 per 3–4 day break session",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 650,
+      "tier": "moderate"
+    },
+    "description": "Play- and project-based Alameda camps across two Lincoln Ave spaces (\"The Village\" for TK–3rd and \"The Library\" for 2nd–5th) featuring science, art, and community play during school holidays, breaks, and summer, with built-in flexible 8:30 AM–5:30 PM drop-off and pick-up at no extra charge.",
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "id": "camp-the-village-kids-club-alameda",
+    "lat": 37.7615,
+    "lng": -122.2478,
+    "name": "The Village Kids' Club — Alameda Camps",
+    "neighborhood": "Alameda",
+    "organization": "The Village Kids' Club",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Book single-day, school-break, and summer sessions online at thevillagekidsclub.org.",
+      "status": "open",
+      "url": "https://www.thevillagekidsclub.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM–4:00 PM (8:30 AM–5:30 PM flexible window included)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "1102 Lincoln Ave (TK–3rd) and 2062 Lincoln Ave (Grades 2–5); flexible arrival/pick-up included.",
+      "schoolPickup": false,
+      "season": "Single-Day Holidays, Winter & Spring Breaks"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "extended-care-included",
+      "single-day-camps",
+      "alameda",
+      "play-based"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "single_day",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "1325 High Street, Alameda, CA 94501",
+    "ages": {
+      "label": "Ages 4–18 (Grades Pre-K–12)",
+      "max": 18,
+      "min": 4
+    },
+    "campSeason": "school_break",
+    "categories": [
+      "Language",
+      "Arts & Crafts"
+    ],
+    "city": "Alameda",
+    "contact": {
+      "phone": "(510) 306-4229",
+      "email": "info@baylanguages.com",
+      "website": "https://www.baylanguages.com/camps"
+    },
+    "cost": {
+      "aidNotes": "Additional ~$65 materials fee and $50–$100 new student registration fee may apply.",
+      "display": "~$495/wk (+ material & registration fees)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": 495,
+      "tier": "moderate"
+    },
+    "description": "Multicultural language immersion summer and school-break camps in Alameda (Spanish, French, Mandarin, and more) combining language learning with cooking, gardening, art workshops, and cultural games for Pre-K–5th and intensive tracks for grades 6–12.",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "id": "camp-bay-language-academy-alameda",
+    "lat": 37.7602,
+    "lng": -122.2435,
+    "name": "Bay Language Academy — Holiday & Summer Camps",
+    "neighborhood": "Alameda",
+    "organization": "Bay Language Academy",
+    "primaryCategory": "Language",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Register via baylanguages.com/camps for summer, Presidents' Week, Spring Break, and holiday sessions.",
+      "status": "open",
+      "url": "https://www.baylanguages.com/camps"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Alameda parents on Reddit describe Bay Language Academy as well-crafted and individualized with helpful school shuttles, though tuition sits on the pricier side.",
+      "lovedFor": [
+        "Well-crafted, individualized language-immersion instruction",
+        "Convenient shuttle logistics from several local Alameda elementary schools"
+      ],
+      "watchOuts": [
+        "Tuition is on the pricier side compared to general local programs"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGedkHy23XjfA3PME_-SCSmOiB9PHhtv9vzT9wRTMGZSfyO47scmzmwiqFXeK947tMuoK7uXzfkjj8I3jurGYL2aAoYgXcHLPtBIWW5LhFHoQ5mX08AlSP2zfrF44Ls9mEfX28hBb-uQU6DzfbEg5nVVQEJqJHKtEkaHJpeBiBBvKOIMOsH1uQ2dqY950wuzORtmZdrjwPL"
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIOlWvVNHCPzY6D7aFg_9PQQFJJgt-XXF5rO8WSF14j6CVr81CiViyqisk0NxD-cQPA9eEUSv4a9SwGotaoWAL7pdwyqrMOyFRN6KSHfqTMaBhSD5F14gew99tACrC6Xse4N3llGf-h5QMbx-Oon2MNp1U-taANlHupSw="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM–6:00 PM (half-day tracks 9:30 AM–12:30 PM)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Direct drop-off/pick-up at 1325 High Street in Alameda.",
+      "schoolPickup": false,
+      "season": "Single-Day Closures, Thanksgiving, Winter, Presidents' Week & Spring Breaks"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-bay-language-academy-alameda-1",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGedkHy23XjfA3PME_-SCSmOiB9PHhtv9vzT9wRTMGZSfyO47scmzmwiqFXeK947tMuoK7uXzfkjj8I3jurGYL2aAoYgXcHLPtBIWW5LhFHoQ5mX08AlSP2zfrF44Ls9mEfX28hBb-uQU6DzfbEg5nVVQEJqJHKtEkaHJpeBiBBvKOIMOsH1uQ2dqY950wuzORtmZdrjwPL",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Alameda parents on Reddit note that while tuition is on the pricier side, classes are very well-crafted and individualized, with handy school-shuttle options."
+      }
+    ],
+    "tags": [
+      "language-immersion",
+      "spanish",
+      "french",
+      "mandarin",
+      "holiday-camps"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ]
+  },
+  {
+    "address": "558 Bellevue Ave, Oakland, CA 94610",
+    "ages": {
+      "label": "Ages 6–11",
+      "max": 11,
+      "min": 6
+    },
+    "breakTypes": [
+      "winter"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Arts & Crafts",
+      "STEM & Coding"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 839-5777",
+      "email": "",
+      "website": "https://eastbaycreativelab.org"
+    },
+    "cost": {
+      "aidNotes": "Sliding-scale pricing, payment plans, and Pay It Forward financial aid available.",
+      "display": "$260+ per session (sliding scale available)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Hands-on seasonal school-break camps blending arts, technology, and science along the shores of Lake Merritt, featuring digital illustration (Procreate), printmaking, sculpture, maker-space tinkering, and local ecology studies.",
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "id": "camp-junior-center-art-science-break",
+    "lat": 37.8075,
+    "lng": -122.2546,
+    "name": "Junior Center of Art and Science — Winter Break Camps",
+    "neighborhood": "Lake Merritt / Grand Lake",
+    "organization": "East Bay Creative Lab (Junior Center of Art and Science)",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "Seasonal break availability varies by academic calendar; register online via East Bay Creative Lab.",
+      "status": "open",
+      "url": "https://eastbaycreativelab.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "East Bay parent guides highlight the Junior Center as a beloved Lake Merritt staple blending art, science, and making, though peak seasonal sessions fill quickly.",
+      "lovedFor": [
+        "Interdisciplinary blend of visual arts, hands-on science, carpentry, and nature exploration",
+        "Scenic Lake Merritt location frequently featured in East Bay parent camp guides"
+      ],
+      "watchOuts": [
+        "Popular seasonal sessions fill up quickly, requiring early registration monitoring"
+      ],
+      "sources": [
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk92aj6gYs6EFh88ae4GKuaY63WZtPZeVXXdSHsudFoMQ3BmuM_nbZONxOxWuI05oFc0X_n47GIHp0U6p2LF0kd9HHH8YSta7j0omfhpfxp_0X1VEbeIRdRJ-_nifKdU7SamhTMlRvrWXcccqtcuZA8yCN7g=="
+        },
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFszqH9NwpgTLmpoe8cXBIPr1W6CaUg1TvIi6-_aNc0S8BV5fH9aI0eqTbdSfRCXQ7NODGnmpfIHljCk16suGQ66Isu8PwjtTSzFzC5Y4k6qVrfzHdiLIxMDz4HB7OgcrxByZPo2TGQ"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM – 3:00 PM",
+      "latestEndHour": 15,
+      "pickupNotes": "Drop-off and pick-up at 558 Bellevue Ave along Lake Merritt.",
+      "schoolPickup": false,
+      "season": "School Break (Winter Break)"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-junior-center-art-science-break-1",
+        "author": "510 Families guide",
+        "source": "510 Families",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk92aj6gYs6EFh88ae4GKuaY63WZtPZeVXXdSHsudFoMQ3BmuM_nbZONxOxWuI05oFc0X_n47GIHp0U6p2LF0kd9HHH8YSta7j0omfhpfxp_0X1VEbeIRdRJ-_nifKdU7SamhTMlRvrWXcccqtcuZA8yCN7g==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Featured as a beloved Lake Merritt community staple for camps combining art, hands-on science, making, and outdoor nature exploration, with seasonal sessions filling quickly."
+      }
+    ],
+    "tags": [
+      "art",
+      "science",
+      "maker-space",
+      "lake-merritt",
+      "sliding-scale",
+      "winter-break"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "Multiple Oakland Rec Centers (HQ: 250 Frank H. Ogawa Plaza, Suite 3300, Oakland, CA 94612)",
+    "ages": {
+      "label": "Ages 4–12",
+      "max": 12,
+      "min": 4
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Free Library & City Rec",
+      "Multi-Activity",
+      "Sports & Aquatics",
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 238-7275",
+      "email": "parksandrec@oaklandca.gov",
+      "website": "https://cityofoakland.perfectmind.com"
+    },
+    "cost": {
+      "aidNotes": "City of Oakland resident rates and financial assistance options available through OPRYD.",
+      "display": "~$342–$380 per 2-week session (residents); ~$410–$456 non-residents",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "low"
+    },
+    "description": "City of Oakland municipal school-break Town Camps hosted across local recreation centers (including Mosswood, Bushrod, Lincoln Square, and Carmen Flores), offering structured games, sports, arts & crafts, and STEAM activities.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-opryd-town-camp-school-break",
+    "lat": 37.8054,
+    "lng": -122.2725,
+    "name": "OPRYD School Break Town Camps",
+    "neighborhood": "Multiple Oakland Sites",
+    "organization": "Oakland Parks, Recreation & Youth Development (OPRYD)",
+    "primaryCategory": "Free Library & City Rec",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "View seasonal activity guides and register online through the City of Oakland PerfectMind portal; spots fill quickly.",
+      "status": "open",
+      "url": "https://cityofoakland.perfectmind.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "East Bay parents on Reddit praise OPRYD Town Camps for unbeatable affordability and classic neighborhood recreation, while cautioning that registration fills quickly and young generalist counselors may not suit kids needing specialized behavioral or social support.",
+      "lovedFor": [
+        "Much more affordable than private specialty camps",
+        "Classic recreational mix of group games, crafts, swim, and local field trips",
+        "Convenient neighborhood park and rec center sites across Oakland (Redwood Heights, Dimond, Montclair, Bushrod)"
+      ],
+      "watchOuts": [
+        "Registration via PerfectMind fills up almost immediately when dates open",
+        "Young general-recreation staff often lack specialized training for neurodivergent kids or extra behavioral scaffolding",
+        "Camp quality and atmosphere vary noticeably by neighborhood site and coordinator"
+      ],
+      "sources": [
+        {
+          "name": "Reddit (r/oakland)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQlLItfnFDdVf47ZMsgOLgcCX5itiJsdTltfgpkipLx24aBp_xuKRU_Dvy1_6orXzi20TNfSgjyxzO6HZ1P9pi7eplmvDrEqAcySWWjOlFuFl84RT3AcqntJbxM6r8E55qsbhGLl0XgUq-scSgFf9_BSbefPEgRldz5A2Yd_UBaY2C-V2L5laqPR6t7_mZrm44RONe4FPj1w=="
+        },
+        {
+          "name": "Reddit (r/oakland)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8zVCrYttDOQGBpbWEka8-_WlCsRJ1rN3oAhhusWNThMjhGZdcjtOkSkmDsNwfQOuJert2lhc12fu_Bbk5ThXmmu4miHZWjIGLAd1n78W08RsSR-rIZiyAHDLlnXaoN2Fphbk-GRU1rTlzdMDaWd2Wqt4VG2035cS0i7RuCGn9W1hWSOJTVa5bCgDf8V7TaVBTkq4RyQ=="
+        },
+        {
+          "name": "Camp510",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYf9uPAWh3HcFmHXedfVd7v6EoSeFR-Xlada4y-FOe41vnHhTJB7yM9CAeRKq0eF8NneqLOURJq0BrurizXi0A7PDFR8vL271jtCUc3mfv91hVVWR1T47ibAo="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "8:30 AM – 5:30 PM",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Full-day 8:30 AM – 5:30 PM coverage at multiple Oakland rec centers (Mosswood, Bushrod, Lincoln Square, Carmen Flores, etc.).",
+      "schoolPickup": false,
+      "season": "School Break (Thanksgiving, Winter & Spring)"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-opryd-town-camp-school-break-1",
+        "author": "Reddit parent (r/oakland)",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQlLItfnFDdVf47ZMsgOLgcCX5itiJsdTltfgpkipLx24aBp_xuKRU_Dvy1_6orXzi20TNfSgjyxzO6HZ1P9pi7eplmvDrEqAcySWWjOlFuFl84RT3AcqntJbxM6r8E55qsbhGLl0XgUq-scSgFf9_BSbefPEgRldz5A2Yd_UBaY2C-V2L5laqPR6t7_mZrm44RONe4FPj1w==",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents call Town Camps a budget-friendly lifeline with fun classic activities at neighborhood rec centers like Redwood Heights and Dimond, though they warn young counselors lack specialized training for neurodivergent kids and quality varies by site."
+      },
+      {
+        "id": "rev-camp-opryd-town-camp-school-break-2",
+        "author": "Reddit parent (r/oakland)",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8zVCrYttDOQGBpbWEka8-_WlCsRJ1rN3oAhhusWNThMjhGZdcjtOkSkmDsNwfQOuJert2lhc12fu_Bbk5ThXmmu4miHZWjIGLAd1n78W08RsSR-rIZiyAHDLlnXaoN2Fphbk-GRU1rTlzdMDaWd2Wqt4VG2035cS0i7RuCGn9W1hWSOJTVa5bCgDf8V7TaVBTkq4RyQ==",
+        "sentiment": "caution",
+        "rating": null,
+        "text": "Families emphasize that securing a spot on the city's PerfectMind portal is fiercely competitive and fills rapidly as soon as registration opens."
+      }
+    ],
+    "tags": [
+      "city-rec",
+      "full-day",
+      "steam",
+      "sports",
+      "arts-crafts",
+      "financial-aid"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "4770 San Pablo Ave, Emeryville, CA 94608",
+    "ages": {
+      "label": "Ages 5–12",
+      "max": 12,
+      "min": 5
+    },
+    "breakTypes": [
+      "single_day",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Multi-Activity",
+      "Sports & Aquatics",
+      "Music & Performing Arts"
+    ],
+    "city": "Emeryville",
+    "contact": {
+      "phone": "",
+      "email": "frontdesk@tapgym.com",
+      "website": "https://www.tapgym.com/"
+    },
+    "cost": {
+      "aidNotes": "Pre-registration required online; single-day drop-in registration available on select school holidays.",
+      "display": "Credit-based / single-day drop-in (e.g., intro 12 credits $55; ~4 credits/session)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Active, playful movement day camps and single-day no-school workshops on the Emeryville/Oakland border featuring parkour, acrobatics, tumbling, aerial silks, low-flying trapeze, and circus arts games.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-athletic-playground-break",
+    "lat": 37.8355,
+    "lng": -122.2817,
+    "name": "Athletic Playground — No-School & Break Movement Camps",
+    "neighborhood": "Emeryville",
+    "organization": "Athletic Playground",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Check Camps/Workshops page on athleticplayground.com; online pre-registration required.",
+      "status": "open",
+      "url": "https://www.tapgym.com/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "East Bay families and movers on Reddit and 510 Families praise Athletic Playground as an artsy, welcoming community space where energetic kids can safely climb, tumble, and practice parkour and circus arts.",
+      "lovedFor": [
+        "Unique playful movement focus blending parkour, circus arts, acrobatics, and tumbling",
+        "Energetic, friendly instructors knowledgeable about movement safety",
+        "Unpretentious East Bay community vibe compared to rigid corporate sports complexes"
+      ],
+      "watchOuts": [
+        "Specialized movement and parkour camps tend to fill up quickly"
+      ],
+      "sources": [
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDmjldXAGYkrFNoAcLsLQXeL3BZxQ3XoPXq-RhngRH8hdBg0xFQnmFViq-3uJYnkzo7r1bHEVPa-MaTKmylJWBxEvvcE3DS6RUwyIvzZv3sY3O0tX0pMTzsooAUx_lYjNmlizxqkxSQu3sHfS6gQ=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_J58WpHshbuOMjb52x2UJ3GKViaaE3EfNwDByHmIqKQflv-9tD3wrtZ-4XZf0tSKgJL_j5g8pTBuBB1vOC9L8bWDg_wyWRkPzn74GxweUBxxoH3_yHr2q53j08X9mnL7nFhjiqBRRggyod8F4yS0CIRAibzUZ5Yv0mp5tj8Tq295PFd1nt-vnkJLdrHFCMOmpL-83wBYlbs4="
+        },
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBJhB-3KQwG21RZZdqvO-9dj1RcZfbCBRmsW1LbfXKysvMP8CA6I6cAYkLzim0qhWxxQ4oxJChGg_tGCCU9f-d0cLD6MQ_kSRtSyAHNq6-rzGZ99wIoEg40Y6Hd3oOxPHHQ574IRSDM6U="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM – 3:00 PM (varies by workshop/camp)",
+      "latestEndHour": 15,
+      "pickupNotes": "Pre-registration required via Momence portal; single-day and multi-day options on select holidays and breaks.",
+      "schoolPickup": false,
+      "season": "School Break & No-School Days"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-athletic-playground-break-1",
+        "author": "510 Families guide",
+        "source": "510 Families",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDmjldXAGYkrFNoAcLsLQXeL3BZxQ3XoPXq-RhngRH8hdBg0xFQnmFViq-3uJYnkzo7r1bHEVPa-MaTKmylJWBxEvvcE3DS6RUwyIvzZv3sY3O0tX0pMTzsooAUx_lYjNmlizxqkxSQu3sHfS6gQ==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Recommended by East Bay parents as a standout spot for kids who love to climb, flip, and vault in half-day and full-day school-break camps featuring parkour, aerial silks, and tumbling."
+      },
+      {
+        "id": "rev-camp-athletic-playground-break-2",
+        "author": "Reddit local",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_J58WpHshbuOMjb52x2UJ3GKViaaE3EfNwDByHmIqKQflv-9tD3wrtZ-4XZf0tSKgJL_j5g8pTBuBB1vOC9L8bWDg_wyWRkPzn74GxweUBxxoH3_yHr2q53j08X9mnL7nFhjiqBRRggyod8F4yS0CIRAibzUZ5Yv0mp5tj8Tq295PFd1nt-vnkJLdrHFCMOmpL-83wBYlbs4=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Local Redditors frequently point to Athletic Playground as the go-to East Bay facility for kids and adults wanting to learn parkour, acrobatics, and tumbling safely in a community space."
+      }
+    ],
+    "tags": [
+      "parkour",
+      "circus-arts",
+      "aerial",
+      "acrobatics",
+      "single-day",
+      "emeryville"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "519 18th St, Oakland, CA 94612",
+    "ages": {
+      "label": "Ages 5–14",
+      "max": 14,
+      "min": 5
+    },
+    "breakTypes": [
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Sports & Aquatics"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 268-9000",
+      "email": "",
+      "website": "https://www.oaklandice.com"
+    },
+    "cost": {
+      "aidNotes": "Check oaklandice.com for current camp pricing; Oakland residents receive 10% discount on general admission with ID.",
+      "display": "Varies by seasonal half-day camp session",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Downtown Oakland indoor ice skating and hockey facility operated by Sharks Ice, offering seasonal Half Day Camps tailored around school breaks alongside learn-to-skate and youth hockey clinics.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-oakland-ice-center-break",
+    "lat": 37.8077,
+    "lng": -122.2719,
+    "name": "Oakland Ice Center — Holiday & Break Half-Day Camps",
+    "neighborhood": "Uptown / Downtown",
+    "organization": "Oakland Ice Center (Sharks Ice)",
+    "primaryCategory": "Sports & Aquatics",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "Online pre-registration strictly enforced via Oakland Ice Half Day Camps page.",
+      "status": "open",
+      "url": "https://www.oaklandice.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Reddit skaters and parents appreciate Oakland Ice Center's well-maintained twin rinks, high-caliber coaching, and organized lessons, while noting weekend public sessions get crowded and the arena stays cold.",
+      "lovedFor": [
+        "Cleaner, roomier, and better-maintained than smaller urban Bay Area rinks",
+        "Patient, high-caliber coaching staff who divide classes smoothly by skill level",
+        "Reliable program organization with both NHL- and Olympic-sized ice sheets"
+      ],
+      "watchOuts": [
+        "Weekend and holiday public skate sessions can become very crowded with choppy ice",
+        "Multi-week classes, camps, and skating gear add up quickly",
+        "Indoor rink stays consistently cold, requiring warm layers"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLsAi4q9kPLhDZumVajTsYFDQ6iXttjynJdz4-UsqqYAzLjDjXvqpJjIlKuVBmdqzZiQnwEqQ2lyIjMobKKNcI-vzOgYz2RecDewfz8AybMTS6lrvzXX9zW03MLw1DqUa_9Wr2Ar1RRyM3_JwWYiqpa1y2s042WA=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHLkNjNbQsr63J61jEvwfvsjLaOg7BaD_lyx6Vr9MsC1qzuvvQcoQ_Wwzc8H7YBjZMw22HyejTQ0IY7W3wsotlpxNeeZNSm6SBSj6ggS7qMot-tUws19bGNI-KILlz4jc7ZXkOht1xvZaX_iKKY8s5ehxNlWjXEq4wtEk="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Half-day seasonal sessions (check calendar)",
+      "latestEndHour": 14,
+      "pickupNotes": "Downtown Oakland rink at 519 18th St near 19th St BART.",
+      "schoolPickup": false,
+      "season": "School Break (Winter & Spring)"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-oakland-ice-center-break-1",
+        "author": "Reddit skater/parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLsAi4q9kPLhDZumVajTsYFDQ6iXttjynJdz4-UsqqYAzLjDjXvqpJjIlKuVBmdqzZiQnwEqQ2lyIjMobKKNcI-vzOgYz2RecDewfz8AybMTS6lrvzXX9zW03MLw1DqUa_9Wr2Ar1RRyM3_JwWYiqpa1y2s042WA==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Patrons note Oakland Ice Center is cleaner and less cramped than smaller urban rinks, with patient instructors who divide the ice efficiently so beginners aren't overwhelmed."
+      },
+      {
+        "id": "rev-camp-oakland-ice-center-break-2",
+        "author": "Reddit skater",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHLkNjNbQsr63J61jEvwfvsjLaOg7BaD_lyx6Vr9MsC1qzuvvQcoQ_Wwzc8H7YBjZMw22HyejTQ0IY7W3wsotlpxNeeZNSm6SBSj6ggS7qMot-tUws19bGNI-KILlz4jc7ZXkOht1xvZaX_iKKY8s5ehxNlWjXEq4wtEk=",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Structured lessons and elite coaching heritage earn praise, though reviewers warn weekend public sessions get chaotic with choppy ice and advise bringing warm layers."
+      }
+    ],
+    "tags": [
+      "ice-skating",
+      "hockey",
+      "half-day",
+      "downtown-oakland",
+      "winter-break"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "5960 Telegraph Ave, Oakland, CA 94609",
+    "ages": {
+      "label": "Ages 5–13",
+      "max": 13,
+      "min": 5
+    },
+    "breakTypes": [
+      "single_day",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Sports & Aquatics",
+      "Multi-Activity"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "",
+      "email": "",
+      "website": "https://www.oaklandsportsacademy.com"
+    },
+    "cost": {
+      "aidNotes": "Single-day and multi-day break registrations available.",
+      "display": "~$87/day or ~$249/week",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Multi-sport holiday, single-day, and school-break camps specifically aligned with OUSD, Berkeley Unified, and Piedmont school calendars, featuring basketball, soccer, and baseball.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-oakland-sports-academy-break",
+    "lat": 37.8466,
+    "lng": -122.261,
+    "name": "Oakland Sports Academy — OUSD Holiday & Break Camps",
+    "neighborhood": "Temescal",
+    "organization": "Oakland Sports Academy",
+    "primaryCategory": "Sports & Aquatics",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "Register online at Oakland Sports Academy for single-day OUSD holidays, winter break, and spring break camps.",
+      "status": "open",
+      "url": "https://www.oaklandsportsacademy.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM – 12:00 PM (varies by program)",
+      "latestEndHour": 12,
+      "pickupNotes": "Aligned with OUSD, BUSD, and Piedmont calendars; drop-off and pick-up at 5960 Telegraph Ave.",
+      "schoolPickup": false,
+      "season": "OUSD School-Year Holidays & Breaks"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "ousd-aligned",
+      "single-day",
+      "basketball",
+      "soccer",
+      "baseball",
+      "temescal"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "6009 Shattuck Ave, Oakland, CA 94609",
+    "ages": {
+      "label": "Ages 4–12",
+      "max": 12,
+      "min": 4
+    },
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 545-6266",
+      "email": "smallstepsartstudio@gmail.com",
+      "website": "https://www.smallstepsartstudio.com"
+    },
+    "cost": {
+      "aidNotes": "Multi-camp 5-packs offered for frequent single-day holiday attendance.",
+      "display": "$135–$140 per day (5-packs available)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Process-based art camps in North Oakland built around OUSD single-day school holidays, teacher workdays, Thanksgiving, and Winter Break, focusing on mixed-media, painting, sculpture, and recycled/sustainable materials.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-small-steps-art-studio-break",
+    "lat": 37.8458,
+    "lng": -122.2661,
+    "name": "Small Steps ART Studio — No-School & Holiday Art Camps",
+    "neighborhood": "North Oakland / Bushrod",
+    "organization": "Small Steps ART Studio",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "Single-day and multi-day break art camps open for registration on smallstepsartstudio.com.",
+      "status": "open",
+      "url": "https://www.smallstepsartstudio.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM – 3:00 PM",
+      "latestEndHour": 15,
+      "pickupNotes": "Aligned with OUSD, BUSD, Yu-Ming, and Redwood Day no-school calendars.",
+      "schoolPickup": false,
+      "season": "OUSD Single-Day Holidays, Thanksgiving & Winter Break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "ousd-aligned",
+      "single-day",
+      "process-art",
+      "mixed-media",
+      "north-oakland",
+      "full-day"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "6472 Moraga Ave, Oakland, CA 94611",
+    "ages": {
+      "label": "Ages 5–11",
+      "max": 11,
+      "min": 5
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 985-4124",
+      "email": "create@cornerhouse.studio",
+      "website": "https://cornerhouse.studio"
+    },
+    "cost": {
+      "aidNotes": "Requires 15%–20% non-refundable deposit at registration.",
+      "display": "~$655–$720 per full week (15%–20% non-refundable deposit)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "high"
+    },
+    "description": "Montclair Village fine art studio hosting Thanksgiving and Winter Break camps split into Junior (ages 5–7) and Senior (ages 8–11) groups, combining drawing, painting, sculpture, printmaking, and collage with recess at Montclair Park.",
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "id": "camp-corner-house-studio-break",
+    "lat": 37.8266,
+    "lng": -122.2106,
+    "name": "Corner House Studio — School Break Art Camps",
+    "neighborhood": "Montclair",
+    "organization": "Corner House Studio",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "Registration available via cornerhouse.studio for Thanksgiving/Fall and Winter Break sessions.",
+      "status": "open",
+      "url": "https://cornerhouse.studio"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "8:30 AM – 2:30 PM / 9:00 AM – 3:00 PM",
+      "latestEndHour": 15,
+      "pickupNotes": "Includes outdoor art time and lunch/recess at nearby Montclair Park.",
+      "schoolPickup": false,
+      "season": "School Break (Thanksgiving & Winter Break)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "fine-art",
+      "printmaking",
+      "sculpture",
+      "montclair",
+      "outdoor-recess"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "2722 Benvenue Ave, Berkeley, CA 94705",
+    "ages": {
+      "label": "Ages 4–12",
+      "max": 12,
+      "min": 4
+    },
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Sports & Aquatics",
+      "Multi-Activity"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(650) 394-5265",
+      "email": "",
+      "website": "https://growfit.camp"
+    },
+    "cost": {
+      "aidNotes": "Early bird discounts often offered; flexible single-day drop-in registration available.",
+      "display": "$325/week (half-day) – $475/week (full-day); single-day drop-ins available",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "High-energy All-Sports day camps in Berkeley offering flexible single-day drop-ins for OUSD no-school holidays plus Thanksgiving, Winter, and Spring breaks, rotating campers through 9 daily sports and games alongside afternoon LEGO/slime breaks.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-growfit-berkeley-break",
+    "lat": 37.8612,
+    "lng": -122.2564,
+    "name": "GrowFit Camp — Berkeley Single-Day & Break Sports Camps",
+    "neighborhood": "Berkeley",
+    "organization": "GrowFit",
+    "primaryCategory": "Sports & Aquatics",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Live single-day and break-week availability on growfit.camp.",
+      "status": "open",
+      "url": "https://growfit.camp"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parents on Care.com's ActivityHero partner network respond warmly to GrowFit Berkeley's adaptable scheduling options, while noting programs skew toward younger kids and carry strict cancellation terms.",
+      "lovedFor": [
+        "Adaptable weekly formats with split specialty and all-sports scheduling options",
+        "Well-liked by families with preschool and early elementary aged children"
+      ],
+      "watchOuts": [
+        "Program groupings tend to skew toward younger kids (preschool through early elementary)",
+        "Strict no-refund and no-credit policy for cancellations on or after the camp start date"
+      ],
+      "sources": [
+        {
+          "name": "Care.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4nFzTaeWcLXqeY0Kxzbt8ROyGSsl38xxFd7uaM7BA4OzdESuF6oKIJn9HitGx79lIGDzuDlp_-GvgJ8XdWVtGq59wCkewxL598liNmZSq4oE3c5Kf8M6DKRJbVPYzGUJ7ofsDQ3HOVJut_RzBDMH7JDjtndCXYXcnsw=="
+        },
+        {
+          "name": "Care.com",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjQPcAmqgJZ4dNw5Zcim7QlIc8qODnO4P-wzzRteuEyH-pQ9lUJi9vGSX35RgiVy3Q2xJ2efsSaD-CrsBvG6Ffg_MNmQLr1fBYkkyuwsbw1-ZaMFPYF5RLBHzfmRrGiBZbcTVZGat-BDIt_nzr4x03M8SdBg5QxqAmrOOKO9n1xg=="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM – 3:00 PM (pick-up window to 4:00 PM; half-day 9:00 AM – 12:00 PM)",
+      "latestEndHour": 16,
+      "pickupNotes": "Drop-off 8:45–9:00 AM, pick-up 3:45–4:00 PM at The Academy; campers bring packed lunch, snacks, and water bottle.",
+      "schoolPickup": false,
+      "season": "School Break & Single-Day No-School Days"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-growfit-berkeley-break-1",
+        "author": "Care.com / ActivityHero parents",
+        "source": "Care.com",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4nFzTaeWcLXqeY0Kxzbt8ROyGSsl38xxFd7uaM7BA4OzdESuF6oKIJn9HitGx79lIGDzuDlp_-GvgJ8XdWVtGq59wCkewxL598liNmZSq4oE3c5Kf8M6DKRJbVPYzGUJ7ofsDQ3HOVJut_RzBDMH7JDjtndCXYXcnsw==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parent feedback on the Care.com partner network highlights adaptable weekly schedules and programs geared well toward younger elementary and pre-K campers."
+      },
+      {
+        "id": "rev-camp-growfit-berkeley-break-2",
+        "author": "Care.com booking listing",
+        "source": "Care.com",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjQPcAmqgJZ4dNw5Zcim7QlIc8qODnO4P-wzzRteuEyH-pQ9lUJi9vGSX35RgiVy3Q2xJ2efsSaD-CrsBvG6Ffg_MNmQLr1fBYkkyuwsbw1-ZaMFPYF5RLBHzfmRrGiBZbcTVZGat-BDIt_nzr4x03M8SdBg5QxqAmrOOKO9n1xg==",
+        "sentiment": "caution",
+        "rating": null,
+        "text": "Families are advised that program groupings skew younger and bookings carry strict no-refund, no-credit policies once camp begins."
+      }
+    ],
+    "tags": [
+      "all-sports",
+      "single-day",
+      "gaga-ball",
+      "basketball",
+      "soccer",
+      "berkeley"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "5635 San Diego St, El Cerrito, CA 94530",
+    "ages": {
+      "label": "Ages 6–13",
+      "max": 13,
+      "min": 6
+    },
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Martial Arts & Climbing",
+      "Outdoor & Nature"
+    ],
+    "city": "El Cerrito",
+    "contact": {
+      "phone": "(510) 525-5635",
+      "email": "info@bridgesrockgym.com",
+      "website": "https://www.bridgesrockgym.com"
+    },
+    "cost": {
+      "aidNotes": "Member and sibling discounts available.",
+      "display": "$575–$600/week (member & sibling discounts; daily drop-ins vary)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "high"
+    },
+    "description": "Action-packed bouldering and outdoor adventure school-break camps in El Cerrito covering bouldering fundamentals, slacklining, rope ladders, obstacle courses, day hikes, outdoor games, and arts & crafts.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-bridges-rock-gym-break",
+    "lat": 37.9022,
+    "lng": -122.3016,
+    "name": "Bridges Rock Gym — School-Break Climbing Camps",
+    "neighborhood": "El Cerrito",
+    "organization": "Bridges Rock Gym",
+    "primaryCategory": "Martial Arts & Climbing",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Check seasonal break camp calendar and daily drop-in availability at bridgesrockgym.com.",
+      "status": "open",
+      "url": "https://www.bridgesrockgym.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "East Bay climbers on Reddit and 510 Families praise Bridges Rock Gym as a welcoming, independent neighborhood bouldering gym with attentive staff and active kids' break camps.",
+      "lovedFor": [
+        "Independent, welcoming neighborhood gym vibe distinct from corporate climbing chains",
+        "Padded bouldering-only layout well suited for supervised youth movement",
+        "Friendly, attentive staff and popular active school-break camps"
+      ],
+      "watchOuts": [
+        "Bouldering-focused facility without tall top-rope or lead walls on the main floor"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9075-BaipcXaPYIZUfYQT-LfPSs31SkyPS_X1-aj4jhqZ2HaNyHHeLi8G0jLOsFpF4zNGcof_oAm1iTy78ggcMpP4NxMMVu_tobrVXP9Nn2VACnU8mDnOyQQ6VBGELpJ2o3aoSLMRHJTvOHtjinE_LGPQ3b3gNMfC7snN85fBx4l2i2FJO7ymNrJmySxL6NpNNUY="
+        },
+        {
+          "name": "510 Families",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI8MuCWPN15ysFUHjFw88Bz5utTJ_3jo8XQj6xTRIsoisMc4fSnP25cL4fxwprxcdVxqbZnVu5tkLNZWCjQCKsD7FkjMiB7djb3MpFHG3Ws-RiDZ7FpSKu_jz55xxi1BhzinX3_5t8Za8JCiqWYke1n6mZDhRgz3hqng=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVzFZOCUKRk2dXoLqjZko9tgBL1oX2JosbOqTrU1oWmLPf4hQzMVaDtpGfxyeDd_3L_VqbgFtt6jrUlxwWCbFYBH6I84Dpv-AFkzBzHFdPyyf2F0BpRIAW28KDQQJz-htnmY19mJ8D5LxJQkpATzWdjgI6bOJrWbH0QE642xrpWDnfCHKrmLYRWqAnE-jvdQ=="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "8:30 AM – 3:30 PM",
+      "latestEndHour": 15.5,
+      "pickupNotes": "Weekly or shortened holiday week sessions with daily drop-in options depending on availability.",
+      "schoolPickup": false,
+      "season": "School Break (Thanksgiving, Winter, Mid-Winter & Spring)"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-bridges-rock-gym-break-1",
+        "author": "Reddit climber",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9075-BaipcXaPYIZUfYQT-LfPSs31SkyPS_X1-aj4jhqZ2HaNyHHeLi8G0jLOsFpF4zNGcof_oAm1iTy78ggcMpP4NxMMVu_tobrVXP9Nn2VACnU8mDnOyQQ6VBGELpJ2o3aoSLMRHJTvOHtjinE_LGPQ3b3gNMfC7snN85fBx4l2i2FJO7ymNrJmySxL6NpNNUY=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "East Bay locals contrast Bridges favorably against corporate mega-gyms, praising its independent, community-focused neighborhood atmosphere."
+      },
+      {
+        "id": "rev-camp-bridges-rock-gym-break-2",
+        "author": "510 Families guide",
+        "source": "510 Families",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI8MuCWPN15ysFUHjFw88Bz5utTJ_3jo8XQj6xTRIsoisMc4fSnP25cL4fxwprxcdVxqbZnVu5tkLNZWCjQCKsD7FkjMiB7djb3MpFHG3Ws-RiDZ7FpSKu_jz55xxi1BhzinX3_5t8Za8JCiqWYke1n6mZDhRgz3hqng==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Frequently recommended by East Bay parents for energetic school-break day camps and active kids' climbing outings."
+      }
+    ],
+    "tags": [
+      "bouldering",
+      "rock-climbing",
+      "slacklining",
+      "day-hikes",
+      "daily-drop-in",
+      "el-cerrito"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "1385 Shattuck Ave, Suite C, Berkeley, CA 94709",
+    "ages": {
+      "label": "Ages 7–14",
+      "max": 14,
+      "min": 7
+    },
+    "breakTypes": [
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "STEM & Coding"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 679-2375",
+      "email": "",
+      "website": "https://www.thecoderschool.com"
+    },
+    "cost": {
+      "aidNotes": "4-day holiday week options (e.g., Winter Break) available.",
+      "display": "$599–$825 per week (after-care extra)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "high"
+    },
+    "description": "Project-based tech and coding camps during Winter and Spring breaks in North Berkeley, featuring tracks such as Game Dev and Roblox Remix for ages 7+ with optional extended care until 6:00 PM.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-the-coder-school-berkeley-break",
+    "lat": 37.8825,
+    "lng": -122.2694,
+    "name": "The Coder School Berkeley — School Break Coding Camps",
+    "neighborhood": "Berkeley",
+    "organization": "The Coder School",
+    "primaryCategory": "STEM & Coding",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Winter and Spring Break coding camps open for registration on thecoderschool.com.",
+      "status": "open",
+      "url": "https://www.thecoderschool.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parents on ActivityHero, Yelp, and Reddit praise The Coder School Berkeley for patient, mentor-led coaching that tailors Scratch and Python projects to kids' interests rather than using a rigid curriculum.",
+      "lovedFor": [
+        "Low student-to-coach ratio with personalized, mentor-led project paths",
+        "Patient instructors skilled at helping kids transition from Scratch to Python and build real projects",
+        "Convenient North Shattuck location in an encouraging, collaborative atmosphere"
+      ],
+      "watchOuts": [
+        "Interactive break camps fill up quickly",
+        "Keeping older students engaged depends on coaches continuously refreshing project ideas"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuYxBUDOCSkSvUoSIv8IfBgIbvd-oxJdo9zbuDxwyYIS1BpiEJFYNMccF9lBk9jtTaRnQZEzWeWpLTHDKd9mUkgHqeeoDypbcz7VaJ_bJo_vGWv5GlLUDCeqjcNy66CkzIZxVQ5DVv2Xgf4zeni2yK"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNOa9PC0mhsFbnSn3ymyVEHHz3_rN4ZiHnnBR2MVBPOyqv6aSPsmpHn1Dnmz-IaguvlvV3KBL5rShfIGpVdyVMUqIzx5Xn4MhEJcffBr2eITq54P6DU93rcX1Wl-B0ChnzpEKmw2VUxXxSUdz8VOl2IhqFFA_2uDwxOanvJTOMdCigDvJixA=="
+        },
+        {
+          "name": "Giftly (Yelp summary)",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6wEqAir7XWqbdaFQI2lKZj4nt5K2NEhNzRgTPg4BOmY13ciwilSOvNzSMwh2RgJTESKKCw4Hl6e0BrIb0YU4U4Cj-tJhlZFQtBfKOG-U9sIKDAAPjdkAE8p4OSVGYQ8ZBdLFVWVO-1zjEocVRAPS-IJVQkvdm5_IUWig="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM – 3:00 PM (after-care until 6:00 PM)",
+      "latestEndHour": 18,
+      "pickupNotes": "Optional after-care available until 6:00 PM for an extra fee.",
+      "schoolPickup": false,
+      "season": "School Break (Winter & Spring Break)"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-the-coder-school-berkeley-break-1",
+        "author": "ActivityHero parent",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuYxBUDOCSkSvUoSIv8IfBgIbvd-oxJdo9zbuDxwyYIS1BpiEJFYNMccF9lBk9jtTaRnQZEzWeWpLTHDKd9mUkgHqeeoDypbcz7VaJ_bJo_vGWv5GlLUDCeqjcNy66CkzIZxVQ5DVv2Xgf4zeni2yK",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents value the convenient North Berkeley location and interactive project-based format where kids leave with functional tech projects rather than passively staring at screens."
+      },
+      {
+        "id": "rev-camp-the-coder-school-berkeley-break-2",
+        "author": "Reddit commenter",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNOa9PC0mhsFbnSn3ymyVEHHz3_rN4ZiHnnBR2MVBPOyqv6aSPsmpHn1Dnmz-IaguvlvV3KBL5rShfIGpVdyVMUqIzx5Xn4MhEJcffBr2eITq54P6DU93rcX1Wl-B0ChnzpEKmw2VUxXxSUdz8VOl2IhqFFA_2uDwxOanvJTOMdCigDvJixA==",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Recommended as a go-to physical storefront for kids moving beyond block coding into Python, emphasizing personalized mentor coaching over a one-size-fits-all curriculum."
+      }
+    ],
+    "tags": [
+      "coding",
+      "game-dev",
+      "roblox",
+      "stem",
+      "extended-care",
+      "berkeley"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "2622 San Pablo Ave, Berkeley, CA 94702",
+    "ages": {
+      "label": "Ages 5–14",
+      "max": 14,
+      "min": 5
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 843-0150",
+      "email": "info@berkeleychessschool.org",
+      "website": "https://www.berkeleychessschool.org"
+    },
+    "cost": {
+      "aidNotes": "Pricing scales by holiday week length (half-day or full-day options depending on session).",
+      "display": "$240+ per holiday/seasonal session (varies by length)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Dedicated school-break chess camps running during Fall/Thanksgiving, Winter, and Spring breaks at the Berkeley Chess Center, blending structured chess strategy instruction and tournaments with outdoor playground activities.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-berkeley-chess-school-break",
+    "lat": 37.8588,
+    "lng": -122.2886,
+    "name": "Berkeley Chess School — School Break Chess Camps",
+    "neighborhood": "Berkeley",
+    "organization": "Berkeley Chess School",
+    "primaryCategory": "Academic & Chess",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Register via berkeleychessschool.org for Fall, Winter, and Spring Break chess camps.",
+      "status": "open",
+      "url": "https://www.berkeleychessschool.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parents and local players on Reddit and ActivityHero regard Berkeley Chess School as a premier, trusted Northern California institution with patient coaches and welcoming, tiered instruction for beginners through tournament players.",
+      "lovedFor": [
+        "Decades-long reputation as a premier East Bay institution for scholastic chess",
+        "Skilled, patient coaches accommodating beginners through advanced tournament players",
+        "Vibrant community with occasional grandmaster visits and friendly intergenerational play"
+      ],
+      "watchOuts": [],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoCDAiBc6bfen8xsV_b0-E1M2vu1DGJ58NJ5R-RqCqvkLMoSAuye7vIofHwehWbHN01-eflArpAF86-3F_Bo7fMdpowIxNfm2DDzbmzg1Ll4c86AnckS3fhdhwktLBpCSC69Osh7hApNEPWsTkZ2Nn"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEThqwoOpS4Vj7kiP0-HYM2eWeqBDgWJAYCkPYXZK2jB0mw1ZXwmvrXjeKV8C9JUk0a8DNT92QNRl1vRlCpfSYVywbebsukgds7ECPrUHLHl5kcRmCGOX4uOm_AevfknH3LcWJB9AlrgIrOO34hEC1d3ZKlQmkuvrilTQ=="
+        },
+        {
+          "name": "Reddit",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1xXQ-QBB1ooWVSyCkzHgLbqHPmsLaHmnep7SzMAbb188l5nqJRv5tTyEd9fMd_xR9P40Oa7QyuXshfpT_JoxpE9lM7jT1Mes_Ecmz4LnpqrxUbmznYuUgJNj0qeRNG2LrCPF4TtJWnC9b_IszNgmQSX60zZLPmws="
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM – 3:00 PM (select sessions to 5:00 PM)",
+      "latestEndHour": 17,
+      "pickupNotes": "Hosted at the Berkeley Chess Center (2622 San Pablo Ave) and select East Bay partner sites.",
+      "schoolPickup": false,
+      "season": "School Break (Fall/Thanksgiving, Winter & Spring)"
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-berkeley-chess-school-break-1",
+        "author": "ActivityHero parent",
+        "source": "ActivityHero",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoCDAiBc6bfen8xsV_b0-E1M2vu1DGJ58NJ5R-RqCqvkLMoSAuye7vIofHwehWbHN01-eflArpAF86-3F_Bo7fMdpowIxNfm2DDzbmzg1Ll4c86AnckS3fhdhwktLBpCSC69Osh7hApNEPWsTkZ2Nn",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Camps balance structured chess instruction with an engaging environment, led by patient coaches across beginner and tournament levels plus occasional grandmaster visits."
+      },
+      {
+        "id": "rev-camp-berkeley-chess-school-break-2",
+        "author": "Reddit parent",
+        "source": "Reddit",
+        "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1xXQ-QBB1ooWVSyCkzHgLbqHPmsLaHmnep7SzMAbb188l5nqJRv5tTyEd9fMd_xR9P40Oa7QyuXshfpT_JoxpE9lM7jT1Mes_Ecmz4LnpqrxUbmznYuUgJNj0qeRNG2LrCPF4TtJWnC9b_IszNgmQSX60zZLPmws=",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Local Redditors cite Berkeley Chess School as a top Northern California hub for youth chess where young kids thrive in a friendly, humbling environment."
+      }
+    ],
+    "tags": [
+      "chess",
+      "tournaments",
+      "strategy",
+      "berkeley",
+      "outdoor-play"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "8323 Baldwin St, Oakland, CA 94621",
+    "ages": {
+      "label": "Grades 1–5 (Ages 6–11)",
+      "max": 11,
+      "min": 6
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "campSeason": "school_break",
+    "categories": [
+      "Outdoor & Nature",
+      "Arts & Crafts"
+    ],
+    "city": "Oakland",
+    "contact": {
+      "phone": "(510) 639-7387",
+      "email": "education@eastbayspca.org",
+      "website": "https://eastbayspca.org"
+    },
+    "cost": {
+      "aidNotes": "Check eastbayspca.org for seasonal break camp fees and Counselor-in-Training (CIT) teen opportunities.",
+      "display": "Varies by seasonal session (check registration portal)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Humane education and animal-care day camps at the East Bay SPCA Oakland campus during Fall, Winter, and Spring breaks, featuring supervised animal interactions, games, and crafts for grades 1–5 (plus teen CIT tracks).",
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "id": "camp-east-bay-spca-animal-break",
+    "lat": 37.7521,
+    "lng": -122.1997,
+    "name": "East Bay SPCA — School Break Animal Camps",
+    "neighborhood": "East Oakland",
+    "organization": "East Bay SPCA",
+    "primaryCategory": "Outdoor & Nature",
+    "programType": "day_camp",
+    "region": "Oakland",
+    "registration": {
+      "notes": "Multi-day School Break Animal Camps open on eastbayspca.org for grades 1–5.",
+      "status": "open",
+      "url": "https://eastbayspca.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Daytime school-break schedule (check portal)",
+      "latestEndHour": 15,
+      "pickupNotes": "Hosted at the Oakland Adoption Center & Education campus at 8323 Baldwin St.",
+      "schoolPickup": false,
+      "season": "School Break (Fall/Thanksgiving, Winter & Spring)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "animals",
+      "humane-education",
+      "east-oakland",
+      "crafts",
+      "grades-1-5"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "address": "2640 College Avenue, Berkeley, CA 94704",
+    "ages": {
+      "label": "Ages 5–12 (Grades K–6)",
+      "max": 12,
+      "min": 5
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter"
+    ],
+    "categories": [
+      "Music & Performing Arts"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 845-8542",
+      "email": "classesandcamps@berkeleyplayhouse.org",
+      "website": "https://www.berkeleyplayhouse.org/"
+    },
+    "cost": {
+      "aidNotes": "Payment plans (installments) and financial aid applications available with seasonal deadlines.",
+      "display": "Varies by break camp session (payment plans & financial aid available)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "paid"
+    },
+    "description": "School-year holiday and break musical theatre day camps at Berkeley Playhouse (Julia Morgan Theater) running during Thanksgiving Week and Winter Break for grades K–6.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-berkeley-playhouse-school-break-camps",
+    "lat": 37.8617,
+    "lng": -122.2534,
+    "name": "Berkeley Playhouse — Thanksgiving & Winter Break Musical Theatre Camps",
+    "neighborhood": "Berkeley",
+    "organization": "Berkeley Playhouse",
+    "primaryCategory": "Music & Performing Arts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Seasonal registration via Jumbula portal; call (510) 845-8542 ext. 379 for classes and camps.",
+      "status": "open",
+      "url": "https://www.berkeleyplayhouse.org/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM – 3:00 PM (extended care available for an extra fee)",
+      "latestEndHour": 15,
+      "pickupNotes": "Extended care available for an additional cost; located at College Ave & Derby St.",
+      "schoolPickup": false,
+      "season": "school_break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "day-camp",
+      "musical-theatre",
+      "thanksgiving-camp",
+      "winter-break-camp"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "1 Centennial Drive, Berkeley, CA 94720",
+    "ages": {
+      "label": "Ages 6–11 (Grades 1–5)",
+      "max": 11,
+      "min": 6
+    },
+    "breakTypes": [
+      "winter"
+    ],
+    "categories": [
+      "STEM & Coding"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 642-5134",
+      "email": "lhscamps@berkeley.edu",
+      "website": "https://www.lawrencehallofscience.org/"
+    },
+    "cost": {
+      "aidNotes": "Financial aid applications offered ahead of registration cycles.",
+      "display": "~$360 (3-day session) to ~$600 (5-day session)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "premium"
+    },
+    "description": "Hands-on Winter Break science camps at UC Berkeley's Lawrence Hall of Science (such as Dino Detectives and Astronaut Academy) for grades 1–2 and 3–5 during late December and early January school breaks.",
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "id": "camp-lawrence-hall-of-science-winter-break-camps",
+    "lat": 37.8794,
+    "lng": -122.2465,
+    "name": "The Lawrence Hall of Science — Winter Break Science Camps",
+    "neighborhood": "Berkeley",
+    "organization": "UC Berkeley Lawrence Hall of Science",
+    "primaryCategory": "STEM & Coding",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Registration via Lawrence Hall of Science office (lhsreg@berkeley.edu or 510-642-5134).",
+      "status": "open",
+      "url": "https://www.lawrencehallofscience.org/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "9:00 AM – 3:30 PM",
+      "latestEndHour": 15.5,
+      "pickupNotes": "Drop-off and pick-up at 1 Centennial Drive above UC Berkeley campus.",
+      "schoolPickup": false,
+      "season": "school_break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "science-camp",
+      "stem",
+      "winter-break-camp",
+      "uc-berkeley"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "2990 San Pablo Avenue, Berkeley, CA 94702",
+    "ages": {
+      "label": "Ages 6–17 (Grades 1–12)",
+      "max": 17,
+      "min": 6
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "city": "Berkeley",
+    "contact": {
+      "phone": "(510) 841-7000",
+      "email": "youtharts@kala.org",
+      "website": "https://www.kala.org/"
+    },
+    "cost": {
+      "aidNotes": "Sliding-scale/reduced tuition options and 10% multi-session or sibling discount available.",
+      "display": "$380–$475 per 4–5 day break camp (materials included)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "School-year break art camps following the BUSD calendar (Thanksgiving/Fall break, Winter Recess, and Spring Recess) for youth ages 6–11 and teens ages 11–17 at Kala's Community Classrooms.",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "id": "camp-kala-art-institute-school-break-camps",
+    "lat": 37.8529,
+    "lng": -122.2889,
+    "name": "Kala Art Institute — School Break Art Camps",
+    "neighborhood": "Berkeley",
+    "organization": "Kala Art Institute",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Aligned with Berkeley Unified School District break weeks; materials included in tuition.",
+      "status": "open",
+      "url": "https://www.kala.org/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Youth 9:00 AM–3:00 PM; Teen 10:00 AM–4:00 PM",
+      "latestEndHour": 16,
+      "pickupNotes": "Drop-off and pick-up at 2990 San Pablo Ave Gallery & Community Classrooms.",
+      "schoolPickup": false,
+      "season": "school_break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "art-camp",
+      "thanksgiving-camp",
+      "winter-break-camp",
+      "spring-break-camp"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "1450 High St, Alameda, CA 94501",
+    "ages": {
+      "label": "Ages 5–12 (Grades K–6)",
+      "max": 12,
+      "min": 5
+    },
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Multi-Activity"
+    ],
+    "city": "Alameda",
+    "contact": {
+      "phone": "(510) 747-7529",
+      "email": "arpddaycamp@alamedaca.gov",
+      "website": "https://apm.activecommunities.com/alamedarecreation"
+    },
+    "cost": {
+      "aidNotes": "Resident and non-resident pricing tiers; financial assistance available for qualifying Alameda residents; select Winter Parks & Playgrounds drop-in days are free.",
+      "display": "$226–$346/week (specialty break camps $278–$515)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": 300,
+      "tier": "moderate"
+    },
+    "description": "City of Alameda Recreation and Park Department school-year break and no-school-day camps—including Winter Wonderland Camp, Spring Vacation Camp, Thanksgiving mini-camps, and in-service day camps—covering multi-activity recreation, visual arts, LEGO/STEAM, and sports across Lincoln Park, Longfellow Park, and Alameda Point Gym.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-alameda-arpd-school-break-camps",
+    "lat": 37.7595,
+    "lng": -122.2389,
+    "name": "ARPD — School-Year Holiday & Break Day Camps",
+    "neighborhood": "Alameda",
+    "organization": "City of Alameda Recreation and Park Department",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Seasonal registration via ARPD ActiveNet portal; $20 service fee for withdrawals under policy.",
+      "status": "seasonal",
+      "url": "https://apm.activecommunities.com/alamedarecreation"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Local families on Reddit value ARPD camps as dependable, affordable city programming anchored in neighborhood parks, while noting that slots fill rapidly when registration opens.",
+      "lovedFor": [
+        "Predictable, well-organized city-run holiday break childcare",
+        "Broad mix of themed recreation, art, sports, and STEAM options"
+      ],
+      "watchOuts": [
+        "Popular break camp sessions fill up quickly; strict $1/minute late pickup fee applies"
+      ],
+      "sources": [
+        {
+          "name": "Reddit r/alameda",
+          "url": "https://www.reddit.com/r/alameda/"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "8:00 AM – 5:30 PM (full-day break camps; half-day specialty camps 9:00 AM – 12:00 PM or 1:00 PM – 4:00 PM)",
+      "latestEndHour": 17.5,
+      "pickupNotes": "Primary site at Harrison Center @ Lincoln Park (1450 High St); specialty camps also run at Longfellow Park and Alameda Point Gym. Shortened hours on holiday eves.",
+      "schoolPickup": false,
+      "season": "School-Year Breaks (Thanksgiving, Winter, Spring & No-School Days)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "school-break-camp",
+      "winter-camp",
+      "spring-camp",
+      "thanksgiving-camp",
+      "no-school-day"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "800 West Tower Ave, Alameda, CA 94501",
+    "ages": {
+      "label": "Ages 5–13 (Grades K–8)",
+      "max": 13,
+      "min": 5
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Sports & Aquatics"
+    ],
+    "city": "Alameda",
+    "contact": {
+      "phone": "(510) 814-4999",
+      "email": "AlamedaSales@Bladium.com",
+      "website": "https://www.ussportscamps.com"
+    },
+    "cost": {
+      "aidNotes": "Half-day and full-day pricing varies by break length and early registration discounts.",
+      "display": "Varies by half-day / full-day break session",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "School-break indoor soccer and multi-sport day camps hosted at the Bladium / Sofive Alameda facility in partnership with US Sports Camps / Nike Sports Camps during Thanksgiving, Winter, and Spring school breaks, featuring technical soccer drills, tournaments, and multi-sport games.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-alameda-bladium-sofive-break-camps",
+    "lat": 37.7815,
+    "lng": -122.3027,
+    "name": "Bladium / Sofive Alameda — Nike School-Break Sports Camps",
+    "neighborhood": "Alameda",
+    "organization": "Sofive Alameda / US Sports Camps (Bladium Facility)",
+    "primaryCategory": "Sports & Aquatics",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Seasonal camp dates and registration managed via Sofive Alameda and US Sports Camps.",
+      "status": "seasonal",
+      "url": "https://www.ussportscamps.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Recognized locally as Alameda Point's primary indoor turf sports facility, making it practical for rainy-season Winter and Spring break camps.",
+      "lovedFor": [
+        "Indoor/outdoor turf fields keep break camps running rain or shine",
+        "Structured soccer skill work and multi-sport games for ages 5–13"
+      ],
+      "watchOuts": [
+        "Exact break camp dates and pricing vary by school-year holiday schedule"
+      ],
+      "sources": [
+        {
+          "name": "Reddit r/alameda",
+          "url": "https://www.reddit.com/r/alameda/"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM – 3:00 PM / 4:00 PM (Full Day); 9:00 AM – 12:00 PM or 1:00 PM – 4:00 PM (Half Day)",
+      "latestEndHour": 16,
+      "pickupNotes": "Optional extended before- and after-care available on select camp sessions.",
+      "schoolPickup": false,
+      "season": "School-Year Breaks (Thanksgiving, Winter, Spring)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "school-break-camp",
+      "soccer-camp",
+      "multi-sport",
+      "winter-camp",
+      "spring-camp"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "2513 Blanding Ave, Alameda, CA 94501",
+    "ages": {
+      "label": "Ages 5–12 (Grades K–6)",
+      "max": 12,
+      "min": 5
+    },
+    "breakTypes": [
+      "spring"
+    ],
+    "categories": [
+      "Arts & Crafts"
+    ],
+    "city": "Alameda",
+    "contact": {
+      "phone": "(510) 865-5060",
+      "email": "info@rhythmix.org",
+      "website": "https://www.rhythmix.org"
+    },
+    "cost": {
+      "aidNotes": "Multi-day camp fees vary by seasonal session; check Rhythmix or ActivityHero listing for current rates.",
+      "display": "Varies by seasonal camp session",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Spring Break youth arts and performance camps hosted at Rhythmix Cultural Works on Blanding Avenue, blending multicultural music, visual arts, movement, and performance in a creative community arts space.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "id": "camp-alameda-rhythmix-spring-break-camp",
+    "lat": 37.7707,
+    "lng": -122.2381,
+    "name": "Rhythmix Cultural Works — School-Break Arts & Performance Camps",
+    "neighborhood": "Alameda",
+    "organization": "Rhythmix Cultural Works",
+    "primaryCategory": "Arts & Crafts",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Spring break camp dates and registration posted seasonally on Rhythmix and ActivityHero.",
+      "status": "seasonal",
+      "url": "https://www.rhythmix.org"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Community feedback on Reddit and DoTheBay praises Rhythmix as a welcoming, intimate arts hub on Blanding Avenue for cultural events and youth arts programming.",
+      "lovedFor": [
+        "Creative, community-oriented arts center with multicultural focus",
+        "Welcoming studio and theater setting for youth visual and performing arts"
+      ],
+      "watchOuts": [
+        "Break camp availability is limited to specific seasonal sessions such as Spring Break"
+      ],
+      "sources": [
+        {
+          "name": "Reddit r/alameda",
+          "url": "https://www.reddit.com/r/alameda/"
+        }
+      ]
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Daytime camp hours (varies by Spring Break session)",
+      "latestEndHour": 16,
+      "pickupNotes": "Drop-off and pickup at 2513 Blanding Ave; exact daily hours vary by camp session.",
+      "schoolPickup": false,
+      "season": "Spring Break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "spring-camp",
+      "arts-camp",
+      "performing-arts",
+      "music"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "898 Red Rock Rd, Piedmont, CA 94611",
+    "ages": {
+      "label": "Ages 5–11 (Grades K–5)",
+      "max": 11,
+      "min": 5
+    },
+    "breakTypes": [
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Sports & Aquatics"
+    ],
+    "city": "Piedmont",
+    "contact": {
+      "phone": "(510) 495-1747",
+      "email": "",
+      "website": "https://www.antssports.com"
+    },
+    "cost": {
+      "aidNotes": "Session fees vary by break camp length and registration tier on the ANTS Sports portal.",
+      "display": "Varies by break camp session",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "$$"
+    },
+    "description": "School-year break multi-sport day camps (Sports Explorers) running during Winter Break, February Mid-Winter Break, and Spring Break at Piedmont fields and parks. Open enrollment for elementary-age kids featuring tennis, soccer, basketball, and flag football.",
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "id": "camp-ants-sports-piedmont-break-camps",
+    "lat": 37.8286,
+    "lng": -122.2266,
+    "name": "ANTS Sports — Piedmont School Break Camps",
+    "neighborhood": "Piedmont",
+    "organization": "ANTS Sports",
+    "primaryCategory": "Sports & Aquatics",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Rolling open enrollment via the ANTS Sports portal; waitlists available when break sessions fill.",
+      "status": "open",
+      "url": "https://www.antssports.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "School-break camp daytime hours (varies by session)",
+      "latestEndHour": 16,
+      "pickupNotes": "Hosted at Piedmont community facilities such as Coaches Field / Piedmont Middle School (898 Red Rock Rd) and Hampton Tennis Court (401 Hampton Rd).",
+      "schoolPickup": false,
+      "season": "School-Year Breaks (Winter, Mid-Winter, Spring Break)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "school-break-camp",
+      "multi-sport",
+      "tennis",
+      "open-enrollment"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "1070 41st St, Emeryville, CA 94608",
+    "ages": {
+      "label": "5–13 years",
+      "max": 13,
+      "min": 5
+    },
+    "breakTypes": [
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Multi-Activity"
+    ],
+    "city": "Emeryville",
+    "contact": {
+      "phone": "",
+      "email": "",
+      "website": "https://steveandkatescamp.com/"
+    },
+    "cost": {
+      "aidNotes": "Any unused Day Passes are automatically refunded in full at the end of the break camp season; Bright Horizons Back-Up Care accepted.",
+      "display": "Flexible Day Pass pricing (includes 8 AM–6 PM care, lunch & snacks; unused passes refunded)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Self-directed school-year break day camp hosted at the East Bay German International School campus in Emeryville during Winter Break and Spring Break. Campers choose daily from stop-motion animation, coding and media labs, sewing, maker tinker labs, baking, arts and crafts, and active outdoor games, with lunch, snacks, and full-day hours included.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-emeryville-steve-and-kates-break-camp",
+    "lat": 37.8315,
+    "lng": -122.2797,
+    "name": "Steve & Kate's Camp — Emeryville School-Year Break Camp",
+    "neighborhood": "Emeryville",
+    "organization": "Steve & Kate's Camp",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Buy flexible Day Passes online via the Emeryville location portal; no advance date selection required and unused passes auto-refund after the break session.",
+      "status": "seasonal",
+      "url": "https://steveandkatescamp.com/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "8:00 AM–6:00 PM (flexible drop-off & pick-up)",
+      "latestEndHour": 18,
+      "pickupNotes": "No school pickup; hosted on the EBGIS campus on 41st St.",
+      "schoolPickup": false,
+      "season": "Winter Break & Spring Break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "break camp",
+      "winter break",
+      "spring break",
+      "maker lab",
+      "coding",
+      "lunch included"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "4727 San Pablo Ave, Building B, Emeryville, CA 94608",
+    "ages": {
+      "label": "5–12 years",
+      "max": 12,
+      "min": 5
+    },
+    "breakTypes": [
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Free Library & City Rec"
+    ],
+    "city": "Emeryville",
+    "contact": {
+      "phone": "(510) 596-4395",
+      "email": "csd@emeryville.org",
+      "website": "https://www.rec.us/emeryville"
+    },
+    "cost": {
+      "aidNotes": "Resident discounts available with proof of Emeryville residency; sliding-scale or subsidized packets available for qualifying families through Community Services.",
+      "display": "Municipal seasonal camp rates (resident & non-resident tiers; ~$194–$200/wk typical rec camp range)",
+      "financialAid": true,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "low"
+    },
+    "description": "City of Emeryville Community Services seasonal school-break day camps hosted out of the Emeryville Center of Community Life (ECCL) during Winter and Spring breaks. Offers structured recreational games, arts and crafts, sports, and community activities open to both Emeryville residents and non-residents.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "id": "camp-emeryville-csd-break-day-camps",
+    "lat": 37.8357,
+    "lng": -122.2819,
+    "name": "City of Emeryville Community Services — Winter & Spring Break Day Camps",
+    "neighborhood": "Emeryville",
+    "organization": "City of Emeryville Community Services Department",
+    "primaryCategory": "Free Library & City Rec",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Published in the seasonal City News & Activity Guide; register online via rec.us/emeryville or in person at ECCL Building B.",
+      "status": "seasonal",
+      "url": "https://www.rec.us/emeryville"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Day camp hours published per seasonal City Activity Guide (ECCL office Mon–Fri 9:00 AM–6:00 PM)",
+      "latestEndHour": 17,
+      "pickupNotes": "No school pickup provided; drop-off/pick-up at ECCL Building B.",
+      "schoolPickup": false,
+      "season": "Winter Break & Spring Break"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "city rec",
+      "winter break",
+      "spring break",
+      "day camp",
+      "eccl",
+      "financial aid"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "15301 Wicks Blvd, San Leandro, CA 94579",
+    "ages": {
+      "label": "5-14",
+      "max": 14,
+      "min": 5
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Multi-Activity"
+    ],
+    "city": "San Leandro",
+    "contact": {
+      "phone": "(510) 577-3462",
+      "email": "SLRec@SanLeandro.org",
+      "website": "https://www.activecommunities.com/sanleandrorec"
+    },
+    "cost": {
+      "aidNotes": "",
+      "display": "Varies by camp (resident & non-resident rates; ~$20-$25 specialty supply fees)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "Seasonal school-break youth day camps offered during Thanksgiving, Winter/Presidents' Week, and Spring Break, including Kid's Club, STEM tinkering, and sports camps.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-sl-rec-break-camps",
+    "lat": 37.6945,
+    "lng": -122.1657,
+    "name": "City of San Leandro Recreation & Parks – School Break Camps",
+    "neighborhood": "San Leandro",
+    "organization": "City of San Leandro Recreation & Parks Department",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Seasonal registration via SanLeandroRec.org; resident registration opens one week prior to non-residents.",
+      "status": "open",
+      "url": "https://www.activecommunities.com/sanleandrorec"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "Full-day & specialty break camp hours (varies by camp)",
+      "latestEndHour": 17,
+      "pickupNotes": "Hosted at Marina Community Center (15301 Wicks Blvd) and park sites such as Halcyon Park.",
+      "schoolPickup": false,
+      "season": "School Breaks (Thanksgiving, Winter, Spring)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "day camp",
+      "school break",
+      "city rec",
+      "sports camp"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "2200 San Leandro Blvd, San Leandro, CA 94577",
+    "ages": {
+      "label": "5-14",
+      "max": 14,
+      "min": 5
+    },
+    "breakTypes": [
+      "thanksgiving",
+      "spring"
+    ],
+    "categories": [
+      "Multi-Activity"
+    ],
+    "city": "San Leandro",
+    "contact": {
+      "phone": "(510) 483-5581",
+      "email": "parentportal@bgcsl.org",
+      "website": "https://bgcsl.org/"
+    },
+    "cost": {
+      "aidNotes": "Free full-day intersession camps for registered BGCSL members; new families can register for club membership.",
+      "display": "Free for registered BGCSL members",
+      "financialAid": true,
+      "isFree": true,
+      "monthlyEstimate": 0,
+      "tier": "free"
+    },
+    "description": "Full-day school-break intersession camps running during Fall/Thanksgiving Break and Spring Break for elementary and middle school BGCSL members.",
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "id": "camp-bgcsl-break-camps",
+    "lat": 37.7165,
+    "lng": -122.1566,
+    "name": "Boys & Girls Clubs of San Leandro – School Break & Intersession Camps",
+    "neighborhood": "San Leandro",
+    "organization": "Boys & Girls Clubs of San Leandro",
+    "primaryCategory": "Multi-Activity",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Open to current BGCSL members or new families registering for membership via bgcsl.org.",
+      "status": "open",
+      "url": "https://bgcsl.org/"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": false,
+      "hours": "8:00 AM - 5:00 PM / 6:00 PM",
+      "latestEndHour": 18,
+      "pickupNotes": "Operates on select school-closure break weeks; check bgcsl.org for active site locations.",
+      "schoolPickup": false,
+      "season": "School Breaks (Thanksgiving/Fall & Spring)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "day camp",
+      "intersession",
+      "free camp",
+      "break camp"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  },
+  {
+    "address": "1655 E 14th St, San Leandro, CA 94577",
+    "ages": {
+      "label": "5-14",
+      "max": 14,
+      "min": 5
+    },
+    "breakTypes": [
+      "winter",
+      "spring"
+    ],
+    "categories": [
+      "Martial Arts & Climbing"
+    ],
+    "city": "San Leandro",
+    "contact": {
+      "phone": "(510) 483-6560",
+      "email": "hasp@pallensma.com",
+      "website": "https://www.pallensmartialarts.com"
+    },
+    "cost": {
+      "aidNotes": "",
+      "display": "Varies by camp session (extended care extra)",
+      "financialAid": false,
+      "isFree": false,
+      "monthlyEstimate": null,
+      "tier": "moderate"
+    },
+    "description": "School-break Kids Day Camps featuring martial arts training, active games, and structured group activities during Presidents' Week and Spring Break.",
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "id": "camp-pallens-martial-arts-break-camps",
+    "lat": 37.7249,
+    "lng": -122.1538,
+    "name": "Pallen's Martial Arts – School Break Kids Day Camps",
+    "neighborhood": "San Leandro",
+    "organization": "Pallen's Martial Arts",
+    "primaryCategory": "Martial Arts & Climbing",
+    "programType": "day_camp",
+    "region": "Inner East Bay",
+    "registration": {
+      "notes": "Register online or inquire via email at hasp@pallensma.com.",
+      "status": "open",
+      "url": "https://www.pallensmartialarts.com"
+    },
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "extendedCare": true,
+      "hours": "9:00 AM - 3:00 PM (extended care available)",
+      "latestEndHour": 15,
+      "pickupNotes": "Camp held at 1655 E 14th St; extended care available for an extra fee.",
+      "schoolPickup": false,
+      "season": "School Breaks (Presidents' Week & Spring Break)"
+    },
+    "scrapedReviews": [],
+    "tags": [
+      "day camp",
+      "martial arts",
+      "extended care",
+      "break camp"
+    ],
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-25",
+    "campSeason": "school_break"
+  }
+]

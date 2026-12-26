@@ -1,0 +1,12 @@
+node_modules/
+dist/
+public/catalog.json
+tsconfig.tsbuildinfo
+.DS_Store
+.env
+.env.*
+data/*-backup*.json
+data/buckets/
+data/*_batches/
+data/pending-submissions.json
+data/community-reviews.json
