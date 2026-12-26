@@ -1,4 +1,8 @@
+import { BREAK_TYPE_LABELS } from './constants';
 import type { Activity, NewActivityPayload, PendingSubmission } from './types';
+
+const WEB3FORMS_ACCESS_KEY =
+  import.meta.env.VITE_WEB3FORMS_KEY || '65ff29c1-253b-4bbf-94ba-c32188636585';
 
 export async function fetchActivities(): Promise<{
   activities: Activity[];
@@ -39,6 +43,52 @@ export async function submitActivity(
     throw new Error(errData.error || `Request failed (${res.status})`);
   }
   return res.json();
+}
+
+export async function submitActivityViaWeb3Forms(payload: NewActivityPayload): Promise<void> {
+  const fields: Record<string, string | boolean> = {
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject: `New Program Suggestion: ${payload.name}`,
+    from_name: 'Oakland and East Bay Kids',
+    botcheck: false,
+    ...(payload.submitterEmail ? { replyto: payload.submitterEmail } : {}),
+    'Listing Type': payload.programType === 'day_camp' ? 'OUSD Break Day Camp' : 'After-School Activity',
+    ...(payload.programType === 'day_camp' && payload.breakTypes?.length
+      ? { 'OUSD Breaks': payload.breakTypes.map((b) => BREAK_TYPE_LABELS[b]).join(', ') }
+      : {}),
+    'Program Name': payload.name,
+    Organization: payload.organization,
+    Category: payload.primaryCategory,
+    Neighborhood: payload.neighborhood,
+    ...(payload.address ? { Address: payload.address } : {}),
+    Ages: `${payload.ageMin}–${payload.ageMax}`,
+    Days: payload.days.join(', '),
+    Hours: payload.hours,
+    Cost: payload.isFree ? 'Free' : payload.costDisplay,
+    'Financial Aid': payload.financialAid ? 'Yes' : 'No',
+    'School Pickup': payload.schoolPickup ? 'Yes' : 'No',
+    'Extended Care': payload.extendedCare ? 'Yes' : 'No',
+    'Official Website': payload.url,
+    ...(payload.contactPhone ? { 'Program Phone': payload.contactPhone } : {}),
+    ...(payload.contactEmail ? { 'Program Email': payload.contactEmail } : {}),
+    Description: payload.description,
+    ...(payload.submitterEmail ? { 'Submitter Email': payload.submitterEmail } : {}),
+    ...(payload.submitterNotes ? { 'Notes for Admin': payload.submitterNotes } : {}),
+  };
+
+  const res = await fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json',
+    },
+    body: JSON.stringify(fields),
+  });
+
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data?.success) {
+    throw new Error(data?.message || `Submission failed (${res.status}). Please try again.`);
+  }
 }
 
 export async function fetchAdminSubmissions(

@@ -1,8 +1,8 @@
 import { useState, type FormEvent } from 'react';
-import { CheckCircle2, Copy, Mail, X } from 'lucide-react';
-import { submitActivity } from '../api';
+import { CheckCircle2, X } from 'lucide-react';
+import { submitActivity, submitActivityViaWeb3Forms } from '../api';
 import { ALL_CATEGORIES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS, DAYS_OF_WEEK } from '../constants';
-import type { BreakType, DayOfWeek, PrimaryCategory, ProgramType } from '../types';
+import type { BreakType, DayOfWeek, NewActivityPayload, PrimaryCategory, ProgramType } from '../types';
 
 interface SuggestActivityModalProps {
   defaultProgramType: ProgramType;
@@ -39,8 +39,7 @@ export function SuggestActivityModal({
   const [description, setDescription] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [submittedName, setSubmittedName] = useState<string | null>(null);
-  const [staticSummary, setStaticSummary] = useState<string | null>(null);
-  const [copied, setCopied] = useState(false);
+  const [botcheck, setBotcheck] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const toggleBreakType = (bt: BreakType) => {
@@ -58,66 +57,45 @@ export function SuggestActivityModal({
       setError('Select at least one day of the week.');
       return;
     }
-    if (staticMode) {
-      const lines = [
-        `Program Suggestion — Oakland and East Bay Kids`,
-        `Type: ${programType === 'day_camp' ? 'OUSD Break Day Camp' : 'After-School Activity'}`,
-        ...(programType === 'day_camp'
-          ? [`Breaks: ${(breakTypes.length > 0 ? breakTypes : (['spring'] as BreakType[])).map((b) => BREAK_TYPE_LABELS[b]).join(', ')}`]
-          : []),
-        `Name: ${name.trim()}`,
-        `Organization: ${organization.trim() || name.trim()}`,
-        `Category: ${primaryCategory}`,
-        `Neighborhood: ${neighborhood}`,
-        ...(address.trim() ? [`Address: ${address.trim()}`] : []),
-        `Ages: ${ageMin}–${ageMax}`,
-        `Days: ${days.join(', ')}`,
-        `Hours: ${hours.trim()}`,
-        `Cost: ${isFree ? 'Free' : costDisplay.trim() || 'Contact provider'}`,
-        `Financial Aid: ${financialAid ? 'Yes' : 'No'}`,
-        `School Pickup: ${schoolPickup ? 'Yes' : 'No'}`,
-        `Extended Care: ${extendedCare ? 'Yes' : 'No'}`,
-        `Website: ${url.trim()}`,
-        ...(contactPhone.trim() ? [`Phone: ${contactPhone.trim()}`] : []),
-        ...(contactEmail.trim() ? [`Program Email: ${contactEmail.trim()}`] : []),
-        ...(description.trim() ? [`\nDescription:\n${description.trim()}`] : []),
-        ...(submitterEmail.trim() ? [`\nSubmitted by: ${submitterEmail.trim()}`] : []),
-        ...(submitterNotes.trim() ? [`Notes: ${submitterNotes.trim()}`] : []),
-      ];
-      setStaticSummary(lines.join('\n'));
+    if (botcheck) {
       setSubmittedName(name.trim());
-      setCopied(false);
       return;
     }
 
+    const payload: NewActivityPayload = {
+      name: name.trim(),
+      organization: organization.trim() || name.trim(),
+      programType,
+      ...(programType === 'day_camp'
+        ? { campSeason: 'school_break', breakTypes: breakTypes.length > 0 ? breakTypes : (['spring'] as BreakType[]) }
+        : {}),
+      neighborhood,
+      primaryCategory,
+      address: address.trim(),
+      ageMin,
+      ageMax,
+      days,
+      hours: hours.trim(),
+      costDisplay: isFree ? 'Free' : costDisplay.trim() || 'Contact provider',
+      isFree,
+      financialAid,
+      schoolPickup,
+      extendedCare,
+      url: url.trim(),
+      contactPhone: contactPhone.trim(),
+      contactEmail: contactEmail.trim(),
+      submitterEmail: submitterEmail.trim(),
+      submitterNotes: submitterNotes.trim(),
+      description: description.trim(),
+    };
+
     setSubmitting(true);
     try {
-      await submitActivity({
-        name: name.trim(),
-        organization: organization.trim() || name.trim(),
-        programType,
-        ...(programType === 'day_camp'
-          ? { campSeason: 'school_break', breakTypes: breakTypes.length > 0 ? breakTypes : ['spring'] }
-          : {}),
-        neighborhood,
-        primaryCategory,
-        address: address.trim(),
-        ageMin,
-        ageMax,
-        days,
-        hours: hours.trim(),
-        costDisplay: isFree ? 'Free' : costDisplay.trim() || 'Contact provider',
-        isFree,
-        financialAid,
-        schoolPickup,
-        extendedCare,
-        url: url.trim(),
-        contactPhone: contactPhone.trim(),
-        contactEmail: contactEmail.trim(),
-        submitterEmail: submitterEmail.trim(),
-        submitterNotes: submitterNotes.trim(),
-        description: description.trim(),
-      });
+      if (staticMode) {
+        await submitActivityViaWeb3Forms(payload);
+      } else {
+        await submitActivity(payload);
+      }
       setSubmittedName(name.trim());
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to submit for review.');
@@ -135,9 +113,7 @@ export function SuggestActivityModal({
               Suggest {programType === 'day_camp' ? 'a Day Camp' : 'an After-School Activity'}
             </h2>
             <div style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>
-              {staticMode
-                ? 'Fill out the details below to open a pre-filled email or copy the summary to share with the directory organizer.'
-                : 'All submissions go to our admin review queue and appear on the map after approval.'}
+              All submissions go to our review queue and appear on the map after approval.
             </div>
           </div>
           <button className="close-btn" onClick={onClose} aria-label="Close modal" type="button">
@@ -147,79 +123,29 @@ export function SuggestActivityModal({
 
         <div className="drawer-body">
           {submittedName ? (
-            staticMode && staticSummary ? (
-              <div className="submission-confirm-box">
-                <CheckCircle2 size={40} color="var(--accent-emerald)" />
-                <h3 style={{ margin: '8px 0 4px', fontFamily: 'var(--font-display)' }}>
-                  Suggestion Ready to Share
-                </h3>
-                <p style={{ margin: '0 0 12px', fontSize: '0.9rem', color: 'var(--ink-secondary)', maxWidth: 460 }}>
-                  This static site doesn&rsquo;t save submissions directly. Open a pre-filled email or copy the details below for <strong>{submittedName}</strong> to send to the organizer.
-                </p>
-                <pre
-                  style={{
-                    width: '100%',
-                    maxHeight: 210,
-                    overflow: 'auto',
-                    textAlign: 'left',
-                    fontSize: '0.78rem',
-                    lineHeight: 1.45,
-                    background: 'var(--bg-canvas)',
-                    border: '1px solid var(--border)',
-                    borderRadius: 'var(--radius-sm)',
-                    padding: '10px 12px',
-                    margin: '0 0 14px',
-                    whiteSpace: 'pre-wrap',
-                    fontFamily: 'inherit',
-                    color: 'var(--ink-primary)',
-                  }}
-                >
-                  {staticSummary}
-                </pre>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
-                  <a
-                    className="btn btn-primary"
-                    href={`mailto:${import.meta.env.VITE_SUGGEST_EMAIL || ''}?subject=${encodeURIComponent(
-                      `Program Suggestion: ${submittedName}`
-                    )}&body=${encodeURIComponent(staticSummary)}`}
-                  >
-                    <Mail size={15} />
-                    Open in Email
-                  </a>
-                  <button
-                    type="button"
-                    className="btn"
-                    onClick={() => {
-                      navigator.clipboard?.writeText(staticSummary).then(() => {
-                        setCopied(true);
-                        setTimeout(() => setCopied(false), 2000);
-                      });
-                    }}
-                  >
-                    <Copy size={15} />
-                    {copied ? 'Copied!' : 'Copy Details'}
-                  </button>
-                  <button type="button" className="btn btn-ghost" onClick={onClose}>
-                    Done
-                  </button>
-                </div>
-              </div>
-            ) : (
-              <div className="submission-confirm-box">
-                <CheckCircle2 size={40} color="var(--accent-emerald)" />
-                <h3 style={{ margin: '8px 0 4px', fontFamily: 'var(--font-display)' }}>
-                  Submitted for Admin Review
-                </h3>
-                <p style={{ margin: '0 0 18px', fontSize: '0.9rem', color: 'var(--ink-secondary)', maxWidth: 420 }}>
-                  Thank you! <strong>{submittedName}</strong> has been added to our pending review queue. Once approved by an admin, it will appear on the Oakland and East Bay Kids map and directory.
-                </p>
-                <button type="button" className="btn btn-primary" onClick={onClose}>
-                  Done
-                </button>
-              </div>
-            )
+            <div className="submission-confirm-box">
+              <CheckCircle2 size={40} color="var(--accent-emerald)" />
+              <h3 style={{ margin: '8px 0 4px', fontFamily: 'var(--font-display)' }}>
+                Submitted for Review
+              </h3>
+              <p style={{ margin: '0 0 18px', fontSize: '0.9rem', color: 'var(--ink-secondary)', maxWidth: 420 }}>
+                Thank you! <strong>{submittedName}</strong> has been submitted for review. Once approved, it will appear on the Oakland and East Bay Kids map and directory.
+              </p>
+              <button type="button" className="btn btn-primary" onClick={onClose}>
+                Done
+              </button>
+            </div>
           ) : (
             <form className="suggest-form" onSubmit={handleSubmit}>
+              <input
+                type="checkbox"
+                name="botcheck"
+                checked={botcheck}
+                onChange={(e) => setBotcheck(e.target.checked)}
+                style={{ display: 'none' }}
+                tabIndex={-1}
+                aria-hidden="true"
+              />
               <div className="form-grid-2">
                 <div className="form-field">
                   <label htmlFor="act-type">Listing Type</label>
@@ -499,11 +425,7 @@ export function SuggestActivityModal({
                   Cancel
                 </button>
                 <button type="submit" className="btn btn-primary" disabled={submitting}>
-                  {staticMode
-                    ? 'Prepare Suggestion'
-                    : submitting
-                      ? 'Submitting...'
-                      : 'Submit for Review'}
+                  {submitting ? 'Submitting...' : 'Submit for Review'}
                 </button>
               </div>
             </form>

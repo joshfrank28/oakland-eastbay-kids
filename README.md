@@ -30,4 +30,4 @@ To enable it once:
 2. Open **Settings → Pages**.
 3. Under **Build and deployment → Source**, choose **GitHub Actions**.
 
-On the static GitHub Pages site, the **Add Activity / Add Camp** form prepares a pre-filled email or copyable summary instead of saving to a backend. Optionally set `VITE_SUGGEST_EMAIL` at build time to pre-fill a recipient address.
+On the static GitHub Pages site, the **Add Activity / Add Camp** form relays submissions privately via Web3Forms (keeping the organizer's email address hidden). Optionally set `VITE_WEB3FORMS_KEY` at build time to override the access key.
