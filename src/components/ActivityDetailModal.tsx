@@ -132,7 +132,7 @@ export function ActivityDetailModal({
               ))}
             </div>
             <div className="fact-value">{formatGradeSpan(activity.grades)}</div>
-            <div className="fact-sub">{activity.ages.label} · {activity.schedule.season}</div>
+            <div className="fact-sub">{activity.ages.label}</div>
           </div>
 
           {/* Contact Information */}
@@ -278,40 +278,17 @@ export function ActivityDetailModal({
             )}
           </section>
 
-          {/* Schedule, Cost & Logistics */}
-          <div className="detail-facts-grid">
-            <div className="fact-box">
-              <div className="fact-label">Schedule</div>
-              <div className="fact-value">
-                {activity.schedule.days.length > 0 ? activity.schedule.days.join(', ') : 'Call for days'}
-              </div>
-              <div className="fact-sub">{activity.schedule.hours}</div>
+          {/* Cost */}
+          <div className="fact-box">
+            <div className="fact-label">Cost</div>
+            <div className="fact-value" style={{ color: activity.cost.isFree ? 'var(--accent-emerald)' : undefined }}>
+              {activity.cost.isFree ? 'FREE' : activity.cost.display}
             </div>
-            <div className="fact-box">
-              <div className="fact-label">Cost</div>
-              <div className="fact-value" style={{ color: activity.cost.isFree ? 'var(--accent-emerald)' : undefined }}>
-                {activity.cost.isFree ? 'FREE' : activity.cost.display}
-              </div>
-              {activity.cost.aidNotes ? (
-                <div className="fact-sub">{activity.cost.aidNotes}</div>
-              ) : activity.cost.financialAid && !activity.cost.isFree ? (
-                <div className="fact-sub">Financial aid / scholarships available</div>
-              ) : null}
-            </div>
-            <div className="fact-box fact-box-full">
-              <div className="fact-label">Logistics &amp; Pickup</div>
-              <div className="fact-value">
-                {activity.schedule.schoolPickup
-                  ? 'School Pickup Available'
-                  : activity.schedule.extendedCare
-                    ? 'Extended Care Available'
-                    : 'Parent Drop-Off / Pickup'}
-              </div>
-              {activity.schedule.pickupNotes && (
-                <div className="fact-sub">{activity.schedule.pickupNotes}</div>
-              )}
-              <div className="fact-sub">{activity.registration.status}</div>
-            </div>
+            {activity.cost.aidNotes ? (
+              <div className="fact-sub">{activity.cost.aidNotes}</div>
+            ) : activity.cost.financialAid && !activity.cost.isFree ? (
+              <div className="fact-sub">Financial aid / scholarships available</div>
+            ) : null}
           </div>
         </div>
       </div>

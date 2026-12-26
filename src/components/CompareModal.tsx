@@ -17,7 +17,7 @@ export function CompareModal({ activities, onClose, onRemove }: CompareModalProp
               Compare Programs Side by Side
             </h2>
             <div style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>
-              Select up to 3 Oakland after-school programs to compare logistics, cost, and parent feedback.
+              Select up to 3 Oakland after-school programs to compare programs, cost, and parent feedback.
             </div>
           </div>
           <button className="close-btn" onClick={onClose} aria-label="Close compare modal" type="button">
@@ -83,27 +83,6 @@ export function CompareModal({ activities, onClose, onRemove }: CompareModalProp
                     <th>Ages</th>
                     {activities.map((a) => (
                       <td key={a.id}>{a.ages.label}</td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th>Days &amp; Hours</th>
-                    {activities.map((a) => (
-                      <td key={a.id}>
-                        <div>{a.schedule.days.join(', ')}</div>
-                        <div style={{ color: 'var(--ink-muted)', fontSize: '0.78rem' }}>{a.schedule.hours}</div>
-                      </td>
-                    ))}
-                  </tr>
-                  <tr>
-                    <th>Pickup / Care</th>
-                    {activities.map((a) => (
-                      <td key={a.id}>
-                        {a.schedule.schoolPickup
-                          ? 'School Pickup'
-                          : a.schedule.extendedCare
-                            ? 'Extended Care'
-                            : 'Parent Drop-off'}
-                      </td>
                     ))}
                   </tr>
                   <tr>

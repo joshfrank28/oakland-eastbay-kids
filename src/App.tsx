@@ -18,14 +18,11 @@ const DEFAULT_FILTERS: FilterState = {
   category: 'all',
   subcategories: [],
   neighborhoods: [],
-  days: [],
   selectedGrades: [],
   gradeMatchMode: 'any',
   distanceOrigin: null,
   radiusMiles: 2,
   breakType: 'all',
-  pickupOrExtended: false,
-  latePickup: false,
   hasReviews: false,
   sort: 'alpha',
   searchAsMapMoves: false,
@@ -70,17 +67,8 @@ function matchesFilters(
     if (!ok) return false;
   }
 
-  if (filters.days.length > 0 && !filters.days.some((d) => a.schedule.days.includes(d))) {
-    return false;
-  }
   if (filters.breakType !== 'all' && a.programType === 'day_camp') {
     if (!(a.breakTypes || []).includes(filters.breakType)) return false;
-  }
-  if (filters.pickupOrExtended && !(a.schedule.schoolPickup || a.schedule.extendedCare)) {
-    return false;
-  }
-  if (filters.latePickup && (a.schedule.latestEndHour || 0) < 17.5) {
-    return false;
   }
   if (filters.hasReviews) {
     const hasExt =
@@ -310,12 +298,6 @@ export default function App() {
         const ac = a.cost.isFree ? 0 : (a.cost.monthlyEstimate ?? 99999);
         const bc = b.cost.isFree ? 0 : (b.cost.monthlyEstimate ?? 99999);
         if (ac !== bc) return ac - bc;
-        return a.name.localeCompare(b.name);
-      }
-      if (filters.sort === 'latest_pickup') {
-        const ah = a.schedule.latestEndHour || 0;
-        const bh = b.schedule.latestEndHour || 0;
-        if (bh !== ah) return bh - ah;
         return a.name.localeCompare(b.name);
       }
       if (filters.sort === 'youngest_first') {

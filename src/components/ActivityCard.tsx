@@ -1,4 +1,4 @@
-import { Clock, MapPin, ShieldCheck, Users } from 'lucide-react';
+import { MapPin, ShieldCheck, Users } from 'lucide-react';
 import { BREAK_TYPE_LABELS, formatGradeSpan, getCategoryColor } from '../constants';
 import type { Activity } from '../types';
 
@@ -24,12 +24,6 @@ export function ActivityCard({
   onToggleCompare,
 }: ActivityCardProps) {
   const catColor = getCategoryColor(activity.primaryCategory);
-  const daysText =
-    activity.schedule.days.length === 0
-      ? 'Call for days'
-      : activity.schedule.days.length >= 5 && !activity.schedule.days.includes('Sat')
-        ? 'Mon–Fri'
-        : activity.schedule.days.join(', ');
 
   const vibe = (activity.reviewsSummary?.vibeSummary || '').trim();
 
@@ -95,15 +89,7 @@ export function ActivityCard({
           <Users size={13} color="var(--ink-muted)" />
           {formatGradeSpan(activity.grades)}
         </span>
-        <span className="info-item">
-          <Clock size={13} color="var(--ink-muted)" />
-          {daysText} · {activity.schedule.hours}
-        </span>
       </div>
-
-      {activity.schedule.schoolPickup && activity.schedule.pickupNotes && (
-        <div className="pickup-note-line">Pickup: {activity.schedule.pickupNotes}</div>
-      )}
 
       <div className="cost-row">
         <span className={`cost-pill ${activity.cost.isFree ? 'free' : ''}`}>
@@ -121,14 +107,6 @@ export function ActivityCard({
           ))}
         {activity.cost.financialAid && !activity.cost.isFree && (
           <span className="perk-pill">Financial Aid</span>
-        )}
-        {activity.schedule.schoolPickup && (
-          <span className="perk-pill">
-            {activity.programType === 'day_camp' ? 'Bus / Pickup' : 'School Pickup'}
-          </span>
-        )}
-        {activity.schedule.extendedCare && !activity.schedule.schoolPickup && (
-          <span className="perk-pill">Extended Care</span>
         )}
       </div>
 

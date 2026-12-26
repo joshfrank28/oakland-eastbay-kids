@@ -1,8 +1,8 @@
 import { useState, type FormEvent } from 'react';
 import { CheckCircle2, X } from 'lucide-react';
 import { submitActivity, submitActivityViaWeb3Forms } from '../api';
-import { ALL_CATEGORIES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS, DAYS_OF_WEEK } from '../constants';
-import type { BreakType, DayOfWeek, NewActivityPayload, PrimaryCategory, ProgramType } from '../types';
+import { ALL_CATEGORIES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS } from '../constants';
+import type { BreakType, NewActivityPayload, PrimaryCategory, ProgramType } from '../types';
 
 interface SuggestActivityModalProps {
   defaultProgramType: ProgramType;
@@ -24,13 +24,9 @@ export function SuggestActivityModal({
   const [address, setAddress] = useState('');
   const [ageMin, setAgeMin] = useState(5);
   const [ageMax, setAgeMax] = useState(12);
-  const [days, setDays] = useState<DayOfWeek[]>(['Mon', 'Wed', 'Fri']);
-  const [hours, setHours] = useState('3:00 PM – 5:30 PM');
   const [costDisplay, setCostDisplay] = useState('');
   const [isFree, setIsFree] = useState(false);
   const [financialAid, setFinancialAid] = useState(false);
-  const [schoolPickup, setSchoolPickup] = useState(false);
-  const [extendedCare, setExtendedCare] = useState(false);
   const [url, setUrl] = useState('');
   const [contactPhone, setContactPhone] = useState('');
   const [contactEmail, setContactEmail] = useState('');
@@ -46,17 +42,9 @@ export function SuggestActivityModal({
     setBreakTypes((prev) => (prev.includes(bt) ? prev.filter((x) => x !== bt) : [...prev, bt]));
   };
 
-  const toggleDay = (d: DayOfWeek) => {
-    setDays((prev) => (prev.includes(d) ? prev.filter((x) => x !== d) : [...prev, d]));
-  };
-
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setError(null);
-    if (days.length === 0) {
-      setError('Select at least one day of the week.');
-      return;
-    }
     if (botcheck) {
       setSubmittedName(name.trim());
       return;
@@ -74,13 +62,13 @@ export function SuggestActivityModal({
       address: address.trim(),
       ageMin,
       ageMax,
-      days,
-      hours: hours.trim(),
+      days: [],
+      hours: '',
       costDisplay: isFree ? 'Free' : costDisplay.trim() || 'Contact provider',
       isFree,
       financialAid,
-      schoolPickup,
-      extendedCare,
+      schoolPickup: false,
+      extendedCare: false,
       url: url.trim(),
       contactPhone: contactPhone.trim(),
       contactEmail: contactEmail.trim(),
@@ -246,56 +234,28 @@ export function SuggestActivityModal({
                 />
               </div>
 
-              <div className="form-grid-2">
-                <div className="form-field">
-                  <label>Ages (Min – Max)</label>
-                  <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
-                    <input
-                      type="number"
-                      className="form-input"
-                      min={0}
-                      max={18}
-                      value={ageMin}
-                      onChange={(e) => setAgeMin(Number(e.target.value))}
-                      style={{ width: 70 }}
-                    />
-                    <span>to</span>
-                    <input
-                      type="number"
-                      className="form-input"
-                      min={ageMin}
-                      max={19}
-                      value={ageMax}
-                      onChange={(e) => setAgeMax(Number(e.target.value))}
-                      style={{ width: 70 }}
-                    />
-                  </div>
-                </div>
-                <div className="form-field">
-                  <label htmlFor="act-hours">Hours</label>
-                  <input
-                    id="act-hours"
-                    className="form-input"
-                    value={hours}
-                    onChange={(e) => setHours(e.target.value)}
-                    placeholder="3:00 PM – 5:30 PM"
-                  />
-                </div>
-              </div>
-
               <div className="form-field">
-                <label>Days Offered</label>
-                <div className="day-pills">
-                  {DAYS_OF_WEEK.map((d) => (
-                    <button
-                      key={d}
-                      type="button"
-                      className={`day-pill ${days.includes(d) ? 'active' : ''}`}
-                      onClick={() => toggleDay(d)}
-                    >
-                      {d}
-                    </button>
-                  ))}
+                <label>Ages (Min – Max)</label>
+                <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+                  <input
+                    type="number"
+                    className="form-input"
+                    min={0}
+                    max={18}
+                    value={ageMin}
+                    onChange={(e) => setAgeMin(Number(e.target.value))}
+                    style={{ width: 70 }}
+                  />
+                  <span>to</span>
+                  <input
+                    type="number"
+                    className="form-input"
+                    min={ageMin}
+                    max={19}
+                    value={ageMax}
+                    onChange={(e) => setAgeMax(Number(e.target.value))}
+                    style={{ width: 70 }}
+                  />
                 </div>
               </div>
 
@@ -337,22 +297,6 @@ export function SuggestActivityModal({
                     onChange={(e) => setFinancialAid(e.target.checked)}
                   />
                   Financial Aid / Scholarships
-                </label>
-                <label className="compare-label">
-                  <input
-                    type="checkbox"
-                    checked={schoolPickup}
-                    onChange={(e) => setSchoolPickup(e.target.checked)}
-                  />
-                  School Pickup
-                </label>
-                <label className="compare-label">
-                  <input
-                    type="checkbox"
-                    checked={extendedCare}
-                    onChange={(e) => setExtendedCare(e.target.checked)}
-                  />
-                  Extended Care
                 </label>
               </div>
 

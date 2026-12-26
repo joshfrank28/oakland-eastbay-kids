@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import { Check, ChevronDown, Crosshair, Loader2, MapPin, Minus, Search, SlidersHorizontal, X } from 'lucide-react';
-import { ALL_CATEGORIES, ALL_GRADES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS, CATEGORY_SUBCATEGORIES, DAYS_OF_WEEK, GRADE_BLOCKS, NEIGHBORING_CITIES, getCategoryColor } from '../constants';
+import { ALL_CATEGORIES, ALL_GRADES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS, CATEGORY_SUBCATEGORIES, GRADE_BLOCKS, NEIGHBORING_CITIES, getCategoryColor } from '../constants';
 import { geocodeLocation } from '../geocode';
-import type { BreakTypeFilter, DayOfWeek, FilterState, GradeLevel, PrimaryCategory, ProgramType, SortOption } from '../types';
+import type { BreakTypeFilter, FilterState, GradeLevel, PrimaryCategory, ProgramType, SortOption } from '../types';
 
 const RADIUS_OPTIONS = [0.5, 1, 2, 3, 5, 10];
 
@@ -114,12 +114,6 @@ export function FilterBar({
     });
   };
 
-  const toggleDay = (day: DayOfWeek) => {
-    const exists = filters.days.includes(day);
-    const next = exists ? filters.days.filter((d) => d !== day) : [...filters.days, day];
-    onChange({ days: next });
-  };
-
   const toggleGrade = (grade: GradeLevel) => {
     const exists = filters.selectedGrades.includes(grade);
     const next = exists
@@ -138,9 +132,6 @@ export function FilterBar({
   };
 
   const activeAdvancedCount =
-    filters.days.length +
-    (filters.pickupOrExtended ? 1 : 0) +
-    (filters.latePickup ? 1 : 0) +
     (filters.hasReviews ? 1 : 0) +
     (filters.sort !== 'alpha' ? 1 : 0);
 
@@ -692,38 +683,6 @@ export function FilterBar({
 
       {showMore && (
         <div className="filter-advanced-panel">
-          <div className="day-pills" role="group" aria-label="Filter by day of week">
-            <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ink-muted)', marginRight: 4 }}>
-              Days:
-            </span>
-            {DAYS_OF_WEEK.map((d) => (
-              <button
-                key={d}
-                type="button"
-                className={`day-pill ${filters.days.includes(d) ? 'active' : ''}`}
-                onClick={() => toggleDay(d)}
-              >
-                {d}
-              </button>
-            ))}
-          </div>
-
-          <button
-            type="button"
-            className={`toggle-chip ${filters.pickupOrExtended ? 'active' : ''}`}
-            onClick={() => onChange({ pickupOrExtended: !filters.pickupOrExtended })}
-          >
-            {activeTab === 'day_camp' ? 'Bus / Extended Care' : 'School Pickup / Extended Care'}
-          </button>
-
-          <button
-            type="button"
-            className={`toggle-chip ${filters.latePickup ? 'active' : ''}`}
-            onClick={() => onChange({ latePickup: !filters.latePickup })}
-          >
-            5:30 PM+ Pickup
-          </button>
-
           <button
             type="button"
             className={`toggle-chip ${filters.hasReviews ? 'active' : ''}`}
@@ -745,7 +704,6 @@ export function FilterBar({
                 Nearest First{!filters.distanceOrigin ? ' (set address/ZIP)' : ''}
               </option>
               <option value="lowest_cost">Free &amp; Lowest Cost</option>
-              <option value="latest_pickup">Latest Pickup</option>
               <option value="youngest_first">Youngest Grades First</option>
               <option value="oldest_first">Oldest Grades First</option>
             </select>

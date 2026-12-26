@@ -118,7 +118,6 @@ export type SortOption =
   | 'alpha'
   | 'nearest'
   | 'lowest_cost'
-  | 'latest_pickup'
   | 'youngest_first'
   | 'oldest_first';
 
@@ -127,14 +126,11 @@ export interface FilterState {
   category: string;
   subcategories: string[];
   neighborhoods: string[];
-  days: DayOfWeek[];
   selectedGrades: GradeLevel[];
   gradeMatchMode: GradeMatchMode;
   distanceOrigin: DistanceOrigin | null;
   radiusMiles: number;
   breakType: BreakTypeFilter;
-  pickupOrExtended: boolean;
-  latePickup: boolean;
   hasReviews: boolean;
   sort: SortOption;
   searchAsMapMoves: boolean;
