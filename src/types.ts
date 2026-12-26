@@ -5,6 +5,7 @@ export type GradeBand = 'K-5' | '6-8' | '9-12';
 export type GradeLevel = 'K' | '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9' | '10' | '11' | '12';
 
 export type CostTier = 'free' | '$' | '$$' | '$$$' | '$$$$' | 'low' | 'moderate' | 'premium';
+export type CostTierFilter = 'FREE' | '$' | '$$' | '$$$' | '$$$$';
 
 export type ProgramType = 'after_school' | 'day_camp';
 
@@ -128,6 +129,7 @@ export interface FilterState {
   neighborhoods: string[];
   selectedGrades: GradeLevel[];
   gradeMatchMode: GradeMatchMode;
+  costTiers: CostTierFilter[];
   distanceOrigin: DistanceOrigin | null;
   radiusMiles: number;
   breakType: BreakTypeFilter;

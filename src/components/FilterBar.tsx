@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import { Check, ChevronDown, Crosshair, Loader2, MapPin, Minus, Search, SlidersHorizontal, X } from 'lucide-react';
-import { ALL_CATEGORIES, ALL_GRADES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS, CATEGORY_SUBCATEGORIES, GRADE_BLOCKS, NEIGHBORING_CITIES, getCategoryColor } from '../constants';
+import { ALL_CATEGORIES, ALL_GRADES, ALL_NEIGHBORHOODS, BREAK_TYPE_KEYS, BREAK_TYPE_LABELS, CATEGORY_SUBCATEGORIES, COST_TIER_OPTIONS, GRADE_BLOCKS, NEIGHBORING_CITIES, getCategoryColor } from '../constants';
 import { geocodeLocation } from '../geocode';
-import type { BreakTypeFilter, FilterState, GradeLevel, PrimaryCategory, ProgramType, SortOption } from '../types';
+import type { BreakTypeFilter, CostTierFilter, FilterState, GradeLevel, PrimaryCategory, ProgramType, SortOption } from '../types';
 
 const RADIUS_OPTIONS = [0.5, 1, 2, 3, 5, 10];
 
@@ -18,6 +18,8 @@ interface FilterBarProps {
   categoryAllCount: number;
   availableSubcategoriesByCat: Record<string, string[]>;
   subcategoryCountsByCat: Record<string, Record<string, number>>;
+  availableCostTiers: Set<CostTierFilter>;
+  costTierCounts: Record<string, number>;
   shownCount: number;
   totalCount: number;
 }
@@ -34,6 +36,8 @@ export function FilterBar({
   categoryAllCount,
   availableSubcategoriesByCat,
   subcategoryCountsByCat,
+  availableCostTiers,
+  costTierCounts,
   shownCount,
   totalCount,
 }: FilterBarProps) {
@@ -131,6 +135,14 @@ export function FilterBar({
     onChange({ selectedGrades: next });
   };
 
+  const toggleCostTier = (tier: CostTierFilter) => {
+    const exists = filters.costTiers.includes(tier);
+    const next = exists
+      ? filters.costTiers.filter((t) => t !== tier)
+      : [...filters.costTiers, tier];
+    onChange({ costTiers: next });
+  };
+
   const activeAdvancedCount =
     (filters.hasReviews ? 1 : 0) +
     (filters.sort !== 'alpha' ? 1 : 0);
@@ -141,6 +153,7 @@ export function FilterBar({
     filters.subcategories.length > 0 ||
     filters.neighborhoods.length > 0 ||
     filters.selectedGrades.length > 0 ||
+    filters.costTiers.length > 0 ||
     filters.distanceOrigin !== null ||
     filters.breakType !== 'all' ||
     activeAdvancedCount > 0;
@@ -533,6 +546,29 @@ export function FilterBar({
             Clear grades
           </button>
         )}
+
+        <span className="grade-divider" aria-hidden="true" />
+
+        <div className="cost-filter-group" role="group" aria-label="Filter by cost tier">
+          <span className="grade-year-label">Cost:</span>
+          {COST_TIER_OPTIONS.map((opt) => {
+            if (availableCostTiers.size > 0 && !availableCostTiers.has(opt.key)) return null;
+            const active = filters.costTiers.includes(opt.key);
+            const count = costTierCounts[opt.key] || 0;
+            return (
+              <button
+                key={opt.key}
+                type="button"
+                className={`cost-filter-btn ${active ? 'active' : ''} ${opt.key === 'FREE' ? 'free-tier' : ''} ${count === 0 && !active ? 'empty' : ''}`}
+                aria-pressed={active}
+                onClick={() => toggleCostTier(opt.key)}
+                title={opt.title}
+              >
+                {opt.label} ({count})
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       <div className="category-strip-wrap" ref={catWrapRef}>

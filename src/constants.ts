@@ -1,4 +1,4 @@
-import type { DayOfWeek, GradeLevel, PrimaryCategory } from './types';
+import type { CostTierFilter, DayOfWeek, GradeLevel, PrimaryCategory } from './types';
 
 export const ALL_GRADES: GradeLevel[] = [
   'K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12',
@@ -258,6 +258,14 @@ export function getActivitySubcategories(
   const text = [act.name, ...extraCats, ...(act.tags || [])].join(' ');
   return opts.filter((o) => o.patterns.some((re) => re.test(text))).map((o) => o.key);
 }
+
+export const COST_TIER_OPTIONS: { key: CostTierFilter; label: string; title: string }[] = [
+  { key: 'FREE', label: 'Free', title: 'Free programs' },
+  { key: '$', label: '$', title: 'Budget-friendly ($)' },
+  { key: '$$', label: '$$', title: 'Moderate ($$)' },
+  { key: '$$$', label: '$$$', title: 'Higher-cost ($$$)' },
+  { key: '$$$$', label: '$$$$', title: 'Premium / 1:1 ($$$$)' },
+];
 
 export function getCostTierRank(cost: { isFree?: boolean; tier?: string }): number {
   if (cost.isFree || cost.tier === 'free') return 0;

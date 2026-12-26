@@ -9,9 +9,9 @@ import { CompareModal } from './components/CompareModal';
 import { FilterBar } from './components/FilterBar';
 import { Header } from './components/Header';
 import { SuggestActivityModal } from './components/SuggestActivityModal';
-import { ALL_GRADES, CATEGORY_SUBCATEGORIES, getActivityCategories, getActivitySubcategories, getCostTierRank } from './constants';
+import { ALL_GRADES, CATEGORY_SUBCATEGORIES, formatCostTier, getActivityCategories, getActivitySubcategories, getCostTierRank } from './constants';
 import { haversineMiles } from './geocode';
-import type { Activity, FilterState, MapBoundsBox, PrimaryCategory, ProgramType } from './types';
+import type { Activity, CostTierFilter, FilterState, MapBoundsBox, PrimaryCategory, ProgramType } from './types';
 
 const DEFAULT_FILTERS: FilterState = {
   search: '',
@@ -20,6 +20,7 @@ const DEFAULT_FILTERS: FilterState = {
   neighborhoods: [],
   selectedGrades: [],
   gradeMatchMode: 'any',
+  costTiers: [],
   distanceOrigin: null,
   radiusMiles: 2,
   breakType: 'all',
@@ -41,7 +42,7 @@ function matchesFilters(
   filters: FilterState,
   mapBounds: MapBoundsBox | null,
   queryLower: string,
-  opts?: { ignoreCategory?: boolean; ignoreNeighborhood?: boolean }
+  opts?: { ignoreCategory?: boolean; ignoreNeighborhood?: boolean; ignoreCostTier?: boolean }
 ): boolean {
   if (!opts?.ignoreCategory && filters.category !== 'all') {
     const targetCat = filters.category as PrimaryCategory;
@@ -76,6 +77,14 @@ function matchesFilters(
       Boolean((a.reviewsSummary?.vibeSummary || '').trim()) ||
       (a.scrapedReviews || []).length > 0;
     if (!hasExt) return false;
+  }
+
+  if (
+    !opts?.ignoreCostTier &&
+    filters.costTiers.length > 0 &&
+    !filters.costTiers.includes(formatCostTier(a.cost))
+  ) {
+    return false;
   }
 
   if (filters.distanceOrigin) {
@@ -265,6 +274,23 @@ export default function App() {
     return map;
   }, [tabActivities, filters, mapBounds, queryLower]);
 
+  const availableCostTiers = useMemo(() => {
+    const set = new Set<CostTierFilter>();
+    tabActivities.forEach((a) => set.add(formatCostTier(a.cost)));
+    return set;
+  }, [tabActivities]);
+
+  const costTierCounts = useMemo(() => {
+    const map: Record<string, number> = {};
+    tabActivities.forEach((a) => {
+      if (matchesFilters(a, filters, mapBounds, queryLower, { ignoreCostTier: true })) {
+        const tier = formatCostTier(a.cost);
+        map[tier] = (map[tier] || 0) + 1;
+      }
+    });
+    return map;
+  }, [tabActivities, filters, mapBounds, queryLower]);
+
   const distanceById = useMemo(() => {
     const map: Record<string, number> = {};
     if (!filters.distanceOrigin) return map;
@@ -362,6 +388,7 @@ export default function App() {
       category: 'all',
       subcategories: [],
       neighborhoods: [],
+      costTiers: [],
       breakType: 'all',
     }));
   };
@@ -405,6 +432,8 @@ export default function App() {
         categoryAllCount={categoryAllCount}
         availableSubcategoriesByCat={availableSubcategoriesByCat}
         subcategoryCountsByCat={subcategoryCountsByCat}
+        availableCostTiers={availableCostTiers}
+        costTierCounts={costTierCounts}
         shownCount={filteredActivities.length}
         totalCount={tabActivities.length}
       />

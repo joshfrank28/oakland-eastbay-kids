@@ -1204,6 +1204,48 @@ textarea {
   border-color: var(--accent-redwood);
 }
 
+.cost-filter-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.cost-filter-btn {
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.12s ease;
+  white-space: nowrap;
+}
+
+.cost-filter-btn:hover {
+  border-color: var(--ink-muted);
+  color: var(--ink-primary);
+}
+
+.cost-filter-btn.active {
+  background: var(--accent-teal-soft);
+  border-color: var(--accent-teal);
+  color: var(--accent-teal);
+}
+
+.cost-filter-btn.active.free-tier {
+  background: var(--accent-emerald-soft, #e7f6ef);
+  border-color: var(--accent-emerald);
+  color: var(--accent-emerald);
+}
+
+.cost-filter-btn.empty {
+  opacity: 0.45;
+}
+
 .grade-match-toggle {
   display: inline-flex;
   align-items: center;
