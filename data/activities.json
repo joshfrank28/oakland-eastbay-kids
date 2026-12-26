@@ -3877,6 +3877,7 @@
       "min": 5
     },
     "categories": [
+      "Academic & Chess",
       "STEM & Coding",
       "Math Tutoring & Enrichment"
     ],
@@ -3896,7 +3897,7 @@
     "name": "Mathnasium of Rockridge",
     "neighborhood": "Rockridge",
     "organization": "Mathnasium",
-    "primaryCategory": "STEM & Coding",
+    "primaryCategory": "Academic & Chess",
     "programType": "after_school",
     "region": "Inner East Bay",
     "registration": {
@@ -4004,6 +4005,7 @@
       "min": 3
     },
     "categories": [
+      "Academic & Chess",
       "STEM & Coding",
       "Math & Reading Enrichment"
     ],
@@ -4023,7 +4025,7 @@
     "name": "Kumon Math & Reading Center of Oakland - Rockridge",
     "neighborhood": "Rockridge",
     "organization": "Kumon",
-    "primaryCategory": "STEM & Coding",
+    "primaryCategory": "Academic & Chess",
     "programType": "after_school",
     "region": "Inner East Bay",
     "registration": {
@@ -14956,5 +14958,1635 @@
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "kumon-oakland-piedmont-glenview",
+    "name": "Kumon Math and Reading Center of Oakland – Piedmont / Glenview",
+    "organization": "Kumon North America",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Glenview",
+    "address": "4226 Park Blvd, Oakland, CA 94602",
+    "lat": 37.8074,
+    "lng": -122.2217,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "~$150–$210/mo per subject (free assessment)",
+      "monthlyEstimate": 180,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round; schedule a free placement assessment online or by phone.",
+      "url": "https://www.kumon.com/oakland-piedmont"
+    },
+    "contact": {
+      "phone": "(510) 482-8887",
+      "email": "letminan@ikumon.com",
+      "website": "https://www.kumon.com/oakland-piedmont"
+    },
+    "description": "After-school Kumon Math and Reading enrichment center on Park Blvd in Glenview, serving Oakland and Piedmont families with individualized, self-paced daily worksheet study plans from early learners through high school.",
+    "tags": [
+      "kumon",
+      "math",
+      "reading",
+      "tutoring",
+      "glenview",
+      "park-blvd"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent discussions on Reddit describe Kumon as strong for building daily study habits and arithmetic speed, though older students report heavy worksheet repetition and limited 1:1 concept instruction.",
+      "lovedFor": [
+        "Consistent daily routine, study discipline, and arithmetic fluency",
+        "Structured early-learner pacing in phonics, counting, and pencil control",
+        "Individualized starting level determined by an initial placement assessment"
+      ],
+      "watchOuts": [
+        "Repetitive worksheet format emphasizes speed and self-teaching over deep conceptual tutoring",
+        "Daily homework packets can cause burnout for busy families"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "author": "Parents & former students",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents praise Kumon for building consistent study habits and fast calculation skills, while noting the worksheet-heavy model expects independent self-learning rather than hands-on tutoring.",
+        "id": "rev-kumon-oakland-piedmont-glenview-1"
+      }
+    ]
+  },
+  {
+    "id": "kumon-oakland-montclair",
+    "name": "Kumon Math and Reading Center of Oakland – Montclair",
+    "organization": "Kumon North America",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Montclair",
+    "address": "1986 Mountain Blvd, Suite B, Oakland, CA 94611",
+    "lat": 37.8277,
+    "lng": -122.2102,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "~$150–$210/mo per subject (free assessment)",
+      "monthlyEstimate": 180,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round; schedule a free placement assessment online or by phone.",
+      "url": "https://www.kumon.com/oakland-montclair"
+    },
+    "contact": {
+      "phone": "(510) 961-1119",
+      "email": "ryanszeto@ikumon.com",
+      "website": "https://www.kumon.com/oakland-montclair"
+    },
+    "description": "Kumon Math and Reading Center in Montclair Village offering structured, individualized after-school enrichment in arithmetic, algebra, calculus, phonics, and reading comprehension.",
+    "tags": [
+      "kumon",
+      "math",
+      "reading",
+      "tutoring",
+      "montclair"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent discussions on Reddit describe Kumon as strong for building daily study habits and arithmetic speed, though older students report heavy worksheet repetition and limited 1:1 concept instruction.",
+      "lovedFor": [
+        "Consistent daily routine, study discipline, and arithmetic fluency",
+        "Structured early-learner pacing in phonics, counting, and pencil control",
+        "Individualized starting level determined by an initial placement assessment"
+      ],
+      "watchOuts": [
+        "Repetitive worksheet format emphasizes speed and self-teaching over deep conceptual tutoring",
+        "Daily homework packets can cause burnout for busy families"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "author": "Parents & former students",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents praise Kumon for building consistent study habits and fast calculation skills, while noting the worksheet-heavy model expects independent self-learning rather than hands-on tutoring.",
+        "id": "rev-kumon-oakland-montclair-1"
+      }
+    ]
+  },
+  {
+    "id": "kumon-alameda",
+    "name": "Kumon Math and Reading Center of Alameda",
+    "organization": "Kumon North America",
+    "city": "Alameda",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Alameda",
+    "address": "2325 Alameda Ave, Alameda, CA 94501",
+    "lat": 37.7638,
+    "lng": -122.2444,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "~$150–$210/mo per subject (free assessment)",
+      "monthlyEstimate": 180,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round; contact the center to schedule a free initial assessment.",
+      "url": "https://www.kumon.com/alameda"
+    },
+    "contact": {
+      "phone": "(510) 522-2228",
+      "email": "",
+      "website": "https://www.kumon.com/alameda"
+    },
+    "description": "After-school Kumon Math and Reading Center serving Alameda K–12 students with self-paced mastery worksheets in math and reading comprehension.",
+    "tags": [
+      "kumon",
+      "math",
+      "reading",
+      "tutoring",
+      "alameda"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent discussions on Reddit describe Kumon as strong for building daily study habits and arithmetic speed, though older students report heavy worksheet repetition and limited 1:1 concept instruction.",
+      "lovedFor": [
+        "Consistent daily routine, study discipline, and arithmetic fluency",
+        "Structured early-learner pacing in phonics, counting, and pencil control",
+        "Individualized starting level determined by an initial placement assessment"
+      ],
+      "watchOuts": [
+        "Repetitive worksheet format emphasizes speed and self-teaching over deep conceptual tutoring",
+        "Daily homework packets can cause burnout for busy families"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "author": "Parents & former students",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents praise Kumon for building consistent study habits and fast calculation skills, while noting the worksheet-heavy model expects independent self-learning rather than hands-on tutoring.",
+        "id": "rev-kumon-alameda-1"
+      }
+    ]
+  },
+  {
+    "id": "kumon-san-leandro-south",
+    "name": "Kumon Math and Reading Center of San Leandro – South",
+    "organization": "Kumon North America",
+    "city": "San Leandro",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "San Leandro",
+    "address": "14410 Washington Ave, Suite 106, San Leandro, CA 94578",
+    "lat": 37.7016,
+    "lng": -122.1411,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "~$150–$210/mo per subject (free assessment)",
+      "monthlyEstimate": 180,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round; contact the center for a free placement assessment.",
+      "url": "https://www.kumon.com/san-leandro-south"
+    },
+    "contact": {
+      "phone": "(510) 904-4999",
+      "email": "sanleandrosouth@ikumon.com",
+      "website": "https://www.kumon.com/san-leandro-south"
+    },
+    "description": "South San Leandro Kumon center offering structured K–12 math and reading enrichment with paper worksheets or Kumon Connect tablet options.",
+    "tags": [
+      "kumon",
+      "math",
+      "reading",
+      "tutoring",
+      "san-leandro"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent discussions on Reddit describe Kumon as strong for building daily study habits and arithmetic speed, though older students report heavy worksheet repetition and limited 1:1 concept instruction.",
+      "lovedFor": [
+        "Consistent daily routine, study discipline, and arithmetic fluency",
+        "Structured early-learner pacing in phonics, counting, and pencil control",
+        "Individualized starting level determined by an initial placement assessment"
+      ],
+      "watchOuts": [
+        "Repetitive worksheet format emphasizes speed and self-teaching over deep conceptual tutoring",
+        "Daily homework packets can cause burnout for busy families"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "author": "Parents & former students",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents praise Kumon for building consistent study habits and fast calculation skills, while noting the worksheet-heavy model expects independent self-learning rather than hands-on tutoring.",
+        "id": "rev-kumon-san-leandro-south-1"
+      }
+    ]
+  },
+  {
+    "id": "kumon-el-cerrito",
+    "name": "Kumon Math and Reading Center of El Cerrito",
+    "organization": "Kumon North America",
+    "city": "El Cerrito",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "El Cerrito",
+    "address": "11100 San Pablo Ave, Suite 106, El Cerrito, CA 94530",
+    "lat": 37.9188,
+    "lng": -122.3129,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "~$150–$210/mo per subject (free assessment)",
+      "monthlyEstimate": 180,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round; closest Kumon branch serving North Berkeley and El Cerrito.",
+      "url": "https://www.kumon.com/el-cerrito"
+    },
+    "contact": {
+      "phone": "(510) 235-8666",
+      "email": "elcerrito_ca@ikumon.com",
+      "website": "https://www.kumon.com/el-cerrito"
+    },
+    "description": "Kumon Math and Reading Center in El Cerrito (BMO Plaza), serving El Cerrito and North Berkeley K–12 students with individualized math and reading worksheet plans.",
+    "tags": [
+      "kumon",
+      "math",
+      "reading",
+      "tutoring",
+      "el-cerrito"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent discussions on Reddit describe Kumon as strong for building daily study habits and arithmetic speed, though older students report heavy worksheet repetition and limited 1:1 concept instruction.",
+      "lovedFor": [
+        "Consistent daily routine, study discipline, and arithmetic fluency",
+        "Structured early-learner pacing in phonics, counting, and pencil control",
+        "Individualized starting level determined by an initial placement assessment"
+      ],
+      "watchOuts": [
+        "Repetitive worksheet format emphasizes speed and self-teaching over deep conceptual tutoring",
+        "Daily homework packets can cause burnout for busy families"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "author": "Parents & former students",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents praise Kumon for building consistent study habits and fast calculation skills, while noting the worksheet-heavy model expects independent self-learning rather than hands-on tutoring.",
+        "id": "rev-kumon-el-cerrito-1"
+      }
+    ]
+  },
+  {
+    "id": "mathnasium-redwood-heights",
+    "name": "Mathnasium of Redwood Heights",
+    "organization": "Mathnasium",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Redwood Heights",
+    "address": "4100 Redwood Rd, Suite 5, Oakland, CA 94619",
+    "lat": 37.7975,
+    "lng": -122.1829,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact center for monthly plan (free assessment)",
+      "monthlyEstimate": null,
+      "tier": "premium",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round; book a free diagnostic assessment online or by phone.",
+      "url": "https://www.mathnasium.com/math-centers/redwoodheights"
+    },
+    "contact": {
+      "phone": "(510) 544-7475",
+      "email": "redwoodheights@mathnasium.com",
+      "website": "https://www.mathnasium.com/math-centers/redwoodheights"
+    },
+    "description": "After-school math learning center in Redwood Heights serving Oakland hills, Montclair, and Glenview families with customized diagnostic learning plans, number-sense coaching, and homework support.",
+    "tags": [
+      "mathnasium",
+      "math",
+      "tutoring",
+      "redwood-heights",
+      "oakland-hills"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent discussions on Reddit generally praise Mathnasium for diagnostic placement that fills skill gaps and builds number sense, while noting the small-group table format works best for students willing to ask questions.",
+      "lovedFor": [
+        "Diagnostic assessment creates a tailored learning binder rather than generic homework help",
+        "Focuses on conceptual number sense and reducing math anxiety"
+      ],
+      "watchOuts": [
+        "Small-group circulating instructor format means quieter students may need encouragement to speak up",
+        "Monthly membership pricing is higher than worksheet-only centers"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-mathnasium-redwood-heights-1",
+        "author": "Parents",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Reviewers highlight Mathnasium's placement assessment for pinpointing math gaps and building confidence, though shy students sometimes need prompting in the shared-table format."
+      }
+    ]
+  },
+  {
+    "id": "mathnasium-albany-berkeley",
+    "name": "Mathnasium of Albany-Berkeley",
+    "organization": "Mathnasium",
+    "city": "Albany",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Berkeley",
+    "address": "1007 Solano Ave, Albany, CA 94706",
+    "lat": 37.8902,
+    "lng": -122.3005,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact center for monthly plan (free assessment)",
+      "monthlyEstimate": null,
+      "tier": "premium",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round on the Albany–Berkeley border; free initial math assessment.",
+      "url": "https://www.mathnasium.com/math-centers/albany-berkeley"
+    },
+    "contact": {
+      "phone": "(510) 246-8772",
+      "email": "albany-berkeley@mathnasium.com",
+      "website": "https://www.mathnasium.com/math-centers/albany-berkeley"
+    },
+    "description": "Mathnasium center on Solano Ave serving Berkeley and Albany K–12 students with diagnostic assessments, customized in-person and online math tutoring, catch-up plans, and enrichment.",
+    "tags": [
+      "mathnasium",
+      "math",
+      "tutoring",
+      "berkeley",
+      "albany"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Local parent feedback on Listen360 praises the Albany-Berkeley coaches for motivating kids with a reward system, responsive scheduling, and helping anxious learners build math confidence.",
+      "lovedFor": [
+        "Encouraging math coaches and motivating student reward system",
+        "Responsive center director with flexible rescheduling and progress updates",
+        "Helps students overcome math anxiety while closing foundational gaps"
+      ],
+      "watchOuts": [
+        "Small-group open-table format requires quieter students to signal when stuck"
+      ],
+      "sources": [
+        {
+          "name": "Listen360",
+          "url": "https://www.listen360.com"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-mathnasium-albany-berkeley-1",
+        "author": "Local parents",
+        "source": "Listen360",
+        "sourceUrl": "https://www.listen360.com",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents praise responsive communication, flexible rescheduling, and an engaging reward system that helped previously anxious kids feel comfortable doing math."
+      }
+    ]
+  },
+  {
+    "id": "study-smarter-montclair",
+    "name": "Study Smarter — Academic Tutoring & Executive Function",
+    "organization": "Study Smarter",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Montclair",
+    "address": "2220 Mountain Blvd, Suite 200, Oakland, CA 94611",
+    "lat": 37.8235,
+    "lng": -122.2076,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact for 1:1 tutoring rates",
+      "monthlyEstimate": null,
+      "tier": "premium",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "In-person sessions in Montclair Village or online; contact info@studysmarter.com for tutor matching.",
+      "url": "https://www.studysmarter.com/"
+    },
+    "contact": {
+      "phone": "(510) 350-8444",
+      "email": "info@studysmarter.com",
+      "website": "https://www.studysmarter.com/"
+    },
+    "description": "Montclair tutoring center offering individualized K–12 academic tutoring across core subjects, AP support, executive function coaching, and standardized test prep (ISEE, HSPT, SSAT, SAT/ACT).",
+    "tags": [
+      "tutoring",
+      "executive-function",
+      "test-prep",
+      "writing",
+      "math",
+      "montclair"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "scrapedReviews": []
+  },
+  {
+    "id": "classroom-matters-berkeley",
+    "name": "Classroom Matters — Tutoring & Executive Function",
+    "organization": "Classroom Matters",
+    "city": "Berkeley",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Berkeley",
+    "address": "2436 Sacramento St, Berkeley, CA 94702",
+    "lat": 37.8626,
+    "lng": -122.2815,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact for tutoring rates (ask about sliding scale)",
+      "monthlyEstimate": null,
+      "tier": "premium",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment year-round for 1:1 tutoring and academic coaching; call or text (510) 560-6304.",
+      "url": "https://www.classroommatters.com/"
+    },
+    "contact": {
+      "phone": "(510) 540-8646",
+      "email": "frontdesk@classroommatters.com",
+      "website": "https://www.classroommatters.com/"
+    },
+    "description": "Established Berkeley learning center offering customized K–12 subject tutoring, reading and writing support, math coaching, and executive functioning skill development.",
+    "tags": [
+      "tutoring",
+      "writing",
+      "reading",
+      "math",
+      "executive-function",
+      "berkeley"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Featured by 510 Families as a trusted, student-centered Berkeley tutoring center focused on customized K–12 academics and long-term executive functioning habits.",
+      "lovedFor": [
+        "Individualized academic coaching paired with executive functioning skills",
+        "Empathetic mentor-style tutors covering all K–12 subjects"
+      ],
+      "watchOuts": [
+        "Private 1:1 tutoring represents a higher investment than group centers"
+      ],
+      "sources": [
+        {
+          "name": "510 Families",
+          "url": "https://www.510families.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-classroom-matters-berkeley-1",
+        "author": "510 Families editors",
+        "source": "510 Families",
+        "sourceUrl": "https://www.510families.com",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Highlighted as a well-established, student-centered East Bay tutoring hub combining subject-matter support with executive functioning skills for grades K–12."
+      }
+    ]
+  },
+  {
+    "id": "lindamood-bell-berkeley",
+    "name": "Lindamood-Bell Learning Center (Berkeley)",
+    "organization": "Lindamood-Bell",
+    "city": "Berkeley",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Berkeley",
+    "address": "1625 Shattuck Ave, Suite 250, Berkeley, CA 94709",
+    "lat": 37.8774,
+    "lng": -122.2686,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact center for intensive program tuition",
+      "monthlyEstimate": null,
+      "tier": "premium",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Starts with a learning-ability evaluation; contact the Berkeley center to inquire about after-school and intensive schedules.",
+      "url": "https://lindamoodbell.com/location/berkeley-ca-learning-center"
+    },
+    "contact": {
+      "phone": "(510) 649-7618",
+      "email": "",
+      "website": "https://lindamoodbell.com/location/berkeley-ca-learning-center"
+    },
+    "description": "Berkeley learning center providing intensive, sensory-cognitive instruction in reading decoding, comprehension, math, and literacy support for K–12 students including learners with dyslexia.",
+    "tags": [
+      "reading",
+      "literacy",
+      "dyslexia",
+      "tutoring",
+      "math",
+      "berkeley"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent threads on Reddit note Lindamood-Bell's evidence-based instruction can produce reading breakthroughs for dyslexia and comprehension needs, though families caution about high total cost and heavy weekly hour commitments.",
+      "lovedFor": [
+        "Structured, sensory-cognitive reading decoding and comprehension methodology",
+        "Focused support for students with dyslexia and language-processing differences"
+      ],
+      "watchOuts": [
+        "Substantial tuition cost and intensive multi-hour weekly schedule commitment",
+        "Mixed outcomes reported by some families of neurodivergent learners"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-lindamood-bell-berkeley-1",
+        "author": "Parents",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents in dyslexia forums report measurable reading decoding gains from the structured program, while flagging the high tuition and demanding multi-hour schedule."
+      }
+    ]
+  },
+  {
+    "id": "leap-math-reading-alameda",
+    "name": "LEAP Math and Reading",
+    "organization": "LEAP Math and Reading",
+    "city": "Alameda",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Alameda",
+    "address": "421 Singleton Ave, Alameda, CA 94501",
+    "lat": 37.7869,
+    "lng": -122.2847,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 14,
+      "label": "Grades K–8 (Ages 5–14)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact center for monthly tuition",
+      "monthlyEstimate": null,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Small-group after-school tutoring and study hall enrollment via leapmathandreading.com or (510) 221-6585.",
+      "url": "https://leapmathandreading.com/"
+    },
+    "contact": {
+      "phone": "(510) 221-6585",
+      "email": "",
+      "website": "https://leapmathandreading.com/"
+    },
+    "description": "Family-operated Alameda tutoring center offering small-group K–8 after-school math and English instruction, study hall support, and Common Core–aligned foundational skill building.",
+    "tags": [
+      "math",
+      "reading",
+      "english",
+      "tutoring",
+      "homework-help",
+      "alameda"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "scrapedReviews": []
+  },
+  {
+    "id": "sylvan-learning-piedmont",
+    "name": "Sylvan Learning of Piedmont",
+    "organization": "Sylvan Learning",
+    "city": "Piedmont",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Piedmont",
+    "address": "1345 Grand Ave, Piedmont, CA 94610",
+    "lat": 37.8214,
+    "lng": -122.2442,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact center for personalized plan pricing",
+      "monthlyEstimate": null,
+      "tier": "premium",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Begins with an academic insight assessment; serves Piedmont, Oakland, and Grand Lake families.",
+      "url": "https://www.sylvanlearning.com/locations/us/ca/piedmont-tutoring/piedmont/"
+    },
+    "contact": {
+      "phone": "(510) 248-4395",
+      "email": "",
+      "website": "https://www.sylvanlearning.com/locations/us/ca/piedmont-tutoring/piedmont/"
+    },
+    "description": "Tutoring center on Grand Ave offering diagnostic academic assessments and personalized K–12 instruction in reading, writing, math, homework help, and college test prep.",
+    "tags": [
+      "sylvan",
+      "tutoring",
+      "math",
+      "reading",
+      "writing",
+      "test-prep",
+      "piedmont"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parents on Reddit note Sylvan offers clear diagnostic assessments and a distraction-free center routine, while cautioning that pricing is steep and quality varies by franchise director.",
+      "lovedFor": [
+        "Structured diagnostic testing pinpoints specific grade-level gaps",
+        "Quiet, distraction-free learning center environment"
+      ],
+      "watchOuts": [
+        "Higher pricing with sales pressure reported at some franchise locations",
+        "Relies partly on rotating tutors and digital/tablet learning modules"
+      ],
+      "sources": [
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-sylvan-learning-piedmont-1",
+        "author": "Parents",
+        "source": "Reddit",
+        "sourceUrl": "https://www.reddit.com",
+        "sentiment": "mixed",
+        "rating": null,
+        "text": "Parents appreciate the diagnostic assessments and structured routine, though several warn that experience varies by local franchise and packages can be expensive."
+      }
+    ]
+  },
+  {
+    "id": "kid-a-workshop-oakland",
+    "name": "Kid A Workshop — After-School Math, Reading & Homework",
+    "organization": "Kid A Workshop",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Uptown / Downtown",
+    "address": "1008 Webster St, Rm 201, Oakland, CA 94607",
+    "lat": 37.8007,
+    "lng": -122.2704,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 11,
+      "label": "Grades K–5 (Ages 5–11)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact for monthly after-school tuition",
+      "monthlyEstimate": null,
+      "tier": "moderate",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment for elementary after-school enrichment and homework help; contact (510) 906-5039.",
+      "url": "https://kidaworkshops.com/"
+    },
+    "contact": {
+      "phone": "(510) 906-5039",
+      "email": "",
+      "website": "https://kidaworkshops.com/"
+    },
+    "description": "Structured elementary after-school academic enrichment program in Downtown Oakland combining daily homework help, math, reading/phonics, and language reinforcement.",
+    "tags": [
+      "tutoring",
+      "math",
+      "reading",
+      "phonics",
+      "homework-help",
+      "downtown-oakland"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "scrapedReviews": []
+  },
+  {
+    "id": "berkeley-chess-school-open-classes",
+    "name": "Berkeley Chess School — Open-Enrollment Center & Weekend Classes",
+    "organization": "Berkeley Chess School",
+    "city": "Berkeley",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Berkeley",
+    "address": "2622 San Pablo Ave, Berkeley, CA 94702",
+    "lat": 37.8584,
+    "lng": -122.2891,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 18,
+      "label": "Grades K–12 (Ages 5–18)"
+    },
+    "schedule": {
+      "days": [
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "hours": "Seasonal center & weekend sessions",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Varies by session (early-bird discounts & financial aid)",
+      "monthlyEstimate": null,
+      "tier": "low",
+      "isFree": false,
+      "financialAid": true,
+      "aidNotes": "Early-bird registration discounts and need-based scholarships available via Berkeley Chess School."
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open to students from ANY school (unlike school-site clubs): register for Friday Night Chess, Queens girls' chess, weekend classes, and rated quads online.",
+      "url": "https://www.berkeleychessschool.org/"
+    },
+    "contact": {
+      "phone": "(510) 843-0150",
+      "email": "programs@berkeleychessschool.org",
+      "website": "https://www.berkeleychessschool.org/"
+    },
+    "description": "Open-enrollment scholastic chess classes hosted at Berkeley Chess School's San Pablo Ave center—including Friday Night Chess, Queens girls' chess, advanced training squads, and weekend USCF-rated quads for K–12 players from any school.",
+    "tags": [
+      "chess",
+      "open-enrollment",
+      "tournaments",
+      "weekend",
+      "nonprofit",
+      "scholarships",
+      "berkeley"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Families on GreatNonprofits and Reddit praise Berkeley Chess School for patient instructors, accessible beginner-to-tournament tracks, and welcoming Friday Night Chess sessions.",
+      "lovedFor": [
+        "Patient instructors who welcome both beginners and competitive tournament players",
+        "Structured Friday Night Chess and weekend quads build focus and sportsmanship",
+        "Strong East Bay nonprofit mission with accessible pricing and scholarships"
+      ],
+      "watchOuts": [
+        "On-campus elementary school clubs require enrollment at that school—stick to center/weekend classes for open enrollment"
+      ],
+      "sources": [
+        {
+          "name": "GreatNonprofits",
+          "url": "https://greatnonprofits.org"
+        },
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-berkeley-chess-school-open-1",
+        "author": "East Bay parents",
+        "source": "GreatNonprofits",
+        "sourceUrl": "https://greatnonprofits.org",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Reviewers praise the school for making chess fun and accessible across skill levels, building confidence, focus, and sportsmanship from casual play through rated tournaments."
+      }
+    ]
+  },
+  {
+    "id": "the-practice-space-youth-debate",
+    "name": "The Practice Space — Youth Public Speaking & Debate",
+    "organization": "The Practice Space",
+    "city": "El Cerrito",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "El Cerrito",
+    "address": "1600 Navellier St, El Cerrito, CA 94530",
+    "lat": 37.924,
+    "lng": -122.3068,
+    "primaryCategory": "Academic & Chess",
+    "categories": [
+      "Academic & Chess"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8",
+      "9-12"
+    ],
+    "grades": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "ages": {
+      "min": 8,
+      "max": 18,
+      "label": "Grades 3–12 (Ages 8–18)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Contact center for current class hours",
+      "latestEndHour": 18,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Sliding scale / scholarships available (nonprofit)",
+      "monthlyEstimate": null,
+      "tier": "low",
+      "isFree": false,
+      "financialAid": true,
+      "aidNotes": "501(c)(3) nonprofit offering accessible tuition and scholarships for youth speech and debate."
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open enrollment for youth public speaking, debate workshops, scrimmages, and coaching via practice-space.org.",
+      "url": "https://practice-space.org/"
+    },
+    "contact": {
+      "phone": "(510) 708-0535",
+      "email": "",
+      "website": "https://practice-space.org/"
+    },
+    "description": "East Bay nonprofit offering youth public speaking, communication, and debate workshops, coaching, and weekend practice scrimmages designed to build confidence and critical thinking for ages 8–18.",
+    "tags": [
+      "debate",
+      "public-speaking",
+      "communication",
+      "nonprofit",
+      "scholarships",
+      "el-cerrito"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "scrapedReviews": []
   }
 ]
