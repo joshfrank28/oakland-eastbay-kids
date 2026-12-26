@@ -4001,10 +4001,21 @@
     "reviewsSummary": {
       "publicRating": null,
       "publicReviewCount": 0,
-      "vibeSummary": "",
-      "lovedFor": [],
-      "watchOuts": [],
-      "sources": []
+      "vibeSummary": "Parent reviews on ActivityHero praise ANTS Sports for positive, non-competitive coaching, high-energy game variety, and well-organized, background-checked staff.",
+      "lovedFor": [
+        "Positive, non-competitive coaching focused on fun and sportsmanship",
+        "High-energy variety across tennis, soccer, basketball, and team games",
+        "Organized, background-checked coaches with structured group ratios"
+      ],
+      "watchOuts": [
+        "Many school-site after-school classes are limited to enrolled students—confirm public park or PRD open enrollment"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://www.activityhero.com"
+        }
+      ]
     },
     "schedule": {
       "days": [
@@ -4021,7 +4032,17 @@
       "schoolPickup": false,
       "season": "School-Year Breaks (Winter, Mid-Winter, Spring Break)"
     },
-    "scrapedReviews": [],
+    "scrapedReviews": [
+      {
+        "id": "rev-ants-sports-camp-1",
+        "author": "Parents",
+        "source": "ActivityHero",
+        "sourceUrl": "https://www.activityhero.com",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents praise the positive, non-competitive coaching style, high-energy mix of sports and games, and organized, background-checked staff."
+      }
+    ],
     "tags": [
       "school-break-camp",
       "multi-sport",
@@ -4509,5 +4530,101 @@
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
     "campSeason": "school_break"
+  },
+  {
+    "id": "camp-fad-pad-oakland-break",
+    "name": "FAD PAD (Fun, Art & Drama) — Holiday & School-Break Day Camps",
+    "organization": "FAD PAD (Mary Ellen Hill)",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "day_camp",
+    "campSeason": "school_break",
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "spring"
+    ],
+    "neighborhood": "East Oakland",
+    "address": "Circle Hill Dr (near Edwards Ave & Hwy 580), Oakland, CA 94613",
+    "lat": 37.7743,
+    "lng": -122.1631,
+    "primaryCategory": "Arts & Crafts",
+    "categories": [
+      "Arts & Crafts",
+      "Music & Performing Arts",
+      "Multi-Activity"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 12,
+      "label": "Ages 5–12 (Grades K–6)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Single-day holidays & school-break sessions",
+      "latestEndHour": 16,
+      "season": "School-Year Holidays & Breaks (Thanksgiving, MLK, Presidents Day, Spring Break)",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact provider for camp session rates",
+      "monthlyEstimate": null,
+      "tier": "$$",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Small groups capped around 8 kids; contact Mary Ellen Hill at (510) 219-3474 or mehstories@gmail.com for upcoming school-break availability.",
+      "url": "https://mehstories.com/"
+    },
+    "contact": {
+      "phone": "(510) 219-3474",
+      "email": "mehstories@gmail.com",
+      "website": "https://mehstories.com/"
+    },
+    "description": "Intimate home-studio day camps in Oakland run by storyteller and teacher Mary Ellen Hill on single-day school holidays (MLK Day, Presidents Day) and school breaks (Thanksgiving, Spring Break). Activities blend art, drama, hand-sewing, cooking, gardening, and imaginative themed play in small groups of about 8 kids.",
+    "tags": [
+      "art",
+      "drama",
+      "holiday-camps",
+      "sewing",
+      "cooking",
+      "gardening",
+      "small-group"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "scrapedReviews": []
   }
 ]

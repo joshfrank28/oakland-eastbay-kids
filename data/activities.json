@@ -16638,5 +16638,200 @@
       "sources": []
     },
     "scrapedReviews": []
+  },
+  {
+    "id": "ants-sports-oakland-piedmont-after-school",
+    "name": "ANTS Sports — After-School Tennis & Multi-Sport",
+    "organization": "ANTS Sports",
+    "city": "Piedmont",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "Piedmont",
+    "address": "711 Highland Ave, Piedmont, CA 94611 (Piedmont Park & East Bay community courts)",
+    "lat": 37.823,
+    "lng": -122.2296,
+    "primaryCategory": "Sports & Aquatics",
+    "categories": [
+      "Sports & Aquatics"
+    ],
+    "gradeBands": [
+      "K-5"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 11,
+      "label": "Ages 5–11 (Grades K–5)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Seasonal Fall, Winter & Spring sessions",
+      "latestEndHour": 17,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Varies by session",
+      "monthlyEstimate": null,
+      "tier": "$$",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Open-enrollment tennis and Sports Explorers sessions available via Piedmont Recreation Department and antssports.com (on-campus OUSD sessions may require school enrollment).",
+      "url": "https://www.antssports.com/"
+    },
+    "contact": {
+      "phone": "(510) 495-1747",
+      "email": "",
+      "website": "https://www.antssports.com/"
+    },
+    "description": "Open-enrollment youth after-school tennis and multi-sport (Sports Explorers) classes hosted at Piedmont Park and East Bay community courts. Uses age-appropriate red/orange/green progression equipment to teach tennis fundamentals, coordination, soccer, and basketball in a fun, non-competitive setting.",
+    "tags": [
+      "tennis",
+      "multi-sport",
+      "soccer",
+      "basketball",
+      "open-enrollment",
+      "piedmont",
+      "oakland"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "Parent reviews on ActivityHero praise ANTS Sports for positive, non-competitive coaching, high-energy game variety, and well-organized, background-checked staff.",
+      "lovedFor": [
+        "Positive, non-competitive coaching focused on fun and sportsmanship",
+        "High-energy variety across tennis, soccer, basketball, and team games",
+        "Organized, background-checked coaches with structured group ratios"
+      ],
+      "watchOuts": [
+        "Many school-site after-school classes are limited to enrolled students—confirm public park or PRD open enrollment"
+      ],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://www.activityhero.com"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-ants-sports-after-school-1",
+        "author": "Parents",
+        "source": "ActivityHero",
+        "sourceUrl": "https://www.activityhero.com",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents praise the positive, non-competitive coaching style, high-energy mix of sports and games, and organized, background-checked staff."
+      }
+    ]
+  },
+  {
+    "id": "fad-pad-oakland-after-school",
+    "name": "FAD PAD (Fun, Art & Drama) — After-School Enrichment",
+    "organization": "FAD PAD (Mary Ellen Hill)",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "after_school",
+    "neighborhood": "East Oakland",
+    "address": "Circle Hill Dr (near Edwards Ave & Hwy 580), Oakland, CA 94613",
+    "lat": 37.7743,
+    "lng": -122.1631,
+    "primaryCategory": "Arts & Crafts",
+    "categories": [
+      "Arts & Crafts",
+      "Music & Performing Arts"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 12,
+      "label": "Ages 5–12 (Grades K–6)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "Small-group seasonal after-school sessions",
+      "latestEndHour": 17,
+      "season": "school_year",
+      "schoolPickup": false,
+      "extendedCare": false,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "Contact provider for session tuition",
+      "monthlyEstimate": null,
+      "tier": "$$",
+      "isFree": false,
+      "financialAid": false,
+      "aidNotes": ""
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Small-group backyard studio (~8 kids max); contact Mary Ellen Hill at (510) 219-3474 or mehstories@gmail.com to confirm current openings.",
+      "url": "https://mehstories.com/"
+    },
+    "contact": {
+      "phone": "(510) 219-3474",
+      "email": "mehstories@gmail.com",
+      "website": "https://mehstories.com/"
+    },
+    "description": "Small-group home-studio after-school enrichment program in Oakland led by storyteller and teacher Mary Ellen Hill. Focuses on creative arts, drama, storytelling, hand-sewing, and cooperative games in an intimate backyard garden setting.",
+    "tags": [
+      "art",
+      "drama",
+      "storytelling",
+      "sewing",
+      "small-group",
+      "east-oakland"
+    ],
+    "verifiedAt": "2026-12-25",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "",
+      "lovedFor": [],
+      "watchOuts": [],
+      "sources": []
+    },
+    "scrapedReviews": []
   }
 ]
