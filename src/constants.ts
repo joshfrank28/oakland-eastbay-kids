@@ -106,7 +106,6 @@ export const CATEGORY_COLORS: Record<PrimaryCategory, { hex: string; bg: string;
 
 export const ALL_CATEGORIES: PrimaryCategory[] = [
   'Multi-Activity',
-  'Full After-School Care',
   'Arts & Crafts',
   'Music & Performing Arts',
   'Sports & Aquatics',
@@ -116,6 +115,7 @@ export const ALL_CATEGORIES: PrimaryCategory[] = [
   'Language',
   'Academic & Chess',
   'Free Library & City Rec',
+  'Full After-School Care',
 ];
 
 export const OAKLAND_NEIGHBORHOODS: string[] = [
