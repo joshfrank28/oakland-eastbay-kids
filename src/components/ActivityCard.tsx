@@ -1,5 +1,5 @@
 import { MapPin, ShieldCheck, Users } from 'lucide-react';
-import { BREAK_TYPE_LABELS, formatGradeSpan, getCategoryColor } from '../constants';
+import { BREAK_TYPE_LABELS, formatGradeSpan, getActivityCategories, getCategoryColor } from '../constants';
 import type { Activity } from '../types';
 
 interface ActivityCardProps {
@@ -24,6 +24,7 @@ export function ActivityCard({
   onToggleCompare,
 }: ActivityCardProps) {
   const catColor = getCategoryColor(activity.primaryCategory);
+  const secondaryCategories = getActivityCategories(activity).slice(1);
 
   const vibe = (activity.reviewsSummary?.vibeSummary || '').trim();
 
@@ -48,6 +49,15 @@ export function ActivityCard({
             <span className="cat-dot" style={{ backgroundColor: catColor.hex }} />
             {activity.primaryCategory}
           </span>
+          {secondaryCategories.map((cat) => {
+            const sc = getCategoryColor(cat);
+            return (
+              <span key={cat} className="cat-badge-secondary" title={cat}>
+                <span className="cat-dot" style={{ backgroundColor: sc.hex }} />
+                {sc.short}
+              </span>
+            );
+          })}
           <span className="neighborhood-label">
             <MapPin size={12} />
             {activity.neighborhood}

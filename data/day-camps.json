@@ -725,7 +725,7 @@
     "categories": [
       "Martial Arts & Climbing",
       "Music & Performing Arts",
-      "Language"
+      "Arts & Crafts"
     ],
     "city": "Oakland",
     "contact": {
@@ -1728,7 +1728,8 @@
       "city-rec",
       "school-breaks",
       "aquatics",
-      "inclusive-sidekicks"
+      "inclusive-sidekicks",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -2084,7 +2085,8 @@
       "Free Library & City Rec",
       "Multi-Activity",
       "Sports & Aquatics",
-      "Arts & Crafts"
+      "Arts & Crafts",
+      "STEM & Coding"
     ],
     "city": "Oakland",
     "contact": {
@@ -2199,7 +2201,8 @@
       "steam",
       "sports",
       "arts-crafts",
-      "financial-aid"
+      "financial-aid",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -3643,7 +3646,11 @@
       "spring"
     ],
     "categories": [
-      "Multi-Activity"
+      "Multi-Activity",
+      "Free Library & City Rec",
+      "Arts & Crafts",
+      "STEM & Coding",
+      "Sports & Aquatics"
     ],
     "city": "Alameda",
     "contact": {
@@ -3726,7 +3733,8 @@
       "winter-camp",
       "spring-camp",
       "thanksgiving-camp",
-      "no-school-day"
+      "no-school-day",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -3847,7 +3855,8 @@
       "spring"
     ],
     "categories": [
-      "Arts & Crafts"
+      "Arts & Crafts",
+      "Music & Performing Arts"
     ],
     "city": "Alameda",
     "contact": {
@@ -4017,7 +4026,9 @@
       "school-break-camp",
       "multi-sport",
       "tennis",
-      "open-enrollment"
+      "open-enrollment",
+      "soccer",
+      "basketball"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -4035,7 +4046,9 @@
       "spring"
     ],
     "categories": [
-      "Multi-Activity"
+      "Multi-Activity",
+      "Arts & Crafts",
+      "STEM & Coding"
     ],
     "city": "Emeryville",
     "contact": {
@@ -4129,7 +4142,10 @@
       "spring"
     ],
     "categories": [
-      "Free Library & City Rec"
+      "Free Library & City Rec",
+      "Multi-Activity",
+      "Arts & Crafts",
+      "Sports & Aquatics"
     ],
     "city": "Emeryville",
     "contact": {
@@ -4204,7 +4220,8 @@
       "spring break",
       "day camp",
       "eccl",
-      "financial aid"
+      "financial aid",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -4223,7 +4240,10 @@
       "spring"
     ],
     "categories": [
-      "Multi-Activity"
+      "Multi-Activity",
+      "Free Library & City Rec",
+      "STEM & Coding",
+      "Sports & Aquatics"
     ],
     "city": "San Leandro",
     "contact": {
@@ -4297,7 +4317,8 @@
       "day camp",
       "school break",
       "city rec",
-      "sports camp"
+      "sports camp",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",

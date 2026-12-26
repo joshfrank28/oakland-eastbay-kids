@@ -9,7 +9,7 @@ import {
   ShieldCheck,
   X,
 } from 'lucide-react';
-import { BREAK_TYPE_LABELS, formatGradeSpan, getCategoryColor } from '../constants';
+import { BREAK_TYPE_LABELS, formatGradeSpan, getActivityCategories, getCategoryColor } from '../constants';
 import type { Activity } from '../types';
 
 interface ActivityDetailModalProps {
@@ -32,6 +32,7 @@ export function ActivityDetailModal({
   onClose,
 }: ActivityDetailModalProps) {
   const catColor = getCategoryColor(activity.primaryCategory);
+  const secondaryCategories = getActivityCategories(activity).slice(1);
   const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
     activity.address || `${activity.name} ${activity.city} CA`
   )}`;
@@ -90,6 +91,15 @@ export function ActivityDetailModal({
                 <span className="cat-dot" style={{ backgroundColor: catColor.hex }} />
                 {activity.primaryCategory}
               </span>
+              {secondaryCategories.map((cat) => {
+                const sc = getCategoryColor(cat);
+                return (
+                  <span key={cat} className="cat-badge-secondary" title={cat}>
+                    <span className="cat-dot" style={{ backgroundColor: sc.hex }} />
+                    {sc.short}
+                  </span>
+                );
+              })}
               <span
                 className={`verify-badge ${
                   activity.verificationStatus === 'verified' ? 'verified' : 'community'

@@ -9,9 +9,9 @@ import { CompareModal } from './components/CompareModal';
 import { FilterBar } from './components/FilterBar';
 import { Header } from './components/Header';
 import { SuggestActivityModal } from './components/SuggestActivityModal';
-import { ALL_GRADES, CATEGORY_SUBCATEGORIES, getActivitySubcategories } from './constants';
+import { ALL_GRADES, CATEGORY_SUBCATEGORIES, getActivityCategories, getActivitySubcategories } from './constants';
 import { haversineMiles } from './geocode';
-import type { Activity, FilterState, MapBoundsBox, ProgramType } from './types';
+import type { Activity, FilterState, MapBoundsBox, PrimaryCategory, ProgramType } from './types';
 
 const DEFAULT_FILTERS: FilterState = {
   search: '',
@@ -44,9 +44,10 @@ function matchesFilters(
   opts?: { ignoreCategory?: boolean; ignoreNeighborhood?: boolean }
 ): boolean {
   if (!opts?.ignoreCategory && filters.category !== 'all') {
-    if (a.primaryCategory !== filters.category) return false;
+    const targetCat = filters.category as PrimaryCategory;
+    if (!getActivityCategories(a).includes(targetCat)) return false;
     if (filters.subcategories.length > 0) {
-      const subs = getActivitySubcategories(a);
+      const subs = getActivitySubcategories(a, targetCat);
       if (!filters.subcategories.some((sk) => subs.includes(sk))) return false;
     }
   }
@@ -199,7 +200,9 @@ export default function App() {
 
   const allCategoryKeys = useMemo(() => {
     const set = new Set<string>();
-    tabActivities.forEach((a) => set.add(a.primaryCategory));
+    tabActivities.forEach((a) => {
+      getActivityCategories(a).forEach((c) => set.add(c));
+    });
     return set;
   }, [tabActivities]);
 
@@ -216,7 +219,9 @@ export default function App() {
   const categoryCounts = useMemo(() => {
     const map: Record<string, number> = {};
     categoryFacetList.forEach((a) => {
-      map[a.primaryCategory] = (map[a.primaryCategory] || 0) + 1;
+      getActivityCategories(a).forEach((c) => {
+        map[c] = (map[c] || 0) + 1;
+      });
     });
     return map;
   }, [categoryFacetList]);
@@ -227,8 +232,8 @@ export default function App() {
       const opts = CATEGORY_SUBCATEGORIES[cat] || [];
       const seen = new Set<string>();
       tabActivities.forEach((a) => {
-        if (a.primaryCategory !== cat) return;
-        getActivitySubcategories(a).forEach((k) => seen.add(k));
+        if (!getActivityCategories(a).includes(cat)) return;
+        getActivitySubcategories(a, cat).forEach((k) => seen.add(k));
       });
       map[cat] = opts.filter((o) => seen.has(o.key)).map((o) => o.key);
     });
@@ -240,8 +245,8 @@ export default function App() {
     (Object.keys(CATEGORY_SUBCATEGORIES) as (keyof typeof CATEGORY_SUBCATEGORIES)[]).forEach((cat) => {
       const counts: Record<string, number> = {};
       categoryFacetList.forEach((a) => {
-        if (a.primaryCategory !== cat) return;
-        getActivitySubcategories(a).forEach((k) => {
+        if (!getActivityCategories(a).includes(cat)) return;
+        getActivitySubcategories(a, cat).forEach((k) => {
           counts[k] = (counts[k] || 0) + 1;
         });
       });
@@ -279,9 +284,10 @@ export default function App() {
       filters.category === 'all'
         ? categoryFacetList
         : categoryFacetList.filter((a) => {
-            if (a.primaryCategory !== filters.category) return false;
+            const targetCat = filters.category as PrimaryCategory;
+            if (!getActivityCategories(a).includes(targetCat)) return false;
             if (filters.subcategories.length > 0) {
-              const subs = getActivitySubcategories(a);
+              const subs = getActivitySubcategories(a, targetCat);
               return filters.subcategories.some((sk) => subs.includes(sk));
             }
             return true;

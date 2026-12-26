@@ -871,6 +871,19 @@ textarea {
   border: 1px solid transparent;
 }
 
+.cat-badge-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  background: var(--bg-canvas);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border);
+}
+
 .neighborhood-label {
   display: inline-flex;
   align-items: center;

@@ -8,6 +8,7 @@
     },
     "categories": [
       "Arts & Crafts",
+      "Music & Performing Arts",
       "Full After-School Care",
       "Free Library & City Rec"
     ],
@@ -152,7 +153,9 @@
     "categories": [
       "Free Library & City Rec",
       "Full After-School Care",
-      "STEM & Coding"
+      "STEM & Coding",
+      "Sports & Aquatics",
+      "Arts & Crafts"
     ],
     "city": "Oakland",
     "cost": {
@@ -246,7 +249,8 @@
       "homework-help",
       "steam",
       "gymnasium",
-      "opryd"
+      "opryd",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -277,7 +281,10 @@
     "categories": [
       "Free Library & City Rec",
       "Full After-School Care",
-      "Outdoor & Nature"
+      "Outdoor & Nature",
+      "Sports & Aquatics",
+      "Arts & Crafts",
+      "STEM & Coding"
     ],
     "city": "Oakland",
     "cost": {
@@ -371,7 +378,8 @@
       "dimond-park",
       "steam",
       "homework-help",
-      "opryd"
+      "opryd",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -402,7 +410,9 @@
     "categories": [
       "Free Library & City Rec",
       "Full After-School Care",
-      "Arts & Crafts"
+      "Arts & Crafts",
+      "Sports & Aquatics",
+      "STEM & Coding"
     ],
     "city": "Oakland",
     "cost": {
@@ -492,7 +502,8 @@
       "montclair",
       "homework-help",
       "steam",
-      "opryd"
+      "opryd",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -523,7 +534,8 @@
     "categories": [
       "Free Library & City Rec",
       "Full After-School Care",
-      "Arts & Crafts"
+      "Arts & Crafts",
+      "Music & Performing Arts"
     ],
     "city": "Oakland",
     "cost": {
@@ -751,7 +763,8 @@
       "west-oakland",
       "defremery-park",
       "homework-help",
-      "opryd"
+      "opryd",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -875,7 +888,8 @@
       "town-afterschool-program",
       "east-oakland",
       "homework-help",
-      "opryd"
+      "opryd",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -1130,7 +1144,8 @@
       "meals-included",
       "evening-hours",
       "teen-friendly",
-      "nonprofit-hub"
+      "nonprofit-hub",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -1260,7 +1275,8 @@
       "meals-included",
       "evening-hours",
       "west-oakland",
-      "nonprofit-hub"
+      "nonprofit-hub",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -1310,7 +1326,7 @@
       "monthlyEstimate": null,
       "tier": "moderate"
     },
-    "description": "YMCA of the East Bay operates youth development and Y-Kids after-school care programs anchored by its main Oakland YMCA branch on Broadway (and M. Robinson Baker child care center on Market St), offering homework support, recreation, and early-dismissal coverage until 6:00 PM.",
+    "description": "YMCA of the East Bay operates youth development and Y-Kids after-school care programs anchored by its main Oakland YMCA branch on Broadway (and M. Robinson Baker child care center on Market St), offering indoor group swim lessons, youth basketball clinics and seasonal winter leagues, homework support, recreation, and early-dismissal coverage until 6:00 PM.",
     "id": "ymca-east-bay-oakland",
     "lat": 37.8128,
     "lng": -122.2666,
@@ -1384,7 +1400,10 @@
       "financial-aid",
       "early-dismissal-covered",
       "ymca",
-      "nonprofit-hub"
+      "nonprofit-hub",
+      "swim",
+      "basketball",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25",
@@ -1648,11 +1667,8 @@
       "min": 6
     },
     "categories": [
-      "Visual Arts",
-      "Comics & Zines",
-      "Printmaking",
-      "Woodworking & Carpentry",
-      "Animation"
+      "Arts & Crafts",
+      "STEM & Coding"
     ],
     "city": "Oakland",
     "cost": {
@@ -2435,9 +2451,7 @@
     },
     "categories": [
       "Music & Performing Arts",
-      "Dance",
-      "Theater",
-      "Martial Arts"
+      "Martial Arts & Climbing"
     ],
     "city": "Oakland",
     "cost": {
@@ -3877,9 +3891,7 @@
       "min": 5
     },
     "categories": [
-      "Academic & Chess",
-      "STEM & Coding",
-      "Math Tutoring & Enrichment"
+      "Academic & Chess"
     ],
     "city": "Oakland",
     "cost": {
@@ -4005,9 +4017,7 @@
       "min": 3
     },
     "categories": [
-      "Academic & Chess",
-      "STEM & Coding",
-      "Math & Reading Enrichment"
+      "Academic & Chess"
     ],
     "city": "Oakland",
     "cost": {
@@ -5906,6 +5916,7 @@
     },
     "categories": [
       "Music & Performing Arts",
+      "Sports & Aquatics",
       "Martial Arts & Climbing"
     ],
     "city": "Oakland",
@@ -6248,7 +6259,8 @@
       "min": 7
     },
     "categories": [
-      "Martial Arts & Climbing"
+      "Martial Arts & Climbing",
+      "Music & Performing Arts"
     ],
     "city": "Oakland",
     "cost": {
@@ -7132,9 +7144,8 @@
     },
     "categories": [
       "Free Library & City Rec",
-      "Cooking & Culinary",
-      "Homework Help & Tutoring",
-      "Teen Clubs"
+      "Academic & Chess",
+      "Arts & Crafts"
     ],
     "city": "Oakland",
     "cost": {
@@ -7250,9 +7261,7 @@
     },
     "categories": [
       "Free Library & City Rec",
-      "Bilingual & Language Support",
-      "Homework Help & Tutoring",
-      "Teen Clubs"
+      "Academic & Chess"
     ],
     "city": "Oakland",
     "cost": {
@@ -9688,7 +9697,8 @@
       "min": 5
     },
     "categories": [
-      "Language"
+      "Language",
+      "Full After-School Care"
     ],
     "city": "Berkeley",
     "contact": {
@@ -10040,7 +10050,9 @@
       "min": 4
     },
     "categories": [
-      "Language"
+      "Language",
+      "Martial Arts & Climbing",
+      "Music & Performing Arts"
     ],
     "city": "Oakland",
     "contact": {
@@ -10167,7 +10179,10 @@
       "min": 5
     },
     "categories": [
-      "Language"
+      "Language",
+      "Full After-School Care",
+      "Arts & Crafts",
+      "STEM & Coding"
     ],
     "city": "Alameda",
     "contact": {
@@ -10709,7 +10724,8 @@
       "min": 5
     },
     "categories": [
-      "Language"
+      "Language",
+      "Full After-School Care"
     ],
     "city": "Berkeley",
     "contact": {
@@ -11571,7 +11587,7 @@
     },
     "categories": [
       "Sports & Aquatics",
-      "Multi-Activity"
+      "Full After-School Care"
     ],
     "city": "Berkeley",
     "contact": {
@@ -11587,7 +11603,7 @@
       "monthlyEstimate": null,
       "tier": "moderate"
     },
-    "description": "YMCA of the East Bay hub in Downtown Berkeley coordinating school-age before/after-school care (Y-Kids and Y Scholars for TK–8), teen leadership (Youth & Government), and community youth development programs.",
+    "description": "YMCA of the East Bay hub in Downtown Berkeley offering indoor group swim lessons, youth basketball clinics and seasonal leagues, school-age before/after-school care (Y-Kids and Y Scholars for TK–8), teen leadership (Youth & Government), and community youth development programs.",
     "gradeBands": [
       "K-5",
       "6-8",
@@ -11653,7 +11669,9 @@
       "after-school-care",
       "teen-leadership",
       "youth-development",
-      "multi-sport"
+      "multi-sport",
+      "swim",
+      "basketball"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -11757,7 +11775,10 @@
       "min": 5
     },
     "categories": [
-      "Free Library & City Rec"
+      "Free Library & City Rec",
+      "Sports & Aquatics",
+      "Arts & Crafts",
+      "STEM & Coding"
     ],
     "city": "Alameda",
     "contact": {
@@ -11843,7 +11864,8 @@
       "enrichment",
       "sports",
       "arts",
-      "financial-aid"
+      "financial-aid",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -11856,7 +11878,11 @@
       "min": 6
     },
     "categories": [
-      "Full After-School Care"
+      "Full After-School Care",
+      "Sports & Aquatics",
+      "Arts & Crafts",
+      "STEM & Coding",
+      "Academic & Chess"
     ],
     "city": "Alameda",
     "contact": {
@@ -11945,7 +11971,8 @@
       "teens",
       "affordable",
       "scholarships",
-      "early-dismissal"
+      "early-dismissal",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -11958,7 +11985,9 @@
       "min": 5
     },
     "categories": [
-      "Free Library & City Rec"
+      "Free Library & City Rec",
+      "STEM & Coding",
+      "Academic & Chess"
     ],
     "city": "Alameda",
     "contact": {
@@ -12170,7 +12199,9 @@
       "min": 5
     },
     "categories": [
-      "Music & Performing Arts"
+      "Music & Performing Arts",
+      "Martial Arts & Climbing",
+      "Arts & Crafts"
     ],
     "city": "Alameda",
     "contact": {
@@ -12547,7 +12578,8 @@
       "indoor-soccer",
       "multi-sport",
       "alameda-point",
-      "turf-fields"
+      "turf-fields",
+      "basketball"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -12662,7 +12694,10 @@
       "min": 5
     },
     "categories": [
-      "Full After-School Care"
+      "Full After-School Care",
+      "STEM & Coding",
+      "Arts & Crafts",
+      "Academic & Chess"
     ],
     "city": "Alameda",
     "contact": {
@@ -12854,7 +12889,11 @@
       "min": 5
     },
     "categories": [
-      "Free Library & City Rec"
+      "Free Library & City Rec",
+      "Arts & Crafts",
+      "Music & Performing Arts",
+      "STEM & Coding",
+      "Sports & Aquatics"
     ],
     "city": "Piedmont",
     "contact": {
@@ -12935,7 +12974,8 @@
       "open-enrollment",
       "non-residents-welcome",
       "arts",
-      "sports"
+      "sports",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -13602,7 +13642,8 @@
     },
     "categories": [
       "Sports & Aquatics",
-      "Multi-Activity"
+      "Martial Arts & Climbing",
+      "Music & Performing Arts"
     ],
     "city": "Emeryville",
     "contact": {
@@ -13887,7 +13928,10 @@
       "min": 11
     },
     "categories": [
-      "Free Library & City Rec"
+      "Free Library & City Rec",
+      "Sports & Aquatics",
+      "Martial Arts & Climbing",
+      "Arts & Crafts"
     ],
     "city": "Emeryville",
     "contact": {
@@ -13961,7 +14005,8 @@
       "drop-in",
       "mentoring",
       "arts",
-      "free"
+      "free",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -14069,7 +14114,9 @@
       "min": 5
     },
     "categories": [
-      "Free Library & City Rec"
+      "Free Library & City Rec",
+      "Sports & Aquatics",
+      "Music & Performing Arts"
     ],
     "city": "San Leandro",
     "contact": {
@@ -14145,7 +14192,8 @@
       "city rec",
       "enrichment",
       "sports",
-      "music"
+      "music",
+      "multi-sport"
     ],
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-25"
@@ -14158,7 +14206,8 @@
       "min": 5
     },
     "categories": [
-      "Full After-School Care"
+      "Full After-School Care",
+      "Academic & Chess"
     ],
     "city": "San Leandro",
     "contact": {
@@ -14695,7 +14744,8 @@
       "min": 5
     },
     "categories": [
-      "Martial Arts & Climbing"
+      "Martial Arts & Climbing",
+      "Full After-School Care"
     ],
     "city": "San Leandro",
     "contact": {

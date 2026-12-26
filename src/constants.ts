@@ -225,15 +225,36 @@ export const CATEGORY_SUBCATEGORIES: Partial<Record<PrimaryCategory, Subcategory
   ],
 };
 
-export function getActivitySubcategories(act: {
+export function getActivityCategories(act: {
   primaryCategory: PrimaryCategory;
-  name: string;
   categories?: string[];
-  tags?: string[];
-}): string[] {
-  const opts = CATEGORY_SUBCATEGORIES[act.primaryCategory];
+}): PrimaryCategory[] {
+  const result: PrimaryCategory[] = [];
+  if (act.primaryCategory && ALL_CATEGORIES.includes(act.primaryCategory)) {
+    result.push(act.primaryCategory);
+  }
+  for (const c of act.categories || []) {
+    if (ALL_CATEGORIES.includes(c as PrimaryCategory) && !result.includes(c as PrimaryCategory)) {
+      result.push(c as PrimaryCategory);
+    }
+  }
+  return result.length > 0 ? result : [act.primaryCategory];
+}
+
+export function getActivitySubcategories(
+  act: {
+    primaryCategory: PrimaryCategory;
+    name: string;
+    categories?: string[];
+    tags?: string[];
+  },
+  forCategory?: PrimaryCategory
+): string[] {
+  const targetCat = forCategory || act.primaryCategory;
+  const opts = CATEGORY_SUBCATEGORIES[targetCat];
   if (!opts) return [];
-  const extraCats = (act.categories || []).filter((c) => c !== act.primaryCategory);
+  if (!getActivityCategories(act).includes(targetCat)) return [];
+  const extraCats = (act.categories || []).filter((c) => !ALL_CATEGORIES.includes(c as PrimaryCategory));
   const text = [act.name, ...extraCats, ...(act.tags || [])].join(' ');
   return opts.filter((o) => o.patterns.some((re) => re.test(text))).map((o) => o.key);
 }
