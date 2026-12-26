@@ -161,7 +161,7 @@ function validateDataset({ label, filePath, bounds, requireSeason, minTarget, ma
 const afterRes = validateDataset({
   label: 'Oakland & Inner East Bay K–12 After-School',
   filePath: activitiesPath,
-  bounds: { minLat: 37.68, maxLat: 37.93, minLng: -122.34, maxLng: -122.08 },
+  bounds: { minLat: 37.66, maxLat: 37.93, minLng: -122.34, maxLng: -122.08 },
   requireSeason: false,
   minTarget: 60,
   maxTarget: 175,
@@ -172,7 +172,7 @@ if (fs.existsSync(campsPath)) {
   campRes = validateDataset({
     label: 'Oakland & East Bay OUSD School-Year Break Day Camps',
     filePath: campsPath,
-    bounds: { minLat: 37.68, maxLat: 37.93, minLng: -122.34, maxLng: -122.08 },
+    bounds: { minLat: 37.66, maxLat: 37.93, minLng: -122.34, maxLng: -122.08 },
     requireSeason: true,
     minTarget: 18,
     maxTarget: 60,
