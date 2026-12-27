@@ -586,6 +586,95 @@ app.delete('/api/admin/published/:id', requireAdmin, (req, res) => {
   return res.json({ ok: true, deletedId: id });
 });
 
+app.post('/api/chat', async (req, res) => {
+  const apiKey = process.env.GEMINI_API_KEY || '';
+  if (!apiKey) {
+    return res.status(503).json({ error: 'CHAT_NOT_CONFIGURED' });
+  }
+
+  const message = String(req.body?.message || '').trim().slice(0, 600);
+  if (!message) {
+    return res.status(400).json({ error: 'Message is required.' });
+  }
+
+  const catalogMatches = Array.isArray(req.body?.catalogMatches)
+    ? req.body.catalogMatches.slice(0, 28)
+    : [];
+  const validIds = new Set(catalogMatches.map((c) => c?.id).filter(Boolean));
+  const history = Array.isArray(req.body?.history) ? req.body.history.slice(-8) : [];
+
+  const systemText = [
+    'You are the helpful, concise parent assistant for "Oakland and East Bay Kids", an interactive directory of verified K–12 after-school activities and OUSD school-year break day camps in Oakland, Piedmont, Berkeley, Alameda, Emeryville, and San Leandro.',
+    'Rules:',
+    '1. Recommend programs primarily from the provided catalogMatches JSON below. Do not invent listings or claim a program is in our catalog if it is not.',
+    '2. When a user asks for current details NOT in our catalog (such as exact class days/times for a specific age or grade, current tuition, upcoming session/break dates, or waitlist status), use Google Search to check the linked official provider website(s) live.',
+    '3. Keep replies warm, scannable, and concise (short intro + bullet points). Never include star ratings. Always remind parents to confirm final enrollment details directly with the provider when mentioning live schedule/tuition info.',
+    '4. Cite our price tiers as FREE, $, $$, $$$, or $$$$ when summarizing catalog entries.',
+    '5. At the very end of your reply, on its own line, output [[IDS:id1,id2,...]] listing up to 6 exact `id` values from catalogMatches that you recommended or discussed (or [[IDS:]] if none).',
+    '',
+    'Relevant catalogMatches (JSON):',
+    JSON.stringify(catalogMatches),
+  ].join('\n');
+
+  const contents = [
+    ...history
+      .filter((h) => h && (h.role === 'user' || h.role === 'assistant') && typeof h.text === 'string')
+      .map((h) => ({
+        role: h.role === 'assistant' ? 'model' : 'user',
+        parts: [{ text: h.text.slice(0, 1200) }],
+      })),
+    { role: 'user', parts: [{ text: message }] },
+  ];
+
+  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+  const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+  try {
+    const geminiRes = await fetch(geminiUrl, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: systemText }] },
+        contents,
+        tools: [{ google_search: {} }],
+        generationConfig: { temperature: 0.3, maxOutputTokens: 700 },
+      }),
+    });
+    const data = await geminiRes.json().catch(() => ({}));
+    if (!geminiRes.ok) {
+      return res.status(502).json({ error: data?.error?.message || `Gemini API error (${geminiRes.status})` });
+    }
+
+    const candidate = data?.candidates?.[0];
+    let rawText = (candidate?.content?.parts || []).map((p) => p?.text || '').join('\n').trim();
+    let matchedIds = [];
+    const idMatch = rawText.match(/\[\[IDS:([^\]]*)\]\]/i);
+    if (idMatch) {
+      rawText = rawText.replace(/\[\[IDS:[^\]]*\]\]/gi, '').trim();
+      matchedIds = idMatch[1]
+        .split(',')
+        .map((s) => s.trim())
+        .filter((id) => id && validIds.has(id))
+        .slice(0, 6);
+    }
+
+    const chunks = candidate?.groundingMetadata?.groundingChunks || [];
+    const seenUrls = new Set();
+    const webSources = [];
+    for (const ch of chunks) {
+      const uri = ch?.web?.uri;
+      if (!uri || seenUrls.has(uri)) continue;
+      seenUrls.add(uri);
+      webSources.push({ title: ch?.web?.title || '', url: uri });
+      if (webSources.length >= 6) break;
+    }
+
+    return res.json({ reply: rawText, matchedIds, webSources });
+  } catch {
+    return res.status(502).json({ error: 'Upstream AI service unreachable.' });
+  }
+});
+
 if (fs.existsSync(DIST_DIR)) {
   app.use(express.static(DIST_DIR));
   app.get('/{*splat}', (_req, res) => {

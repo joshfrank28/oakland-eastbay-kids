@@ -1,8 +1,61 @@
 import { BREAK_TYPE_LABELS } from './constants';
+import type { CompactCatalogItem } from './chatSearch';
 import type { Activity, NewActivityPayload, PendingSubmission } from './types';
 
 const WEB3FORMS_ACCESS_KEY =
   import.meta.env.VITE_WEB3FORMS_KEY || '65ff29c1-253b-4bbf-94ba-c32188636585';
+const CHAT_API_URL = (import.meta.env.VITE_CHAT_API_URL || '').trim();
+
+export interface ChatHistoryTurn {
+  role: 'user' | 'assistant';
+  text: string;
+}
+
+export interface ChatWebSource {
+  title: string;
+  url: string;
+}
+
+export interface ChatApiResponse {
+  reply: string;
+  matchedIds: string[];
+  webSources: ChatWebSource[];
+}
+
+export async function sendChatMessage(params: {
+  message: string;
+  history: ChatHistoryTurn[];
+  catalogMatches: CompactCatalogItem[];
+  staticMode: boolean;
+}): Promise<ChatApiResponse> {
+  const endpoint = CHAT_API_URL || (!params.staticMode ? '/api/chat' : '');
+  if (!endpoint) {
+    throw new Error('CHAT_NOT_CONFIGURED');
+  }
+
+  const res = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      message: params.message,
+      history: params.history,
+      catalogMatches: params.catalogMatches,
+    }),
+  });
+
+  if (res.status === 503) {
+    throw new Error('CHAT_NOT_CONFIGURED');
+  }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(data?.error || `Chat request failed (${res.status})`);
+  }
+  return {
+    reply: String(data.reply || ''),
+    matchedIds: Array.isArray(data.matchedIds) ? data.matchedIds : [],
+    webSources: Array.isArray(data.webSources) ? data.webSources : [],
+  };
+}
 
 export async function fetchActivities(): Promise<{
   activities: Activity[];

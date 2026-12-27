@@ -5,6 +5,7 @@ import { ActivityCard } from './components/ActivityCard';
 import { ActivityDetailModal } from './components/ActivityDetailModal';
 import { ActivityMap } from './components/ActivityMap';
 import { AdminQueueModal } from './components/AdminQueueModal';
+import { ChatWidget } from './components/ChatWidget';
 import { CompareModal } from './components/CompareModal';
 import { FilterBar } from './components/FilterBar';
 import { Header } from './components/Header';
@@ -397,6 +398,14 @@ export default function App() {
     setActivities((prev) => [approved, ...prev]);
   };
 
+  const handleChatSelectActivity = (act: Activity) => {
+    const targetTab: ProgramType = act.programType === 'day_camp' ? 'day_camp' : 'after_school';
+    if (targetTab !== activeTab) {
+      setActiveTab(targetTab);
+    }
+    setSelectedActivityId(act.id);
+  };
+
   const closeAdmin = () => {
     setAdminOpen(false);
     if (
@@ -546,6 +555,12 @@ export default function App() {
           onApproved={handleAdminApproved}
         />
       )}
+
+      <ChatWidget
+        activities={activities}
+        staticMode={staticMode}
+        onSelectActivity={handleChatSelectActivity}
+      />
     </div>
   );
 }

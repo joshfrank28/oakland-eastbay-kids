@@ -1,0 +1,9 @@
+name = "eastbay-kids-chat"
+main = "chat-worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
+
+# Set your secret via:
+#   npx wrangler secret put GEMINI_API_KEY
