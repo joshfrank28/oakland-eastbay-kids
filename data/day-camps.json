@@ -4626,5 +4626,122 @@
       "sources": []
     },
     "scrapedReviews": []
+  },
+  {
+    "id": "camp-cole-arts-camp-oakland",
+    "name": "Cole Arts Camp — Holiday & School-Break Multi-Arts Camps",
+    "organization": "Cole Arts Camp",
+    "city": "Oakland",
+    "region": "Inner East Bay",
+    "programType": "day_camp",
+    "campSeason": "school_break",
+    "breakTypes": [
+      "single_day",
+      "thanksgiving",
+      "winter",
+      "spring"
+    ],
+    "neighborhood": "Redwood Heights",
+    "address": "Golden Gate Academy, 3800 Mountain Blvd, Oakland, CA 94619",
+    "lat": 37.7993,
+    "lng": -122.1851,
+    "primaryCategory": "Music & Performing Arts",
+    "categories": [
+      "Music & Performing Arts",
+      "Arts & Crafts"
+    ],
+    "gradeBands": [
+      "K-5",
+      "6-8"
+    ],
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "ages": {
+      "min": 5,
+      "max": 12,
+      "label": "Ages 5–12 (Grades K–6)"
+    },
+    "schedule": {
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "hours": "9:00 AM–3:00 PM (extended care 8:00 AM–6:00 PM)",
+      "latestEndHour": 18,
+      "season": "OUSD Single-Day Holidays, Thanksgiving, Winter & Spring Breaks",
+      "schoolPickup": false,
+      "extendedCare": true,
+      "pickupNotes": ""
+    },
+    "cost": {
+      "display": "$110/day or $550/wk (sibling discounts & extended care available)",
+      "monthlyEstimate": 550,
+      "tier": "$$",
+      "isFree": false,
+      "financialAid": true,
+      "aidNotes": "Limited full and partial scholarships and flexible payment plans available; families can inquire confidentially during registration."
+    },
+    "registration": {
+      "status": "open",
+      "notes": "Register online for OUSD no-school single-day camps and Thanksgiving, Winter, and Spring break sessions.",
+      "url": "https://www.coleartscamp.com/"
+    },
+    "contact": {
+      "phone": "(510) 394-2724",
+      "email": "contact@colearts.org",
+      "website": "https://www.coleartscamp.com/"
+    },
+    "description": "Family-run Oakland multi-arts day camp co-directed by father-son educators Doug and André Cole at Golden Gate Academy in Redwood Heights. Campers rotate through hip-hop creative dance, percussive drumming, theater and improv, puppeteering, storytelling, and visual arts & crafts, culminating in an end-of-session camper variety show.",
+    "tags": [
+      "multi-arts",
+      "theater",
+      "dance",
+      "hip-hop",
+      "drumming",
+      "puppetry",
+      "arts-and-crafts",
+      "extended-care",
+      "holiday-camps"
+    ],
+    "verifiedAt": "2026-12-27",
+    "verificationStatus": "verified",
+    "reviewsSummary": {
+      "publicRating": null,
+      "publicReviewCount": 0,
+      "vibeSummary": "ActivityHero parent reviews consistently praise directors Doug and André Cole's upbeat energy, creative mix of dance, drumming, puppetry, and theater, and the confidence kids gain preparing for the Friday variety show.",
+      "lovedFor": [
+        "High-energy, warm father-son leadership blending hip-hop dance, drumming, storytelling, and puppetry",
+        "End-of-session camper variety show that builds kids' stage confidence",
+        "Welcoming, inclusive atmosphere for kids across a wide range of artistic comfort levels"
+      ],
+      "watchOuts": [],
+      "sources": [
+        {
+          "name": "ActivityHero",
+          "url": "https://www.activityhero.com/biz/doug-s-drama-camp"
+        }
+      ]
+    },
+    "scrapedReviews": [
+      {
+        "id": "rev-camp-cole-arts-camp-oakland-1",
+        "author": "ActivityHero parent reviews",
+        "source": "ActivityHero",
+        "sourceUrl": "https://www.activityhero.com/biz/doug-s-drama-camp",
+        "sentiment": "positive",
+        "rating": null,
+        "text": "Parents highlight Doug and André Cole's contagious energy across hip-hop dance, drumming, storytelling, and puppet shows, noting how the welcoming environment boosts kids' self-confidence and culminates in a favorite end-of-week variety show."
+      }
+    ]
   }
 ]
